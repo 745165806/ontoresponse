@@ -11,11 +11,14 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from ontoresponse.common import atomic_json
+from ontoresponse.data.prepare import asv_label
 
 
 def run(root=Path("reports/expert-benchmark-20261111")):
     archive_path = root / "ASVspoof2019_2021_VCTK_VCC_MetaInfo.tar.gz"
-    protocol_root = Path("${DATA_ROOT}/asvspoof2019/LA/ASVspoof2019_LA_cm_protocols")
+    protocol_root = Path(
+        "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2019_LA_cm_protocols"
+    )
     protocols = {}
     for split, suffix in [
         ("train", "train.trn"),
@@ -24,7 +27,7 @@ def run(root=Path("reports/expert-benchmark-20261111")):
     ]:
         path = protocol_root / f"ASVspoof2019.LA.cm.{suffix}.txt"
         protocols[split] = {
-            parts[1]: dict(speaker=parts[0], label=int(parts[-1] == "spoof"))
+            parts[1]: dict(speaker=parts[0], label=asv_label(parts[-1]))
             for parts in map(str.split, path.read_text().splitlines())
         }
     with tarfile.open(archive_path) as archive:

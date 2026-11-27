@@ -27,7 +27,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 3912
+      "bytes": 5005
     },
     {
       "path": "STAGE_PROMPTS.md",
@@ -62,6 +62,10 @@
       "bytes": 629
     },
     {
+      "path": "configs/acoustic-concept-full.yaml",
+      "bytes": 2425
+    },
+    {
       "path": "configs/development-v2-cover-20261110.yaml",
       "bytes": 5199
     },
@@ -92,6 +96,10 @@
     {
       "path": "configs/probes.yaml",
       "bytes": 930
+    },
+    {
+      "path": "configs/rawnet2-single-20261117.yaml",
+      "bytes": 822
     },
     {
       "path": "configs/round1-batch.yaml",
@@ -226,6 +234,34 @@
       "bytes": 3719
     },
     {
+      "path": "external/nii_artifact/LICENSE",
+      "bytes": 1126
+    },
+    {
+      "path": "external/nii_artifact/features.py",
+      "bytes": 7709
+    },
+    {
+      "path": "external/nii_artifact/models.py",
+      "bytes": 6370
+    },
+    {
+      "path": "external/rawnet2_author/LICENSE",
+      "bytes": 1068
+    },
+    {
+      "path": "external/rawnet2_author/README.md",
+      "bytes": 3144
+    },
+    {
+      "path": "external/rawnet2_author/model.py",
+      "bytes": 14300
+    },
+    {
+      "path": "external/rawnet2_author/model_config_RawNet2.yaml",
+      "bytes": 394
+    },
+    {
       "path": "formal_protocol.yaml",
       "bytes": 15222
     },
@@ -267,7 +303,7 @@
     },
     {
       "path": "ontoresponse/audit_export.py",
-      "bytes": 13795
+      "bytes": 13725
     },
     {
       "path": "ontoresponse/cli.py",
@@ -307,11 +343,11 @@
     },
     {
       "path": "ontoresponse/data/pilot.py",
-      "bytes": 7857
+      "bytes": 7863
     },
     {
       "path": "ontoresponse/data/prepare.py",
-      "bytes": 4740
+      "bytes": 4897
     },
     {
       "path": "ontoresponse/data/prepare_connected.py",
@@ -327,7 +363,7 @@
     },
     {
       "path": "ontoresponse/evaluation/metrics.py",
-      "bytes": 5172
+      "bytes": 5807
     },
     {
       "path": "ontoresponse/evaluation/official.py",
@@ -335,7 +371,7 @@
     },
     {
       "path": "ontoresponse/evaluation/report.py",
-      "bytes": 3837
+      "bytes": 5317
     },
     {
       "path": "ontoresponse/evaluation/stage_gate.py",
@@ -343,7 +379,7 @@
     },
     {
       "path": "ontoresponse/evaluation/workflow.py",
-      "bytes": 11191
+      "bytes": 11413
     },
     {
       "path": "ontoresponse/evidence/__init__.py",
@@ -371,7 +407,7 @@
     },
     {
       "path": "ontoresponse/experts/base.py",
-      "bytes": 14627
+      "bytes": 15227
     },
     {
       "path": "ontoresponse/models/__init__.py",
@@ -3950,16 +3986,252 @@
       "bytes": 239
     },
     {
+      "path": "scripts/acoustic_concept/compare_margin.py",
+      "bytes": 6186
+    },
+    {
+      "path": "scripts/acoustic_concept/data.py",
+      "bytes": 6593
+    },
+    {
+      "path": "scripts/acoustic_concept/decoder_repair.py",
+      "bytes": 7335
+    },
+    {
+      "path": "scripts/acoustic_concept/dual_eval.py",
+      "bytes": 10738
+    },
+    {
+      "path": "scripts/acoustic_concept/dual_heads.py",
+      "bytes": 7432
+    },
+    {
+      "path": "scripts/acoustic_concept/dual_inputs.py",
+      "bytes": 5445
+    },
+    {
+      "path": "scripts/acoustic_concept/dual_report.py",
+      "bytes": 22146
+    },
+    {
+      "path": "scripts/acoustic_concept/dual_train.py",
+      "bytes": 23003
+    },
+    {
+      "path": "scripts/acoustic_concept/evaluation.py",
+      "bytes": 15738
+    },
+    {
+      "path": "scripts/acoustic_concept/experiment.py",
+      "bytes": 11008
+    },
+    {
+      "path": "scripts/acoustic_concept/followup_data.py",
+      "bytes": 12242
+    },
+    {
+      "path": "scripts/acoustic_concept/followup_eval.py",
+      "bytes": 11581
+    },
+    {
+      "path": "scripts/acoustic_concept/followup_report.py",
+      "bytes": 22575
+    },
+    {
+      "path": "scripts/acoustic_concept/followup_resume_data.py",
+      "bytes": 4324
+    },
+    {
+      "path": "scripts/acoustic_concept/followup_schedule.py",
+      "bytes": 6595
+    },
+    {
+      "path": "scripts/acoustic_concept/followup_tiny_bulk.py",
+      "bytes": 4255
+    },
+    {
+      "path": "scripts/acoustic_concept/followup_wave.py",
+      "bytes": 13613
+    },
+    {
+      "path": "scripts/acoustic_concept/frontends.py",
+      "bytes": 5951
+    },
+    {
+      "path": "scripts/acoustic_concept/frozen_b2_report.py",
+      "bytes": 14381
+    },
+    {
+      "path": "scripts/acoustic_concept/heads.py",
+      "bytes": 7891
+    },
+    {
+      "path": "scripts/acoustic_concept/inventory.py",
+      "bytes": 5859
+    },
+    {
+      "path": "scripts/acoustic_concept/paired_data.py",
+      "bytes": 9694
+    },
+    {
+      "path": "scripts/acoustic_concept/paired_eval.py",
+      "bytes": 7338
+    },
+    {
+      "path": "scripts/acoustic_concept/paired_fit.py",
+      "bytes": 16695
+    },
+    {
+      "path": "scripts/acoustic_concept/paired_report.py",
+      "bytes": 24662
+    },
+    {
+      "path": "scripts/acoustic_concept/paired_schedule.py",
+      "bytes": 11592
+    },
+    {
+      "path": "scripts/acoustic_concept/replay_tta.py",
+      "bytes": 2846
+    },
+    {
+      "path": "scripts/acoustic_concept/reporting.py",
+      "bytes": 19102
+    },
+    {
+      "path": "scripts/acoustic_concept/stages_eval.py",
+      "bytes": 8350
+    },
+    {
+      "path": "scripts/acoustic_concept/stages_harmonic.py",
+      "bytes": 9063
+    },
+    {
+      "path": "scripts/acoustic_concept/stages_heads.py",
+      "bytes": 6160
+    },
+    {
+      "path": "scripts/acoustic_concept/stages_report.py",
+      "bytes": 25618
+    },
+    {
+      "path": "scripts/acoustic_concept/stages_schedule.py",
+      "bytes": 11160
+    },
+    {
+      "path": "scripts/acoustic_concept/stages_schema.py",
+      "bytes": 4146
+    },
+    {
+      "path": "scripts/acoustic_concept/stages_stopa.py",
+      "bytes": 12640
+    },
+    {
+      "path": "scripts/acoustic_concept/stages_train.py",
+      "bytes": 12420
+    },
+    {
+      "path": "scripts/acoustic_concept/training.py",
+      "bytes": 20174
+    },
+    {
+      "path": "scripts/acoustic_concept_run.py",
+      "bytes": 2286
+    },
+    {
+      "path": "scripts/acoustic_exploration/acoustic_features.py",
+      "bytes": 14722
+    },
+    {
+      "path": "scripts/acoustic_exploration/describe.py",
+      "bytes": 12495
+    },
+    {
+      "path": "scripts/acoustic_exploration/df_vcc_original.py",
+      "bytes": 23262
+    },
+    {
+      "path": "scripts/acoustic_exploration/df_vcc_score_control.py",
+      "bytes": 11859
+    },
+    {
+      "path": "scripts/acoustic_exploration/prepare.py",
+      "bytes": 9971
+    },
+    {
+      "path": "scripts/acoustic_exploration/screen_features.py",
+      "bytes": 17309
+    },
+    {
+      "path": "scripts/acoustic_exploration/ssl_diagnostic.py",
+      "bytes": 8851
+    },
+    {
+      "path": "scripts/acoustic_exploration/ssl_error_review.py",
+      "bytes": 8839
+    },
+    {
+      "path": "scripts/artifact_relational/controlled_figures.py",
+      "bytes": 2571
+    },
+    {
+      "path": "scripts/artifact_relational/experiment.py",
+      "bytes": 17737
+    },
+    {
+      "path": "scripts/artifact_relational/fusion.py",
+      "bytes": 11510
+    },
+    {
+      "path": "scripts/artifact_relational/observations.py",
+      "bytes": 9627
+    },
+    {
+      "path": "scripts/artifact_relational/parallel_evidence.py",
+      "bytes": 13120
+    },
+    {
+      "path": "scripts/artifact_relational/parallel_selectivity.py",
+      "bytes": 18615
+    },
+    {
+      "path": "scripts/artifact_relational/residual_regularization.py",
+      "bytes": 15833
+    },
+    {
+      "path": "scripts/artifact_relational/run.py",
+      "bytes": 3497
+    },
+    {
+      "path": "scripts/artifact_relational/specialists.py",
+      "bytes": 13043
+    },
+    {
+      "path": "scripts/artifact_relational/uncertainty.py",
+      "bytes": 3950
+    },
+    {
+      "path": "scripts/artifact_relational/whole_source_natural.py",
+      "bytes": 26240
+    },
+    {
       "path": "scripts/audit_codecfake_candidates.py",
       "bytes": 4670
     },
     {
       "path": "scripts/audit_fusion_candidates.py",
-      "bytes": 7244
+      "bytes": 7301
+    },
+    {
+      "path": "scripts/compare_rawnet2_fusion.py",
+      "bytes": 13766
     },
     {
       "path": "scripts/evaluate_bounded.py",
-      "bytes": 4432
+      "bytes": 3755
+    },
+    {
+      "path": "scripts/evaluate_rawnet2_full.py",
+      "bytes": 15399
     },
     {
       "path": "scripts/expert_benchmark.py",
@@ -3974,12 +4246,32 @@
       "bytes": 1507
     },
     {
+      "path": "scripts/frozen_b2_external.py",
+      "bytes": 10394
+    },
+    {
       "path": "scripts/materialize_development.py",
       "bytes": 865
     },
     {
       "path": "scripts/measurement_controls.py",
       "bytes": 4333
+    },
+    {
+      "path": "scripts/ontology_dual_run.py",
+      "bytes": 1537
+    },
+    {
+      "path": "scripts/ontology_followup_run.py",
+      "bytes": 7790
+    },
+    {
+      "path": "scripts/ontology_research_stages.py",
+      "bytes": 11768
+    },
+    {
+      "path": "scripts/paired_relation_run.py",
+      "bytes": 2194
     },
     {
       "path": "scripts/pilot_summary.py",
@@ -3999,7 +4291,7 @@
     },
     {
       "path": "scripts/recompute_predictions.py",
-      "bytes": 10045
+      "bytes": 10236
     },
     {
       "path": "scripts/report_expert_benchmark.py",
@@ -4007,7 +4299,7 @@
     },
     {
       "path": "scripts/report_round1_tests.py",
-      "bytes": 11843
+      "bytes": 12018
     },
     {
       "path": "scripts/reproduce_smoke.py",
@@ -4015,7 +4307,7 @@
     },
     {
       "path": "scripts/round1_batch.py",
-      "bytes": 33439
+      "bytes": 34226
     },
     {
       "path": "scripts/run_bounded.py",
@@ -4028,6 +4320,18 @@
     {
       "path": "scripts/stage_run.py",
       "bytes": 1371
+    },
+    {
+      "path": "scripts/train_rawnet2_single.py",
+      "bytes": 16836
+    },
+    {
+      "path": "tests/test_acoustic_screen_masks.py",
+      "bytes": 3049
+    },
+    {
+      "path": "tests/test_artifact_residual_regularization.py",
+      "bytes": 2664
     },
     {
       "path": "tests/test_audio_decode.py",
@@ -4055,7 +4359,7 @@
     },
     {
       "path": "tests/test_independent_metrics.py",
-      "bytes": 1785
+      "bytes": 2213
     },
     {
       "path": "tests/test_inference_batch.py",
@@ -4075,7 +4379,7 @@
     },
     {
       "path": "tests/test_pipeline.py",
-      "bytes": 12268
+      "bytes": 15192
     },
     {
       "path": "tests/test_registry.py",
@@ -4087,15 +4391,15 @@
     },
     {
       "path": "tests/test_round1_batch.py",
-      "bytes": 14455
+      "bytes": 15728
     },
     {
       "path": "tests/test_shareable_audit.py",
-      "bytes": 4044
+      "bytes": 4356
     },
     {
       "path": "tests/test_workflow.py",
-      "bytes": 10315
+      "bytes": 11048
     }
   ],
   "missing": [],

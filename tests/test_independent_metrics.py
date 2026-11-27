@@ -61,3 +61,20 @@ def test_failed_rows_preserved_in_coverage():
     )
     result = independent_metrics(rows)
     assert result["n_requested"] == 5 and result["coverage"] == 0.8
+
+
+@pytest.mark.parametrize(
+    "fields",
+    [
+        {"threshold_space": "unknown"},
+        {
+            "threshold_space": "calibrated_logit_float64",
+            "calibrated_logit": float("nan"),
+        },
+    ],
+)
+def test_independent_working_point_rejects_invalid_space_or_score(fields):
+    rows = table([-2, -1, 1, 2])
+    rows[0].update(fields)
+    with pytest.raises(ValueError):
+        independent_metrics(rows)

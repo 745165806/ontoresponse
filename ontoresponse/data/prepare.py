@@ -17,6 +17,12 @@ ROLES = {
 }
 
 
+def asv_label(label):
+    if label not in ("bonafide", "spoof"):
+        raise ValueError(f"Unknown ASVspoof label {label!r}")
+    return int(label == "spoof")
+
+
 def validate_splits(rows):
     unique(rows)
     ownership = {}
@@ -65,7 +71,7 @@ def prepare(cfg, max_origins=24):
                 "origin_id": ident,
                 "speaker_id": speaker,
                 "source_group": speaker,
-                "label": int(label == "spoof"),
+                "label": asv_label(label),
                 "attack": attack,
                 "audio": str(root / f"ASVspoof2019_LA_dev/flac/{ident}.flac"),
             }

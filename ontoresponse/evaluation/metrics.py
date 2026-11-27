@@ -19,7 +19,12 @@ def metrics(labels, scores, probabilities=None, threshold=None):
     """Report utterance metrics; higher scores indicate spoof, labels are 0/1."""
     y = np.asarray(labels)
     s = np.asarray(scores, dtype=float)
-    if len(y) != len(s) or not len(s) or not np.isfinite(s).all() or set(y) != {0, 1}:
+    if (
+        y.ndim != 1
+        or s.shape != y.shape
+        or not np.isfinite(s).all()
+        or set(y) != {0, 1}
+    ):
         raise ValueError("Metrics need finite scores and both classes")
     out = {
         "n": len(y),
@@ -32,11 +37,19 @@ def metrics(labels, scores, probabilities=None, threshold=None):
     }
     if probabilities is not None:
         prob = np.asarray(probabilities)
+        if (
+            prob.shape != y.shape
+            or not np.isfinite(prob).all()
+            or ((prob < 0) | (prob > 1)).any()
+        ):
+            raise ValueError("Expected one finite probability in [0, 1] per utterance")
         out.update(
             nll=float(log_loss(y, prob, labels=[0, 1])),
             brier=float(np.mean((prob - y) ** 2)),
         )
     if threshold is not None:
+        if not np.isscalar(threshold) or not np.isfinite(threshold):
+            raise ValueError("Expected a finite score threshold")
         pred = s >= threshold
         out.update(
             threshold=float(threshold),
@@ -51,9 +64,17 @@ def choose_threshold(labels, probabilities, role, target_fpr=0.01):
     if role not in ("fusion_val", "threshold"):
         raise ValueError("Operating threshold requires development data")
     y = np.asarray(labels)
-    p = np.asarray(probabilities)
-    if set(y) != {0, 1} or not np.isfinite(p).all():
+    p = np.asarray(probabilities, dtype=float)
+    if (
+        y.ndim != 1
+        or p.shape != y.shape
+        or set(y) != {0, 1}
+        or not np.isfinite(p).all()
+        or ((p < 0) | (p > 1)).any()
+    ):
         raise ValueError("Invalid threshold observations")
+    if not 0 < target_fpr < 1:
+        raise ValueError("target_fpr must be between zero and one")
     candidates = np.unique(np.r_[p, np.nextafter(p.max(), np.inf)])
     allowed = [x for x in candidates if (p[y == 0] >= x).mean() <= target_fpr]
     threshold = float(min(allowed))
@@ -63,7 +84,7 @@ def choose_threshold(labels, probabilities, role, target_fpr=0.01):
         "target_dev_fpr": target_fpr,
         "actual_dev_fpr": float((p[y == 0] >= threshold).mean()),
         "n_dev_bonafide": int((y == 0).sum()),
-        "low_fpr_estimate_supported": int((y == 0).sum()) >= int(1 / target_fpr),
+        "low_fpr_estimate_supported": 1 / int((y == 0).sum()) <= target_fpr,
     }
 
 

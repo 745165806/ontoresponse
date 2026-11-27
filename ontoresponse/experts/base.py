@@ -112,11 +112,12 @@ class FrozenExpert:
         else:
             module = load_module(source)
             config = yaml.safe_load((repo / spec["config"]).read_text())
-            self.model = (
-                module.Model(config["model_config"])
-                if kind == "aasist"
-                else module.RawNet2(config["model"])
-            )
+            if kind == "aasist":
+                self.model = module.Model(config["model_config"])
+            elif kind == "rawnet2_author":
+                self.model = module.RawNet(config["model"], self.device)
+            else:
+                self.model = module.RawNet2(config["model"])
         # Trusted, user-owned checkpoints; never load untrusted remote pickle.
         state = torch.load(cp, map_location="cpu", weights_only=False)
         self.training_record = {}
@@ -141,7 +142,16 @@ class FrozenExpert:
                 "bonafide": spec["bonafide_index"],
             }:
                 raise Blocked("Checkpoint class mapping contradicts configured mapping")
-            if not state.get("global_step", 0):
+            if kind == "rawnet2_author":
+                if (
+                    not state.get("epoch", 0)
+                    or state.get("selection") != "full official dev only"
+                    or (spec["spoof_index"], spec["bonafide_index"]) != (0, 1)
+                ):
+                    raise Blocked(
+                        "Expected the author RawNet2 checkpoint selected on official dev"
+                    )
+            elif not state.get("global_step", 0):
                 raise Blocked("No evidence of task training in project checkpoint")
             state = state[spec["state_key"]]
         self.model.load_state_dict(state, strict=True)
@@ -168,7 +178,7 @@ class FrozenExpert:
                 self._hidden = args[0].detach().clone()
 
             self._hook = self.model.out_layer.register_forward_pre_hook(capture)
-        elif kind == "rawnet2":
+        elif kind in ("rawnet2", "rawnet2_author"):
 
             def capture(module, args, output):
                 self._hidden = output.detach().clone()
@@ -338,7 +348,7 @@ class FrozenExpert:
             handle = self.model.out_layer.register_forward_pre_hook(
                 lambda m, args: captured.append(args[0].detach().clone())
             )
-        elif self.kind == "rawnet2":
+        elif self.kind in ("rawnet2", "rawnet2_author"):
             handle = self.model.fc1_gru.register_forward_hook(
                 lambda m, args, out: captured.append(out.detach().clone())
             )
@@ -356,7 +366,7 @@ class FrozenExpert:
             self._hook = self.model.out_layer.register_forward_pre_hook(
                 lambda m, args: setattr(self, "_hidden", args[0].detach().clone())
             )
-        elif self.kind == "rawnet2":
+        elif self.kind in ("rawnet2", "rawnet2_author"):
             self._hook = self.model.fc1_gru.register_forward_hook(
                 lambda m, args, out: setattr(self, "_hidden", out.detach().clone())
             )

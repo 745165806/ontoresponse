@@ -9,7 +9,6 @@ import torch
 import yaml
 
 from ontoresponse.common import atomic_json, read_jsonl
-from ontoresponse.evaluation.metrics import paired_macro_bootstrap
 from ontoresponse.evaluation.report import paired_report
 from ontoresponse.evaluation.workflow import calibrate, evaluate, freeze
 from ontoresponse.evidence.extract import extract
@@ -72,25 +71,8 @@ def main():
     for seed in (17, 29, 43):
         a = predictions[("typed_response", seed)]
         b = predictions[(variants[0][0], seed)]
-        common = [
-            (x, y)
-            for x, y in zip(a, b, strict=True)
-            if x["status"] == y["status"] == "scored"
-        ]
-        if any(x["id"] != y["id"] for x, y in common):
-            raise ValueError("Unpaired IDs")
         paired = paired_report(a, b, replicates=2000)
-        if common:
-            macro = paired_macro_bootstrap(
-                [x["label"] for x, y in common],
-                [x["logit"] for x, y in common],
-                [y["logit"] for x, y in common],
-                [x["source_group"] for x, y in common],
-                [x["condition"] for x, y in common],
-                replicates=2000,
-            )
-        else:
-            macro = None
+        macro = paired.pop("primary_macro")
         comparisons.append({"seed": seed, "paired": paired, "primary_macro": macro})
     atomic_json(
         root / "external-results.json",

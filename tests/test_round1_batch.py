@@ -4,6 +4,7 @@ import threading
 import time
 from dataclasses import replace
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 import pytest
@@ -59,6 +60,12 @@ def test_progress_and_hidden_are_not_in_la_eval(tmp_path):
     )
     assert [r["id"] for r in rows] == ["2021LA:a"]
     assert rows[0]["official_phase"] == "eval" and rows[0]["role"] == "test"
+    path.write_text("s a none loc A07 unknown notrim eval\n")
+    with pytest.raises(ValueError, match="Unknown ASVspoof label"):
+        evaluation_rows(
+            {"data": {"asv2021la": str(tmp_path), "asv2021la_keys": str(path)}},
+            "asv2021_la",
+        )
 
 
 def test_partial_probe_failure_cannot_be_silently_packed():
@@ -152,9 +159,12 @@ def test_completed_parts_survive_changed_worker_count_without_reextraction(tmp_p
     )
     rows = [dict(id=str(i)) for i in range(10)]
     paths = [tmp_path / "test/parts" / f"{i:05d}" / "evidence.pt" for i in range(5)]
-    for path in paths:
+    for i, path in enumerate(paths):
         path.parent.mkdir(parents=True)
-        path.write_bytes(b"Already packed; no inference in this unit test")
+        part = rows[2 * i : 2 * i + 2]
+        torch.save(
+            {"batch": SimpleNamespace(ids=[r["id"] for r in part], audit=part)}, path
+        )
     with patch(
         "subprocess.run", side_effect=AssertionError("Completed parts must be reused")
     ):
@@ -165,6 +175,14 @@ def test_completed_parts_survive_changed_worker_count_without_reextraction(tmp_p
         )
     with pytest.raises(ValueError, match="1..4"):
         extract_parts(cfg, rows, "test", workers_per_gpu=5)
+    manifest = tmp_path / "test/manifest.jsonl"
+    original = manifest.read_bytes()
+    with pytest.raises(ValueError, match="Existing manifest"):
+        extract_parts(cfg, list(reversed(rows)), "test")
+    assert manifest.read_bytes() == original
+    torch.save({"batch": SimpleNamespace(ids=["0", "1"], audit=rows[2:4])}, paths[0])
+    with pytest.raises(ValueError, match="Packed evidence"):
+        extract_parts(cfg, rows, "test")
 
 
 def test_test_only_requires_all_final_models_and_cannot_enter_training(tmp_path):
@@ -189,6 +207,11 @@ def test_test_only_requires_all_final_models_and_cannot_enter_training(tmp_path)
     ):
         evaluate_ready_models(cfg, 3)
         score.assert_called_once_with(cfg, [str(checkpoint)], 3, None, None, False)
+    (tmp_path / "models-ready.json").write_text(
+        json.dumps(dict(checkpoints=[str(checkpoint)] * 2))
+    )
+    with pytest.raises(ValueError, match="final checkpoints"):
+        evaluate_ready_models(cfg)
 
 
 def test_test_eer_report_rejects_partial_data_and_requires_all_seeds(tmp_path):
@@ -305,7 +328,8 @@ def test_progress_counts_out_of_order_final_short_part(tmp_path):
 
 
 @pytest.mark.parametrize(
-    "change", [None, "missing", "duplicate", "label", "observation", "eer"]
+    "change",
+    [None, "missing", "duplicate", "label", "observation", "eer", "nan", "expert_eer"],
 )
 def test_full_prediction_recalculation_checks_protocol_and_shared_observations(
     tmp_path, monkeypatch, change
@@ -358,6 +382,10 @@ def test_full_prediction_recalculation_checks_protocol_and_shared_observations(
                 records[0]["expert_margins"]["e"] = 0.2
             if change == "eer":
                 report["eer"] = 0.4
+            if change == "nan":
+                report["eer"] = float("nan")
+            if change == "expert_eer":
+                report["original_expert_margins"] = {"e": {"eer": float("nan")}}
         (folder / "report.json").write_text(json.dumps(report))
         (folder / "per_utterance_predictions.jsonl").write_text(
             "".join(json.dumps(r) + "\n" for r in records)

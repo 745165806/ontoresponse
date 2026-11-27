@@ -64,3 +64,15 @@ python -m pytest -q
 2026-11-12整理前的状态、计划与一次性脚本恢复说明在[docs/history](docs/history/README.md)。原实验输出和冻结证据保留，生成的构建文件与字节码缓存已清理。GitHub仓库：[745165806/ontoresponse](https://github.com/745165806/ontoresponse)。
 
 公开上传默认每文件不超过1MiB，包含当前源码与小型报告；完整benchmark逐条分数、音频、模型、缓存与归档留在本地。旧576条公开融合预测可独立重算，新benchmark公开汇总不包含完整分数。发布范围见[PUBLICATION.md](PUBLICATION.md)。导出只列文件名和大小，不再生成SHA清单。
+
+## 声学融合和来源配对实验
+
+| 入口 | 用途 |
+|---|---|
+| `scripts/ontology_dual_run.py` | 普通融合、条件声学融合和属性关系学习 |
+| `scripts/ontology_followup_run.py` | A-Mean、SSL 末两层适配和扩展评价 |
+| `scripts/ontology_research_stages.py` | 属性补全、周期证据和组件监督 |
+| `scripts/frozen_b2_external.py` | 锁定 B2 模型的跨来源评分 |
+| `scripts/paired_relation_run.py` | 同数据 C、正确配对 P、同批错配 W 的训练、选点、审计与复算 |
+
+配对实验沿用此前实际运行生成的配置、清单、冻结前缀和按种子保存的父 checkpoint。恢复已有实验时，在项目根目录运行 `python -u scripts/paired_relation_run.py all --resume`。从已保存分数复算使用 `python -u scripts/paired_relation_run.py report`。公开源码中的权重与音频路径需对应到本地资产。TTA、CoSG 和 STOPA 的位置可分别用 `ONTORESPONSE_TTA_ROOT`、`ONTORESPONSE_COSG_ROOT`、`ONTORESPONSE_STOPA_ROOT` 指定，TTA 的独立 Python 可用 `ONTORESPONSE_TTA_PYTHON` 指定。

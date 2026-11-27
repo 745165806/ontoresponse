@@ -304,7 +304,17 @@ def test_calibration_isolated_and_monotonic():
     )
 
 
-def test_full_coverage_and_recomputation():
+@pytest.mark.parametrize(
+    ("threshold_space", "threshold"),
+    [
+        (None, 0.5),
+        ("calibrated_probability", 0.5),
+        ("calibrated_probability_float32", 0.5),
+        ("calibrated_logit_float64", 0.0),
+        ("raw_logit", 0.0),
+    ],
+)
+def test_full_coverage_and_recomputation(threshold_space, threshold):
     rows = [
         {
             "id": str(i),
@@ -312,7 +322,7 @@ def test_full_coverage_and_recomputation():
             "label": y,
             "logit": s,
             "p": p,
-            "threshold": 0.5,
+            "threshold": threshold,
             "condition": "aac",
             "source_group": "g" + str(i // 2),
         }
@@ -320,6 +330,12 @@ def test_full_coverage_and_recomputation():
             [(0, -2, 0.1), (1, 2, 0.9), (0, -1, 0.2), (1, 1, 0.8)]
         )
     ]
+    if threshold_space is not None:
+        for row in rows:
+            row["threshold_space"] = threshold_space
+            if threshold_space == "calibrated_logit_float64":
+                row["calibrated_logit"] = row["logit"]
+                row["logit"] += 3
     rows.append(
         {
             "id": "failed",
@@ -327,7 +343,6 @@ def test_full_coverage_and_recomputation():
             "label": 1,
             "p": None,
             "logit": None,
-            "threshold": 0.5,
             "condition": "aac",
             "source_group": "g3",
         }
@@ -338,13 +353,71 @@ def test_full_coverage_and_recomputation():
         and report["N_scored"] == 4
         and report["N_failed"] == 1
     )
-    assert report["unseen_macro_eer"] == 0 and report["failure_policy_bounds"][
-        "tpr"
-    ] == [2 / 3, 1.0]
+    condition = report["conditions"]["aac"]
+    assert condition["actual_fpr"] == 0 and condition["actual_tpr"] == 1
+    assert condition["eer"] == report["unseen_macro_eer"] == 0
+    assert report["failure_policy_bounds"] == {"fpr": [0.0, 0.0], "tpr": [2 / 3, 1.0]}
     paired = paired_report(rows, copy.deepcopy(rows), 30)
     assert paired["N_common_scored"] == 4
     boot = paired["condition_bootstrap"]["aac"]
     assert boot["ci95"] == [0.0, 0.0] and boot["independent_groups"] == 2
+
+
+@pytest.mark.parametrize(
+    ("fields", "error"),
+    [
+        ({"threshold_space": "calibrated_logit_typo"}, "Unknown threshold_space"),
+        ({"threshold_space": None}, "Unknown threshold_space"),
+        ({"threshold_space": "calibrated_logit_float64"}, "Missing calibrated_logit"),
+        ({"threshold": float("inf")}, "Nonfinite or invalid threshold"),
+        ({"p": float("nan")}, "Nonfinite or invalid p"),
+    ],
+)
+def test_report_rejects_invalid_threshold_rows(fields, error):
+    row = dict(
+        id="example",
+        status="scored",
+        condition="aac",
+        label=0,
+        logit=-2,
+        p=0.1,
+        threshold=0.5,
+    )
+    with pytest.raises(ValueError, match=error):
+        summarize([dict(row, **fields)])
+
+
+@pytest.mark.parametrize("status", ["scored", "review"])
+def test_macro_does_not_drop_undefined_condition(status):
+    rows = [
+        dict(
+            id=str(y),
+            condition="aac",
+            status="scored",
+            label=y,
+            p=float(y),
+            logit=float(y),
+            threshold=0.5,
+            source_group="g",
+        )
+        for y in (0, 1)
+    ]
+    rows.append(dict(rows[0], id="extra", condition="opus", status=status))
+    report = summarize(rows)
+    assert report["unseen_macro_eer"] is None
+    assert report["conditions"]["aac"]["eer"] == 0
+    assert report["conditions"]["opus"]["status"] == "undefined"
+    paired = paired_report(rows, list(reversed(rows)), replicates=2)
+    assert paired["primary_macro"] is None
+    assert paired["condition_bootstrap"]["opus"]["ci95"] is None
+
+
+@pytest.mark.parametrize("p", [[[0.2], [0.8]], [1.1, 0.8], [0.2, float("nan")]])
+def test_invalid_probability_vectors(p):
+    with pytest.raises(ValueError, match="probability"):
+        metrics([0, 1], [-2, 2], p)
+    with pytest.raises(ValueError, match="threshold observations"):
+        choose_threshold([0, 1], p, "fusion_val")
 
 
 def test_merge_preserves_every_request_and_rejects_loss_or_duplication(tmp_path):
@@ -362,3 +435,10 @@ def test_merge_preserves_every_request_and_rejects_loss_or_duplication(tmp_path)
         merge([first], manifest, destination)
     with pytest.raises(ValueError):
         merge([first, first, second], manifest, destination)
+
+
+def test_fixed_point_resolution_and_invalid_threshold():
+    point = choose_threshold([0, 0, 0, 1], [0.1, 0.2, 0.3, 0.9], "fusion_val", 0.3)
+    assert not point["low_fpr_estimate_supported"]
+    with pytest.raises(ValueError, match="finite score threshold"):
+        metrics([0, 1], [-1, 1], threshold=float("nan"))

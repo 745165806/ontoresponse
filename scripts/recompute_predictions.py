@@ -23,14 +23,18 @@ def sigmoid(v):
 
 def decision(r):
     space = r.get("threshold_space", "calibrated_probability")
-    value = (
-        r["calibrated_logit"]
-        if space.startswith("calibrated_logit")
-        else r["logit"]
-        if space == "raw_logit"
-        else r["p"]
-    )
-    return value >= r["threshold"]
+    if space in ("calibrated_probability", "calibrated_probability_float32"):
+        key = "p"
+    elif space == "calibrated_logit_float64":
+        key = "calibrated_logit"
+    elif space == "raw_logit":
+        key = "logit"
+    else:
+        raise ValueError(f"Unknown threshold_space {space!r}")
+    for field in (key, "threshold"):
+        if not isinstance(r.get(field), (int, float)) or not math.isfinite(r[field]):
+            raise ValueError(f"Missing or nonfinite {field}")
+    return r[key] >= r["threshold"]
 
 
 def independent_metrics(records):
@@ -74,8 +78,6 @@ def independent_metrics(records):
         for r in scored
     ) / len(scored)
     brier = sum((r["p"] - r["label"]) ** 2 for r in scored) / len(scored)
-    fp = sum(decision(r) for r in scored if r["label"] == 0)
-    tp = sum(decision(r) for r in scored if r["label"] == 1)
     bona = [r["logit"] for r in scored if r["label"] == 0]
     spoof = [r["logit"] for r in scored if r["label"] == 1]
     auroc = sum((a > b) + 0.5 * (a == b) for a in spoof for b in bona) / (n0 * n1)

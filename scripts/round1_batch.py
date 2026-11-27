@@ -25,7 +25,7 @@ import torch
 import yaml
 
 from ontoresponse.common import atomic_json, compute_device, read_jsonl, write_jsonl
-from ontoresponse.data.prepare import validate_splits
+from ontoresponse.data.prepare import asv_label, validate_splits
 from ontoresponse.evaluation.metrics import metrics
 from ontoresponse.evidence.cache import Cache
 from ontoresponse.evidence.dataset import EvidenceBatch, load_batch, origin_weights
@@ -112,7 +112,7 @@ def test_rows(cfg, dataset):
                     id=ident,
                     audio=str(root / f"ASVspoof2019_LA_eval/flac/{ident}.flac"),
                     speaker_id="2019-eval:" + speaker,
-                    label=int(label == "spoof"),
+                    label=asv_label(label),
                     condition="no_new_processing",
                     attack=attack,
                 )
@@ -129,7 +129,7 @@ def test_rows(cfg, dataset):
                     id="2021LA:" + ident,
                     audio=str(Path(data["asv2021la"]) / "flac" / (ident + ".flac")),
                     speaker_id="2021-la:" + speaker,
-                    label=int(label == "spoof"),
+                    label=asv_label(label),
                     condition=codec,
                     transmission=transmission,
                     attack=attack,
@@ -230,9 +230,23 @@ def extract_parts(
         raise ValueError("Extraction part exceeds explicit pilot working-set budget")
     if len(rows) > settings["max_dataset_origins"]:
         raise ValueError("Dataset budget exceeded")
-    write_jsonl(root / "manifest.jsonl", rows)
     chunks = [rows[i : i + size] for i in range(0, len(rows), size)]
     paths = [root / "parts" / f"{i:05d}" / "evidence.pt" for i in range(len(chunks))]
+    manifest = root / "manifest.jsonl"
+    if manifest.exists() and read_jsonl(manifest) != rows:
+        raise ValueError("Existing manifest differs from requested evidence")
+    existing = set((root / "parts").glob("*/evidence.pt"))
+    if existing.difference(paths):
+        raise ValueError("Unexpected packed evidence outside requested parts")
+    for path, part in zip(paths, chunks):
+        if path in existing:
+            batch = torch.load(path, map_location="cpu", weights_only=False, mmap=True)[
+                "batch"
+            ]
+            if batch.audit != part or batch.ids != [r["id"] for r in part]:
+                raise ValueError(f"Packed evidence differs from requested rows: {path}")
+    if not manifest.exists():
+        write_jsonl(manifest, rows)
     lock = threading.Lock()
 
     def process_part(index, device):
@@ -708,8 +722,10 @@ def evaluate_ready_models(
         for name in cfg["batch"]["models"]
         for seed in cfg["batch"]["seeds"]
     }
-    if {Path(p).parent.name for p in checkpoints} != expected or any(
-        not Path(p).is_file() for p in checkpoints
+    if (
+        len(checkpoints) != len(expected)
+        or {Path(p).parent.name for p in checkpoints} != expected
+        or any(not Path(p).is_file() for p in checkpoints)
     ):
         raise ValueError("Missing final checkpoints; test-only mode never retrains")
     if not (root / "selection.json").is_file():

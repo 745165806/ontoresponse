@@ -52,6 +52,7 @@ def test_shareable_zip_has_no_audio_weights_paths_and_recomputes(tmp_path):
                 "condition": "original",
             }
         )
+    rows[0].update(threshold_space="raw_logit", threshold=0.0)
     (run / "per_utterance_predictions.jsonl").write_text(
         "".join(json.dumps(r) + "\n" for r in rows)
     )
@@ -65,6 +66,14 @@ def test_shareable_zip_has_no_audio_weights_paths_and_recomputes(tmp_path):
         assert not any(Path(name).suffix in (".pt", ".wav") for name in z.namelist())
         assert not any(PERSONAL.search(z.read(name).decode()) for name in z.namelist())
         z.extractall(unpack)
+    exported = [
+        json.loads(line)
+        for line in (unpack / "audit/predictions.jsonl").read_text().splitlines()
+    ]
+    assert (
+        next(r for r in exported if r["threshold_space"] == "raw_logit")["prediction"]
+        == 0
+    )
     result = subprocess.run(
         [sys.executable, "audit_recompute.py"],
         cwd=unpack,

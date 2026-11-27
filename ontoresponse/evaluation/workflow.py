@@ -146,6 +146,8 @@ def evaluate(cfg, checkpoint, index, manifest, lock_path=None, output=None):
         raise ValueError("Evaluation plan belongs to another trained model")
     if lock["calibration"]["calibration"] != current["calibration"]["calibration"]:
         raise ValueError("Evaluation plan uses a different calibration")
+    if lock["calibration"]["threshold"] != current["calibration"]["threshold"]:
+        raise ValueError("Evaluation plan uses a different operating threshold")
     cp, model, stats, reg = restore(checkpoint, compute_device(cfg))
     from ..evidence.cache import Cache
     from ..ontology.registry import validate_evidence
@@ -176,6 +178,7 @@ def evaluate(cfg, checkpoint, index, manifest, lock_path=None, output=None):
                 "logit": float(out.logits[i]) if observed else None,
                 "p": float(probs[i]) if observed else None,
                 "threshold": threshold,
+                "threshold_space": "calibrated_probability",
                 "model_id": cp.get("run_id", Path(checkpoint).parent.name),
             }
         )

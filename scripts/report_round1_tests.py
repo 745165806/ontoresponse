@@ -94,6 +94,7 @@ def summarize_tests(root, seeds=(17, 29, 43)):
         limitations=[
             "integration_pretrained; experts exposed to ASV2019 development",
             "RawNet2 supervision provenance unknown",
+            "ASV2019 LA and ASV2021 LA eval share mapped acoustic sources",
             "Only full requested datasets are summarized; no test-based selection",
         ],
     )
@@ -139,7 +140,7 @@ def write_summary(root):
         "",
         "完整样本数：2019 LA eval 71237；2021 LA eval阶段148176（不混入progress/hidden）；ITW 31779。",
         "",
-        "限制：预训练专家已使用2019开发数据，RawNet2监督来源未知；测试结果不用于重新选择模型或探针。",
+        "2019 LA 与 2021 LA 测试集含共同声学来源。三个 seed 的标准差描述训练随机性。预训练专家已使用2019开发数据，RawNet2监督来源未知。",
     ]
     (root / "TEST_EER.md").write_text("\n".join(lines) + "\n")
     return report
@@ -215,7 +216,7 @@ def verify_predictions(cfg, dataset, official_metric):
             raise ValueError("Incomplete saved report for " + name)
         recomputed = metrics(labels, scores)
         for key in ("eer", "auroc", "spoof_auprc"):
-            if abs(recomputed[key] - report[key]) > 1e-12:
+            if not math.isclose(recomputed[key], report[key], rel_tol=0, abs_tol=1e-12):
                 raise ValueError(
                     "Saved metric differs from predictions: " + name + " " + key
                 )
@@ -234,14 +235,6 @@ def verify_predictions(cfg, dataset, official_metric):
         if not experts:
             for expert, values in raw_scores.items():
                 calculated = metrics(labels, values)
-                if (
-                    abs(
-                        calculated["eer"]
-                        - report["original_expert_margins"][expert]["eer"]
-                    )
-                    > 1e-12
-                ):
-                    raise ValueError("Saved expert EER differs: " + expert)
                 reference = official_eer(
                     dict(official_metric=official_metric), labels, -np.array(values)
                 )
@@ -249,6 +242,14 @@ def verify_predictions(cfg, dataset, official_metric):
                     eer_percent=calculated["eer"] * 100,
                     nearest_det_eer_percent=reference["eer_percent"],
                 )
+        for expert, values in experts.items():
+            if not math.isclose(
+                values["eer_percent"] / 100,
+                report["original_expert_margins"][expert]["eer"],
+                rel_tol=0,
+                abs_tol=1e-12,
+            ):
+                raise ValueError("Saved expert EER differs: " + expert)
     result = dict(
         status="passed",
         dataset=dataset,

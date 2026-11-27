@@ -1,0 +1,33 @@
+output: reports/acoustic-concept-full/run-20261125-094936
+selection:
+  mode: A
+  domains: [dev19_no_known_overlap, dev_vcc]
+  domain_weights: [0.5, 0.5]
+  threshold_role: dev19_no_known_overlap
+  expected_dev19_selected: 16483
+  expected_dev19_selected_real: 1505
+task: OntoResponse_Full_GPU_Codex_Task_20261124.txt
+source_run: reports/artifact-relational-asv19/run-20261122-lsf
+source_config: configs/round1-batch.yaml
+roles:
+  fit: [train, 25380]
+  dev19: [dev, 24844]
+  dev_vcc: [df_selection, 2468]
+  check_vcc: [df_selection, 2398]
+  history19: [asv2019_eval, 71237]
+  history21la: [asv2021_la, 148176]
+  history_itw: [inthewild, 31779]
+frozen: {models: [S-feat, A16-N, G, F, R, R-shared, R-shuffle], lr: [0.0003, 0.001], epochs: 20, effective_batch: 64}
+adapt: {models: [S-feat, F, R], lr: [0.000001, 0.000005], head_lr: 0.0001, epochs: 10, effective_batch: 32, last_blocks: 2}
+linear: {l2: [0.0001, 0.01], maxiter: 1000, gtol: 0.00000001, min_a: 0.000001}
+training: {seeds: [17, 29, 43], grad_clip: 5, weight_decay: 0.0001, dropout: 0.1, loss: balanced_BCE, optimizer: AdamW, scheduler: null}
+frontend: {sr: 16000, samples: 64600, crop_start: 0, window: 400, hop: 160, nfft: 512, preemphasis: 0.97, filters: 70, cepstra: 20, phase_bins: [1,255], phase_relative_power: 0.000001, phase_floor: 0.000000000001}
+network: {windows: 16, hidden: 64, heads: 4, ffn: 128, relations: [same_window_ssl_acoustic, same_window_envelope_dynamics, same_window_phase_spectral, same_view_adjacent], graph_seed: 137, dropout: 0.1}
+evaluation: {target_dev_fpr: 0.01, retrospective_fpr: [0.005,0.01,0.02,0.05], case_seed: 137, cases_per_class_domain: 8, historical_exposure: true}
+cache: {max_gib: 80, max_free_fraction: 0.5, frames: float16, prefix: float32, waveform: float32}
+ontology:
+  ssl: {measurement: last SSL contextual frame entering AASIST, valid: entire convolutional receptive field within real samples}
+  envelope: {measurement: 20 static LFCC including c0, valid: entire 400-sample physical window}
+  dynamics: {measurement: first and second time regression of LFCC, valid: all physical frames t-4 through t+4}
+  phase: {measurement: normalized adjacent-frame cross-spectrum and bin mask, valid: adjacent real frames and at least one jointly powered bin}
+  edges: {r1: ssl and acoustic in same window, r2: envelope and dynamics in same window, r3: phase and other acoustic in same window, r4: adjacent windows in same view}

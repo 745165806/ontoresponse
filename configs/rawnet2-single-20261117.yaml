@@ -1,0 +1,23 @@
+data_root: data/asvspoof2019/LA
+output: reports/rawnet2-single-20261117
+cache: /tmp/ontoresponse-rawnet2-audio-20261117
+model_source: external/rawnet2_author/model.py
+model_config: external/rawnet2_author/model_config_RawNet2.yaml
+official_metric: ../aasist/evaluation.py
+seed: 1234
+epochs: 100
+learning_rate: 0.0001
+weight_decay: 0.0001
+class_weights: [1.0, 9.0]
+samples: 64600
+# 作者模型YAML写nb_samp=64000，但官方main.py实际pad默认值为64600；
+# 本实验按可执行训练入口复现。
+crop_reference: author_main_py_pad_default
+batch_candidates: [32, 64, 128]
+batch_size: 64
+eval_batch_size: 128
+workers: 8
+threads: 4
+paper_reference_eer_percent: 5.64
+paper_url: https://www.eurecom.fr/publication/6395/download/sec-publi-6395.pdf
+author_code_url: https://github.com/eurecom-asp/rawnet2-antispoofing

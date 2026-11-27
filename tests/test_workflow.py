@@ -272,3 +272,21 @@ def test_frozen_training_and_calibration_cannot_be_overwritten(tmp_path):
         cp.read_bytes() == before
         and (cp.parent / "calibration.json").read_bytes() == cal_before
     )
+
+
+def test_freeze_threshold_drift_stops_before_scoring(tmp_path, monkeypatch):
+    from ontoresponse.evaluation import workflow
+
+    current = {
+        "run_id": "model",
+        "calibration": {"calibration": {"scale": 1}, "threshold": {"threshold": 0.8}},
+    }
+    frozen = dict(
+        current, calibration=dict(current["calibration"], threshold={"threshold": 0.2})
+    )
+    path = tmp_path / "freeze.json"
+    path.write_text(json.dumps(frozen))
+    monkeypatch.setattr(workflow, "evaluation_plan", lambda *args: current)
+    monkeypatch.setattr(workflow, "check_lock", lambda *args: None)
+    with pytest.raises(ValueError, match="different operating threshold"):
+        workflow.evaluate({}, "model.pt", None, None, path)

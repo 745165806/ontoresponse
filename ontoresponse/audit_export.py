@@ -7,6 +7,7 @@ import zipfile
 from pathlib import Path
 
 from .common import digest, read_jsonl
+from .evaluation.report import _at_or_above_threshold
 
 TEXT = {
     ".py",
@@ -152,11 +153,7 @@ def export_audit(root, destination, *, max_file_bytes=None):
             prob = row.get("p_calibrated", row.get("p"))
             z = row.get("calibrated_logit")
             prediction = (
-                (
-                    int(z >= row["threshold"])
-                    if space.startswith("calibrated_logit")
-                    else int(prob >= row["threshold"])
-                )
+                int(_at_or_above_threshold(dict(row, logit=raw, p=prob)))
                 if ok
                 else None
             )

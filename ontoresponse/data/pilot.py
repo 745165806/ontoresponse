@@ -7,7 +7,7 @@ from pathlib import Path
 from ..common import Blocked, atomic_json, digest, read_jsonl, write_jsonl
 from ..transforms.probes import audio_hash
 from .audio import read_audio
-from .prepare import validate_splits
+from .prepare import asv_label, validate_splits
 
 
 def check_pilot_budget(cfg):
@@ -70,7 +70,7 @@ def prepare_pilot(cfg):
                 "origin_id": ident,
                 "source_group": speaker,
                 "speaker_id": speaker,
-                "label": int(label == "spoof"),
+                "label": asv_label(label),
                 "attack": attack,
                 "audio": str(root / f"ASVspoof2019_LA_dev/flac/{ident}.flac"),
                 "condition": "no_new_processing",
