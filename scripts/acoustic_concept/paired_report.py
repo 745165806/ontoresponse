@@ -222,14 +222,14 @@ def report():
     lines+=['',f'Q(0.1)={screen["Q"]["0.1"]:.5f}%，Q(1.0)={screen["Q"]["1.0"]:.5f}%。Q 对 P/W 等权。无信号停止条件为 {screen["no_signal"]}。','',
             f'seed17 固定共同强度时，开发 J 的 P−W 差值为 {common_gap:+.5f} 个百分点。若两组各用自己的最佳强度，差值为 {best_gap:+.5f} 个百分点，相对次序{"保持一致" if same_direction else "发生改变"}。固定共同强度的 P 对最佳 W 的差值为 {selected_p["J"]-best_w["J"]:+.5f} 个百分点。此补充比较仅使用开发集。','',
             '## 全量评分与直接对照','', 'EER 按同 seed 实例求均值。差值为百分点，负值表示误差降低。FNR@1% 对每个来源的 ROC 做线性插值，固定 FP/FN 使用开发阶段锁定的阈值。历史主表剔除已知训练源的派生项，完整旧清单另存 full 分层。','',
-            '| 面板 | 有效 / 计划 | C EER | P EER | W EER | ΔEER P-C / P-W | ΔFNR@1% P-C / P-W | Δ固定 FPR / FNR 对 C | Δ固定 FPR / FNR 对 W | EER 改善种子数 对 C / W |','|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|']
+            '| 面板 | 有效 / 计划 | 固定 SSL EER | C EER | P EER | W EER | ΔEER P-C / P-W | ΔFNR@1% P-C / P-W | Δ固定 FPR / FNR 对 C | Δ固定 FPR / FNR 对 W | EER 改善种子数 对 C / W |','|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|']
     for role in planned:
         if (role,'C') not in focus:continue
         sc='no_known_training_overlap' if role in SIX else 'full'
         g=[v for v in rows if v['role']==role and v['scope']==sc]
-        means={m:statistics.mean(v['eer'] for v in g if v['mode']==m) for m in ('C','P','W')}
+        means={m:statistics.mean(v['eer'] for v in g if v['mode']==m) for m in ('S-native','C','P','W')}
         c,w=focus[role,'C'],focus[role,'W']
-        lines.append('| '+' | '.join([DISPLAY[role],f"{g[0]['common']:,} / {g[0]['planned']:,}",*(value(means[m]) for m in ('C','P','W')),
+        lines.append('| '+' | '.join([DISPLAY[role],f"{g[0]['common']:,} / {g[0]['planned']:,}",*(value(means[m]) for m in ('S-native','C','P','W')),
             delta(c['eer_mean_delta'])+' / '+delta(w['eer_mean_delta']),delta(c[LOW+'_mean_delta'])+' / '+delta(w[LOW+'_mean_delta']),
             delta(c['fpr_mean_delta'])+' / '+delta(c['fnr_mean_delta']),delta(w['fpr_mean_delta'])+' / '+delta(w['fnr_mean_delta']),
             str(c['eer_wins'])+' / '+str(w['eer_wins'])+'（各 '+str(c['seeds'])+'）'])+' |')
@@ -241,6 +241,8 @@ def report():
             for mode in ('C','P','W'):
                 v=held[tag(mode,seed,0 if mode=='C' else reg['common_lambda'])]
                 lines.append(f'| {seed} | {mode} | {value(v["eer"])} | {value(v[LOW])} | {v["fp"]} / {v["bonafide"]} | {v["fn"]} / {v["spoof"]} |')
+    audit_ids=[{r['id'] for r in read_jsonl(get_manifest(role))} for role in reg['audit_panels']]
+    lines+=['',f'两个内部面板的计划分母合计 {sum(map(len,audit_ids)):,} 个面板条目，共涉及 {len(set.union(*audit_ids)):,} 个不同录音 ID。两个面板共享 {len(set.intersection(*audit_ids)):,} 条真实语音。']
     lines+=['','各面板、生成器、seed 和固定 SSL 的 EER、目标 ROC 漏报、原始阈值、FP/FN 与真假分母见 [逐实例表](metrics/per-instance.csv)。种子间差异衡量训练变化。内部主审计用 1,000 次同源组重采样，每次对所有种子和模型重用相同来源抽样。内部留出面板的区间见 [bootstrap 表](metrics/audit-held-cluster-bootstrap.csv)。','',
             '## 数据、监督与解释边界','',
             f'已核实 {inv["complete_pairs"]:,} 个英语声码器配对。原语音按 train/dev/audit 分为 {inv["source_splits"]}。训练两种生成器共 {inv["panels"]["fit"]:,} 对，完整 TTS 的 {inv["excluded_tts"]:,} 条单列排除。源 ID 及生成器划分先于正式训练。作者由原录音的 Mel 谱重合成，固定抽检记录、全部时长与作者依据见 manifests。 [WaveFake 数据发布与生成流程](https://zenodo.org/records/5642694)','',
@@ -256,6 +258,12 @@ def report():
         rr=[v for v in curves if v['mode']==m and v['lam']==reg['common_lambda']]
         if rr:
             lines.append(f'{m} 在选定强度下，每轮实际有效配对比例为 {min(v["valid_fraction"] for v in rr):.5f}–{max(v["valid_fraction"] for v in rr):.5f}，平均绝对排序导数为 {min(v["ranking_gradient_magnitude"] for v in rr):.5g}–{max(v["ranking_gradient_magnitude"] for v in rr):.5g}，分差大于 5 的比例为 {100*min(v["fraction_gap_gt_5"] for v in rr):.1f}%–{100*max(v["fraction_gap_gt_5"] for v in rr):.1f}%。');lines.append('')
+            final=[v for v in rr if v['epoch']==p['epochs']]
+            lines+=[f'{m} 的最后一个训练 epoch 中，各种子有 {100*min(v["fraction_gap_gt_5"] for v in final):.3f}%–{100*max(v["fraction_gap_gt_5"] for v in final):.3f}% 的有效配对分差超过 5，平均排序导数绝对值为 {min(v["ranking_gradient_magnitude"] for v in final):.2g}–{max(v["ranking_gradient_magnitude"] for v in final):.2g}。','']
+    if ('audit_held','C') in focus and ('audit_held','W') in focus:
+        c=focus['audit_held','C'];w=focus['audit_held','W']
+        if c['eer_mean_delta']<0 and w['eer_mean_delta']>=0:
+            lines+=['在预定的留出家族指标上，加入排序项的 P 改善了普通训练的平均 EER。错误配对 W 的平均 EER 至少同样低。当前证据不足以把这项改善归因于正确的原语音身份，也不足以支持据此扩展到第二骨干或复杂关系模型。','']
     logs=[(f.name,read(f)) for f in (RUN/'logs').glob('*.execution.json')]
     training=[r for name,r in logs if name.startswith('fit-')]
     scoring=[r for name,r in logs if name.startswith('score-') and 'started' in r and 'score' in r['command']]
