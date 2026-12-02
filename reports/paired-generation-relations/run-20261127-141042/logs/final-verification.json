@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-11-27T22:49:06+08:00",
+  "status": "COMPLETE",
+  "score_only_replay_exit_code": 0,
+  "byte_identical_metric_and_fit_tables": 7,
+  "locked_registry_unchanged": true,
+  "native_columns_identical_by_ID": true,
+  "final_model_checkpoints_matched": 9,
+  "fit_configurations": 11,
+  "epochs": 55,
+  "external_panels": 6,
+  "external_coverage": 267857,
+  "internal_panel_entries": 9825,
+  "internal_unique_recordings": 7860,
+  "failed_scoring_ids": 0,
+  "public_repository": "https://github.com/745165806/ontoresponse",
+  "public_branch": "main",
+  "public_commit": "3dd47ea",
+  "related_public_cpu_tests_passed": 100
+}

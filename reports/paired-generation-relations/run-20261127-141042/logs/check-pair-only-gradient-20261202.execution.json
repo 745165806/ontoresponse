@@ -1,0 +1,16 @@
+{
+  "command": [
+    "env",
+    "PYTHONPATH=.:scripts",
+    "CUDA_VISIBLE_DEVICES=${GPU_1_UUID}",
+    "OPENBLAS_NUM_THREADS=1",
+    "OMP_NUM_THREADS=1",
+    "python",
+    "-B",
+    "reports/paired-generation-relations/run-20261127-141042/logs/check-pair-only-gradient-20261202.py"
+  ],
+  "exit_code": 0,
+  "source": "shell session 68010",
+  "separate_post_run_check": true,
+  "optimizer_steps": 0
+}

@@ -1,0 +1,36 @@
+{
+  "domains": [
+    {
+      "common_valid": 2398,
+      "requested": 2398,
+      "role": "check_vcc",
+      "scores": 76736
+    },
+    {
+      "common_valid": 71237,
+      "requested": 71237,
+      "role": "history19",
+      "scores": 2279584
+    },
+    {
+      "common_valid": 148176,
+      "requested": 148176,
+      "role": "history21la",
+      "scores": 4741632
+    },
+    {
+      "common_valid": 31779,
+      "requested": 31779,
+      "role": "history_itw",
+      "scores": 1016928
+    }
+  ],
+  "fit_runs": {
+    "adapt": 12,
+    "frozen": 28,
+    "linear": 2
+  },
+  "model_scores": 8114880,
+  "peak_training_cuda_bytes": 47770931200,
+  "training_gpu_wall_seconds": 19202.969798046746
+}

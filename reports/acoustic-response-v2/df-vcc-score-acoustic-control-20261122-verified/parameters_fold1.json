@@ -1,0 +1,130 @@
+{
+  "feature_names": [
+    "ssl_original_margin",
+    "band_0_2000hz_share_mean",
+    "band_0_2000hz_share_std",
+    "band_2000_4000hz_share_mean",
+    "band_2000_4000hz_share_std",
+    "band_4000_6000hz_share_mean",
+    "band_4000_6000hz_share_std",
+    "band_6000_8000hz_share_mean",
+    "band_6000_8000hz_share_std",
+    "spectral_flatness_median",
+    "spectral_flatness_iqr",
+    "centroid_nyquist_mean",
+    "centroid_nyquist_std",
+    "spectral_shape_flux_mean",
+    "spectral_shape_flux_p90",
+    "spectral_shape_second_difference_mean",
+    "spectral_shape_second_difference_p90"
+  ],
+  "models": {
+    "L_S": {
+      "coefficients": {
+        "ssl_original_margin": 4.3501138191436866
+      },
+      "intercept": 0.8760866807600576
+    },
+    "L_SA": {
+      "coefficients": {
+        "band_0_2000hz_share_mean": -0.313848440205622,
+        "band_0_2000hz_share_std": -0.23939591609181984,
+        "band_2000_4000hz_share_mean": -0.4784914892772026,
+        "band_2000_4000hz_share_std": -0.08412061228752776,
+        "band_4000_6000hz_share_mean": 1.0382463989252166,
+        "band_4000_6000hz_share_std": -0.475988025393125,
+        "band_6000_8000hz_share_mean": 0.08600156067611049,
+        "band_6000_8000hz_share_std": -0.22719003332638035,
+        "centroid_nyquist_mean": 0.15271162080769068,
+        "centroid_nyquist_std": -0.19720870964182174,
+        "spectral_flatness_iqr": -0.5741706283982321,
+        "spectral_flatness_median": -0.36032143648276516,
+        "spectral_shape_flux_mean": 0.3518178996461187,
+        "spectral_shape_flux_p90": -0.03578423913771084,
+        "spectral_shape_second_difference_mean": 0.26494229306711375,
+        "spectral_shape_second_difference_p90": -0.02396527735268748,
+        "ssl_original_margin": 4.631422188418666
+      },
+      "intercept": 0.8552801017020504
+    }
+  },
+  "scaling": {
+    "constant": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "inactive": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "mean": [
+      0.08211129845585674,
+      0.8140170400729403,
+      0.31714022099913564,
+      0.07774551386864914,
+      0.15194355136554805,
+      0.06839252540794405,
+      0.15488243063009577,
+      0.03984492037216114,
+      0.10340800900303293,
+      0.002814873369135995,
+      0.04949328976238121,
+      0.1469834167874069,
+      0.18357267027749913,
+      0.42396519106114283,
+      0.7208533397642896,
+      0.6194340105284937,
+      1.1201593998121098
+    ],
+    "scale": [
+      4.980987445081717,
+      0.0595066085902512,
+      0.05708085984707304,
+      0.03333393918784498,
+      0.05189557392906081,
+      0.030784164334731277,
+      0.051252418734466135,
+      0.030982764818021234,
+      0.06672997869781325,
+      0.0037665152137947807,
+      0.04284482862265599,
+      0.0391219031820488,
+      0.04302209678598357,
+      0.04812486633514636,
+      0.04696520779183709,
+      0.08101461348099105,
+      0.06581322191506037
+    ]
+  },
+  "training_count": 512
+}

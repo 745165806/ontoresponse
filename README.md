@@ -1,5 +1,7 @@
 # OntoResponse
 
+[实验结果与逐种子指标](reports/RESULTS.md)
+
 用冻结鉴伪专家的原始表征、诊断处理响应和类型化关系，输出一条录音的真假logit：**0=bonafide，1=spoof**。
 
 当前已完成真实音频工程闭环、smoke/pilot和三个专家的完整GPU评测。新融合full训练尚未启动；现有结果不能证明本体带来额外检测增益。

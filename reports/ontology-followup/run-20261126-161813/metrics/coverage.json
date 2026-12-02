@@ -1,0 +1,44 @@
+{
+  "check_vcc": {
+    "common": 2398,
+    "new": 43164,
+    "planned": 2398,
+    "reused": 52756
+  },
+  "cosg": {
+    "common": 1797,
+    "new": 71880,
+    "planned": 1797,
+    "reused": 0
+  },
+  "history19": {
+    "common": 71237,
+    "new": 1282266,
+    "planned": 71237,
+    "reused": 1567214
+  },
+  "history21la": {
+    "common": 148176,
+    "new": 2667168,
+    "planned": 148176,
+    "reused": 3259872
+  },
+  "history_itw": {
+    "common": 31779,
+    "new": 572022,
+    "planned": 31779,
+    "reused": 699138
+  },
+  "tiny": {
+    "common": 12470,
+    "new": 498800,
+    "planned": 12470,
+    "reused": 0
+  },
+  "wavefake": {
+    "common": 121083,
+    "new": 4843320,
+    "planned": 121083,
+    "reused": 0
+  }
+}

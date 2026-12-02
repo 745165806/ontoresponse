@@ -1,0 +1,60 @@
+{
+  "started": 1796204219.5774744,
+  "finished": 1796204261.4439209,
+  "command": [
+    "python",
+    "-B",
+    "${PROJECT_ROOT}/reports/paired-generation-relations/run-20261127-141042/logs/check-pair-only-gradient-20261202.py"
+  ],
+  "device": "${GPU_1_UUID}",
+  "input": "first seed17 epoch1 fit batch; no dev/audit inputs",
+  "pairs": 8,
+  "forward_calls": 1,
+  "training_batches": 1,
+  "optimizer_steps": 0,
+  "written_checkpoints": 0,
+  "checked_parameter_versions": 654,
+  "seed": 17,
+  "shared_valid_mask": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "wrong_real_indices": [
+    1,
+    0,
+    3,
+    2,
+    5,
+    4,
+    7,
+    6
+  ],
+  "results": {
+    "P": {
+      "loss": 2.352725028991699,
+      "parameter_gradient_l2": {
+        "detection_head": 5.375431537628174,
+        "penultimate_ssl_block": 18.773958206176758,
+        "last_ssl_block": 0.5099809169769287
+      },
+      "real_logit_gradient_l2": 0.15179190039634705,
+      "fake_logit_gradient_l2": 0.15179190039634705
+    },
+    "W": {
+      "loss": 2.697143077850342,
+      "parameter_gradient_l2": {
+        "detection_head": 8.552675247192383,
+        "penultimate_ssl_block": 75.1424331665039,
+        "last_ssl_block": 3.4140193462371826
+      },
+      "real_logit_gradient_l2": 0.19533191621303558,
+      "fake_logit_gradient_l2": 0.19533191621303558
+    }
+  }
+}

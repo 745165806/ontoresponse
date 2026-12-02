@@ -1,0 +1,30 @@
+asv2019_eval aasist_margin ROC EER=2.080218% AUROC=0.99762878
+asv2019_eval rawnet2_margin ROC EER=6.358599% AUROC=0.97689326
+asv2019_eval response_mlp_seed17 ROC EER=2.284160% AUROC=0.99759399
+asv2019_eval response_mlp_seed29 ROC EER=2.161795% AUROC=0.99791197
+asv2019_eval response_mlp_seed43 ROC EER=2.705642% AUROC=0.99723625
+asv2019_eval ssl_aasist_margin ROC EER=0.611829% AUROC=0.99969572
+asv2019_eval typed_response_seed17 ROC EER=0.489463% AUROC=0.99976737
+asv2019_eval typed_response_seed29 ROC EER=0.516655% AUROC=0.99972891
+asv2019_eval typed_response_seed43 ROC EER=0.516655% AUROC=0.99974326
+asv2019_eval checked 71237 unique predictions, both archived expert margins and all ranking metrics
+asv2021_la aasist_margin ROC EER=9.057775% AUROC=0.96661908
+asv2021_la rawnet2_margin ROC EER=10.765389% AUROC=0.94898051
+asv2021_la response_mlp_seed17 ROC EER=10.270696% AUROC=0.97434124
+asv2021_la response_mlp_seed29 ROC EER=10.102729% AUROC=0.97406628
+asv2021_la response_mlp_seed43 ROC EER=9.982451% AUROC=0.97043955
+asv2021_la ssl_aasist_margin ROC EER=5.887073% AUROC=0.98098160
+asv2021_la typed_response_seed17 ROC EER=6.276998% AUROC=0.98763497
+asv2021_la typed_response_seed29 ROC EER=6.695464% AUROC=0.98664029
+asv2021_la typed_response_seed43 ROC EER=6.729212% AUROC=0.98656752
+asv2021_la checked 148176 unique predictions, both archived expert margins and all ranking metrics
+inthewild aasist_margin ROC EER=39.202525% AUROC=0.65968567
+inthewild rawnet2_margin ROC EER=47.027000% AUROC=0.54794879
+inthewild response_mlp_seed17 ROC EER=44.251866% AUROC=0.62046319
+inthewild response_mlp_seed29 ROC EER=43.199920% AUROC=0.63909201
+inthewild response_mlp_seed43 ROC EER=42.840217% AUROC=0.63488145
+inthewild ssl_aasist_margin ROC EER=9.520988% AUROC=0.96721697
+inthewild typed_response_seed17 ROC EER=29.168963% AUROC=0.83413216
+inthewild typed_response_seed29 ROC EER=29.333108% AUROC=0.82933504
+inthewild typed_response_seed43 ROC EER=30.391224% AUROC=0.82320118
+inthewild checked 31779 unique predictions, both archived expert margins and all ranking metrics

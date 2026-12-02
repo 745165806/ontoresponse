@@ -1,0 +1,49 @@
+{
+  "core_dev64_s": 0.00822838820004108,
+  "core_train64_s": 0.015308684200135758,
+  "eligible_pairs": [
+    [
+      6,
+      2,
+      3
+    ],
+    [
+      14,
+      2,
+      6
+    ],
+    [
+      16,
+      8,
+      9
+    ],
+    [
+      30,
+      10,
+      15
+    ]
+  ],
+  "ft_current_margin_gradients": [
+    0.7589684724807739,
+    0.021618962287902832
+  ],
+  "ft_extra32_s": 0.09515267200004018,
+  "gpu": "NVIDIA RTX A6000",
+  "gradient_checks": [
+    0.04066277667880058,
+    0.004565844777971506
+  ],
+  "head16_s": 0.006884380799965584,
+  "known_unique_inputs": 64,
+  "optimization_steps": 0,
+  "original16_s": 0.18413774733320074,
+  "peak_bytes": 3376394752,
+  "shared_init": true,
+  "suffix16_s": 0.01786133859986876,
+  "worlds": [
+    1,
+    2,
+    4
+  ],
+  "zero_gate_equal": true
+}

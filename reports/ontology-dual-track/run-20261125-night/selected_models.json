@@ -1,0 +1,1259 @@
+{
+  "instances": [
+    {
+      "checkpoint": "${EXPERT_ROOT}/TTA/outputs/source/ssl-aasist-full-asvspoof2019train-random/checkpoints/best.pt",
+      "development_metrics": {
+        "dev19": {
+          "balanced_bce": 0.006390580199526059,
+          "eer": 0.00049336203803374,
+          "n": 24844
+        },
+        "dev19_no_known_overlap": {
+          "balanced_bce": 0.006857524072736145,
+          "eer": 0.0006008812925624163,
+          "n": 16483
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.1982772600825814,
+          "eer": 0.02142857142857143,
+          "n": 2468
+        },
+        "j": 0.011014726360566923,
+        "tie_bce": 0.10256739207765878
+      },
+      "mode": "S-legacy",
+      "phase": "historical",
+      "seed": null,
+      "tag": "S-legacy",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "spoof_margin",
+        "tau": -4.6531004905700675,
+        "threshold_space": "raw_logit"
+      }
+    },
+    {
+      "checkpoint": "${EXPERT_ROOT}/TTA/outputs/source/ssl-aasist-full-asvspoof2019train-random/checkpoints/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.006881164918687526,
+          "eer": 0.0006676458806249563,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.006415493326522087,
+          "eer": 0.0005382131324004336,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.19754567973314632,
+          "eer": 0.02142857142857143,
+          "n": 2468
+        },
+        "j": 0.011048108654598193,
+        "tie_bce": 0.10221342232591693
+      },
+      "mode": "S-native",
+      "phase": "fixed",
+      "seed": null,
+      "tag": "S-native",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -4.65385341644287,
+        "threshold_space": "raw_logit"
+      }
+    },
+    {
+      "alpha": 1.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Ont-17-lr0.0003-a1-la0-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0021348808495342464,
+          "eer": 0.0006008812925624163,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.001773991049018019,
+          "eer": 0.00044851094366704647,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.3645986623041743,
+          "eer": 0.015625,
+          "n": 2468
+        },
+        "j": 0.008112940646281208,
+        "tie_bce": 0.18336677157685427
+      },
+      "device": "cuda:0",
+      "epoch": 1,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 305540,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Ont-17-lr0.0003-a1-la0-r0/history.json",
+      "j": 0.008112940646281208,
+      "la": 0,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "A-Ont",
+      "parameters": 305540,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s17-lr0.001/best.pt",
+      "peak_bytes": 35716950016,
+      "phase": "core",
+      "process_seconds": 85.37418603897095,
+      "seconds": 84.23723578453064,
+      "seed": 17,
+      "tag": "A-Ont-17",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -8.951853752136229,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.18336677157685427
+    },
+    {
+      "alpha": 1.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Ont-29-lr0.0003-a1-la0-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.005552152553836558,
+          "eer": 0.000664451827242525,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0043082771805460635,
+          "eer": 0.00044851094366704647,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.5657399337566199,
+          "eer": 0.014285714285714285,
+          "n": 2468
+        },
+        "j": 0.007475083056478405,
+        "tie_bce": 0.28564604315522824
+      },
+      "device": "cuda:1",
+      "epoch": 3,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 305540,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Ont-29-lr0.0003-a1-la0-r0/history.json",
+      "j": 0.007475083056478405,
+      "la": 0,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "A-Ont",
+      "parameters": 305540,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s29-lr0.001/best.pt",
+      "peak_bytes": 35736643072,
+      "phase": "core",
+      "process_seconds": 87.0883059501648,
+      "seconds": 85.74289917945862,
+      "seed": 29,
+      "tag": "A-Ont-29",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -10.94110870361328,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.28564604315522824
+    },
+    {
+      "alpha": 1.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Ont-43-lr0.0003-a1-la0-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0031535340307179464,
+          "eer": 0.0006008812925624163,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0024156734054481127,
+          "eer": 0.0004036598493003529,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.4339346005116547,
+          "eer": 0.0166015625,
+          "n": 2468
+        },
+        "j": 0.008601221896281208,
+        "tie_bce": 0.21854406727118633
+      },
+      "device": "cuda:1",
+      "epoch": 2,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 305540,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Ont-43-lr0.0003-a1-la0-r0/history.json",
+      "j": 0.008601221896281208,
+      "la": 0,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "A-Ont",
+      "parameters": 305540,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s43-lr0.001/best.pt",
+      "peak_bytes": 35740539904,
+      "phase": "core",
+      "process_seconds": 86.19374203681946,
+      "seconds": 84.94105982780457,
+      "seed": 43,
+      "tag": "A-Ont-43",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -9.53761291503906,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.21854406727118633
+    },
+    {
+      "alpha": 1.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Wrong-17-lr0.0003-a1-la0-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0025042979234938434,
+          "eer": 0.000664451827242525,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0019418655366969487,
+          "eer": 0.00044851094366704647,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.2749369166826868,
+          "eer": 0.01904296875,
+          "n": 2468
+        },
+        "j": 0.009853710288621262,
+        "tie_bce": 0.13872060730309033
+      },
+      "device": "cuda:0",
+      "epoch": 1,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 305540,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Wrong-17-lr0.0003-a1-la0-r0/history.json",
+      "j": 0.009853710288621262,
+      "la": 0,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "A-Wrong",
+      "parameters": 305540,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s17-lr0.001/best.pt",
+      "peak_bytes": 35716950016,
+      "phase": "core",
+      "process_seconds": 85.64626836776733,
+      "seconds": 84.50102758407593,
+      "seed": 17,
+      "tag": "A-Wrong-17",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -9.497541427612303,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.13872060730309033
+    },
+    {
+      "alpha": 1.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Wrong-29-lr0.0003-a1-la0-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0028280309415486746,
+          "eer": 0.0006676458806249563,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0020779268261611875,
+          "eer": 0.00049336203803374,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.31217361573661145,
+          "eer": 0.017578125,
+          "n": 2468
+        },
+        "j": 0.009122885440312478,
+        "tie_bce": 0.15750082333908005
+      },
+      "device": "cuda:0",
+      "epoch": 1,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 305540,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Wrong-29-lr0.0003-a1-la0-r0/history.json",
+      "j": 0.009122885440312478,
+      "la": 0,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "A-Wrong",
+      "parameters": 305540,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s29-lr0.001/best.pt",
+      "peak_bytes": 35728440832,
+      "phase": "core",
+      "process_seconds": 87.25428581237793,
+      "seconds": 86.12654328346252,
+      "seed": 29,
+      "tag": "A-Wrong-29",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -9.068330764770506,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.15750082333908005
+    },
+    {
+      "alpha": 1.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Wrong-43-lr0.0003-a1-la0-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.00275690972927512,
+          "eer": 0.0006676458806249563,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.002162822913191155,
+          "eer": 0.00049336203803374,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.19374109771634618,
+          "eer": 0.01806640625,
+          "n": 2468
+        },
+        "j": 0.009367026065312478,
+        "tie_bce": 0.09824900372281065
+      },
+      "device": "cuda:0",
+      "epoch": 1,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 305540,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-A-Wrong-43-lr0.0003-a1-la0-r0/history.json",
+      "j": 0.009367026065312478,
+      "la": 0,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "A-Wrong",
+      "parameters": 305540,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s43-lr0.001/best.pt",
+      "peak_bytes": 35736237568,
+      "phase": "core",
+      "process_seconds": 86.62960314750671,
+      "seconds": 85.50299763679504,
+      "seed": 43,
+      "tag": "A-Wrong-43",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -9.048484802246092,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.09824900372281065
+    },
+    {
+      "alpha": 0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Attr-17-lr0.0003-a0-la0.1-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0012670585157000644,
+          "eer": 0.00046735211643744723,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0011156296735001384,
+          "eer": 0.0003588087549336594,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.23101398580253618,
+          "eer": 0.016666666666666666,
+          "n": 2468
+        },
+        "j": 0.008567009391552057,
+        "tie_bce": 0.11614052215911812
+      },
+      "device": "cuda:1",
+      "epoch": 2,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321455,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Attr-17-lr0.0003-a0-la0.1-r0/history.json",
+      "j": 0.008567009391552057,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "B-Attr",
+      "parameters": 321455,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s17-lr0.001/best.pt",
+      "peak_bytes": 35725154304,
+      "phase": "core",
+      "process_seconds": 99.07746887207031,
+      "seconds": 97.82218170166016,
+      "seed": 17,
+      "tag": "B-Attr-17",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -9.187800407409666,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.11614052215911812
+    },
+    {
+      "alpha": 0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Attr-29-lr0.0003-a0-la0.1-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.001122366662893499,
+          "eer": 0.0002002937641875091,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.001028067673726095,
+          "eer": 0.00017940437746677418,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.4808112684041992,
+          "eer": 0.01904296875,
+          "n": 2468
+        },
+        "j": 0.009621631257093755,
+        "tie_bce": 0.24096681753354635
+      },
+      "device": "cuda:0",
+      "epoch": 9,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321455,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Attr-29-lr0.0003-a0-la0.1-r0/history.json",
+      "j": 0.009621631257093755,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "B-Attr",
+      "parameters": 321455,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s29-lr0.001/best.pt",
+      "peak_bytes": 35728647168,
+      "phase": "core",
+      "process_seconds": 97.46307325363159,
+      "seconds": 95.99619626998901,
+      "seed": 29,
+      "tag": "B-Attr-29",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -13.139134407043455,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.24096681753354635
+    },
+    {
+      "alpha": 0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Attr-43-lr0.0003-a0-la0.1-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0019220424264868418,
+          "eer": 0.000664451827242525,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0015142142589699029,
+          "eer": 0.0004036598493003529,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.2249444629708101,
+          "eer": 0.02142857142857143,
+          "n": 2468
+        },
+        "j": 0.011046511627906977,
+        "tie_bce": 0.11343325269864847
+      },
+      "device": "cuda:0",
+      "epoch": 1,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321455,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Attr-43-lr0.0003-a0-la0.1-r0/history.json",
+      "j": 0.011046511627906977,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "B-Attr",
+      "parameters": 321455,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s43-lr0.001/best.pt",
+      "peak_bytes": 35740137984,
+      "phase": "core",
+      "process_seconds": 95.2712836265564,
+      "seconds": 94.0497715473175,
+      "seed": 43,
+      "tag": "B-Attr-43",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -8.158474922180174,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.11343325269864847
+    },
+    {
+      "alpha": 0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-ID-17-lr0.0003-a0-la0.1-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0011436658374087282,
+          "eer": 0.0002002937641875091,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0012135934147961378,
+          "eer": 0.0003588087549336594,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.32167765410584326,
+          "eer": 0.015625,
+          "n": 2468
+        },
+        "j": 0.007912646882093755,
+        "tie_bce": 0.16141065997162599
+      },
+      "device": "cuda:1",
+      "epoch": 6,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321674,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-ID-17-lr0.0003-a0-la0.1-r0/history.json",
+      "j": 0.007912646882093755,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "B-ID",
+      "parameters": 321674,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s17-lr0.001/best.pt",
+      "peak_bytes": 35721255936,
+      "phase": "core",
+      "process_seconds": 95.55348920822144,
+      "seconds": 93.93735814094543,
+      "seed": 17,
+      "tag": "B-ID-17",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -12.14650535583496,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.16141065997162599
+    },
+    {
+      "alpha": 0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-ID-29-lr0.0003-a0-la0.1-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0015297379744877257,
+          "eer": 0.00046735211643744723,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0012732536800448549,
+          "eer": 0.0003588087549336594,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.41125587460277796,
+          "eer": 0.017578125,
+          "n": 2468
+        },
+        "j": 0.009022738558218724,
+        "tie_bce": 0.20639280628863285
+      },
+      "device": "cuda:1",
+      "epoch": 4,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321674,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-ID-29-lr0.0003-a0-la0.1-r0/history.json",
+      "j": 0.009022738558218724,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "B-ID",
+      "parameters": 321674,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s29-lr0.001/best.pt",
+      "peak_bytes": 35740540928,
+      "phase": "core",
+      "process_seconds": 96.16421604156494,
+      "seconds": 94.83923673629761,
+      "seed": 29,
+      "tag": "B-ID-29",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -10.897925376892088,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.20639280628863285
+    },
+    {
+      "alpha": 0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-ID-43-lr0.0003-a0-la0.1-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0025688831850949672,
+          "eer": 0.00046735211643744723,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0020141745461722694,
+          "eer": 0.0003588087549336594,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.5874787620025432,
+          "eer": 0.023809523809523808,
+          "n": 2468
+        },
+        "j": 0.012138437962980628,
+        "tie_bce": 0.2950238225938191
+      },
+      "device": "cuda:1",
+      "epoch": 9,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321674,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-ID-43-lr0.0003-a0-la0.1-r0/history.json",
+      "j": 0.012138437962980628,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "B-ID",
+      "parameters": 321674,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s43-lr0.001/best.pt",
+      "peak_bytes": 35744438784,
+      "phase": "core",
+      "process_seconds": 96.55139541625977,
+      "seconds": 94.89789867401123,
+      "seed": 43,
+      "tag": "B-ID-43",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -13.246506690979002,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.2950238225938191
+    },
+    {
+      "alpha": 0.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Rel-17-lr0.0003-a0-la0.1-r0.1/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0018940854263071443,
+          "eer": 0.0006008812925624163,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0015339103086246106,
+          "eer": 0.00044851094366704647,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.17808406617291075,
+          "eer": 0.01611328125,
+          "n": 2468
+        },
+        "j": 0.008357081271281208,
+        "tie_bce": 0.08998907579960895
+      },
+      "device": "cuda:0",
+      "epoch": 1,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321455,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Rel-17-lr0.0003-a0-la0.1-r0.1/history.json",
+      "j": 0.008357081271281208,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.1,
+      "micro": 64,
+      "mode": "B-Rel",
+      "parameters": 321455,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s17-lr0.001/best.pt",
+      "peak_bytes": 35721054720,
+      "phase": "core",
+      "process_seconds": 104.1275908946991,
+      "seconds": 102.92870163917542,
+      "seed": 17,
+      "tag": "B-Rel-17",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -8.233303070068358,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.08998907579960895
+    },
+    {
+      "alpha": 0.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Rel-29-lr0.0003-a0-la0.1-r0.1/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0013797925378772518,
+          "eer": 0.0002002937641875091,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0012136046366415841,
+          "eer": 0.00026910656620016127,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.322258222629538,
+          "eer": 0.01611328125,
+          "n": 2468
+        },
+        "j": 0.008156787507093755,
+        "tie_bce": 0.16181900758370762
+      },
+      "device": "cuda:1",
+      "epoch": 9,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321455,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Rel-29-lr0.0003-a0-la0.1-r0.1/history.json",
+      "j": 0.008156787507093755,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.1,
+      "micro": 64,
+      "mode": "B-Rel",
+      "parameters": 321455,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s29-lr0.001/best.pt",
+      "peak_bytes": 35740746240,
+      "phase": "core",
+      "process_seconds": 103.21860647201538,
+      "seconds": 101.57459497451782,
+      "seed": 29,
+      "tag": "B-Rel-29",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -12.900329589843748,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.16181900758370762
+    },
+    {
+      "alpha": 0.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Rel-43-lr0.0003-a0-la0.1-r0.1/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0017915814269591171,
+          "eer": 0.0004005875283749072,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0015030132678407289,
+          "eer": 0.00031395766056696583,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.2528942481047862,
+          "eer": 0.014285714285714285,
+          "n": 2468
+        },
+        "j": 0.007343150907044596,
+        "tie_bce": 0.12734291476587267
+      },
+      "device": "cuda:1",
+      "epoch": 8,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321455,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Rel-43-lr0.0003-a0-la0.1-r0.1/history.json",
+      "j": 0.007343150907044596,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.1,
+      "micro": 64,
+      "mode": "B-Rel",
+      "parameters": 321455,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s43-lr0.001/best.pt",
+      "peak_bytes": 35744643072,
+      "phase": "core",
+      "process_seconds": 105.09630250930786,
+      "seconds": 103.58990788459778,
+      "seed": 43,
+      "tag": "B-Rel-43",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -12.924818038940428,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.12734291476587267
+    },
+    {
+      "alpha": 0.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Shuffle-17-lr0.0003-a0-la0.1-r0.1/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0024833727324018676,
+          "eer": 0.0006676458806249563,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0019097770262602757,
+          "eer": 0.00049336203803374,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.24617483318108152,
+          "eer": 0.0185546875,
+          "n": 2468
+        },
+        "j": 0.009611166690312478,
+        "tie_bce": 0.1243291029567417
+      },
+      "device": "cuda:1",
+      "epoch": 1,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321455,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Shuffle-17-lr0.0003-a0-la0.1-r0.1/history.json",
+      "j": 0.009611166690312478,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.1,
+      "micro": 64,
+      "mode": "B-Shuffle",
+      "parameters": 321455,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s17-lr0.001/best.pt",
+      "peak_bytes": 35732951040,
+      "phase": "core",
+      "process_seconds": 104.77578020095825,
+      "seconds": 103.59450316429138,
+      "seed": 17,
+      "tag": "B-Shuffle-17",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -8.150571823120115,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.1243291029567417
+    },
+    {
+      "alpha": 0.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Shuffle-29-lr0.0003-a0-la0.1-r0.1/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0035882512299040214,
+          "eer": 0.0006676458806249563,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0026187492978070356,
+          "eer": 0.0005382131324004336,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.30846255716965876,
+          "eer": 0.016666666666666666,
+          "n": 2468
+        },
+        "j": 0.008667156273645811,
+        "tie_bce": 0.1560254041997814
+      },
+      "device": "cuda:0",
+      "epoch": 2,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321455,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Shuffle-29-lr0.0003-a0-la0.1-r0.1/history.json",
+      "j": 0.008667156273645811,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.1,
+      "micro": 64,
+      "mode": "B-Shuffle",
+      "parameters": 321455,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s29-lr0.001/best.pt",
+      "peak_bytes": 35732545536,
+      "phase": "core",
+      "process_seconds": 105.1155731678009,
+      "seconds": 103.87624764442444,
+      "seed": 29,
+      "tag": "B-Shuffle-29",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -8.69337749481201,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.1560254041997814
+    },
+    {
+      "alpha": 0.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Shuffle-43-lr0.0003-a0-la0.1-r0.1/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0011771392986271278,
+          "eer": 0.0002002937641875091,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.0010054578310160118,
+          "eer": 0.00017940437746677418,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.21534790160125605,
+          "eer": 0.014285714285714285,
+          "n": 2468
+        },
+        "j": 0.007243004024950897,
+        "tie_bce": 0.10826252044994158
+      },
+      "device": "cuda:0",
+      "epoch": 6,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 321455,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-B-Shuffle-43-lr0.0003-a0-la0.1-r0.1/history.json",
+      "j": 0.007243004024950897,
+      "la": 0.1,
+      "lr": 0.0003,
+      "lr_rel": 0.1,
+      "micro": 64,
+      "mode": "B-Shuffle",
+      "parameters": 321455,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s43-lr0.001/best.pt",
+      "peak_bytes": 35740342272,
+      "phase": "core",
+      "process_seconds": 104.38333773612976,
+      "seconds": 102.85482382774353,
+      "seed": 43,
+      "tag": "B-Shuffle-43",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -11.249730110168455,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.10826252044994158
+    },
+    {
+      "alpha": 0.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-17-lr0.0003-a0-la0-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.01037676153363772,
+          "eer": 0.0006008812925624163,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.007872268669379187,
+          "eer": 0.00049336203803374,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.8170002026790791,
+          "eer": 0.01708984375,
+          "n": 2468
+        },
+        "j": 0.008845362521281208,
+        "tie_bce": 0.41368848210635845
+      },
+      "device": "cuda:0",
+      "epoch": 6,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 305540,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-17-lr0.0003-a0-la0-r0/history.json",
+      "j": 0.008845362521281208,
+      "la": 0.0,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "C",
+      "parameters": 305540,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s17-lr0.001/best.pt",
+      "peak_bytes": 35709561856,
+      "phase": "core",
+      "process_seconds": 86.40342879295349,
+      "seconds": 84.38290286064148,
+      "seed": 17,
+      "tag": "C-17",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -11.79226493835449,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.41368848210635845
+    },
+    {
+      "alpha": 0.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-29-lr0.0003-a0-la0-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.00739780119911946,
+          "eer": 0.000664451827242525,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.005335487131004749,
+          "eer": 0.00044851094366704647,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.5450591217636434,
+          "eer": 0.0185546875,
+          "n": 2468
+        },
+        "j": 0.009609569663621262,
+        "tie_bce": 0.2762284614813814
+      },
+      "device": "cuda:0",
+      "epoch": 2,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 305540,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-29-lr0.0003-a0-la0-r0/history.json",
+      "j": 0.009609569663621262,
+      "la": 0.0,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "C",
+      "parameters": 305540,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s29-lr0.001/best.pt",
+      "peak_bytes": 35724746752,
+      "phase": "core",
+      "process_seconds": 85.07995748519897,
+      "seconds": 83.80329275131226,
+      "seed": 29,
+      "tag": "C-29",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -9.702871322631834,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.2762284614813814
+    },
+    {
+      "alpha": 0.0,
+      "checkpoint": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-43-lr0.0003-a0-la0-r0/best.pt",
+      "development_metrics": {
+        "clean19": {
+          "balanced_bce": 0.0025686322887452304,
+          "eer": 0.0006676458806249563,
+          "n": 16483
+        },
+        "dev19": {
+          "balanced_bce": 0.002014030088849835,
+          "eer": 0.00049336203803374,
+          "n": 24844
+        },
+        "dev_vcc": {
+          "balanced_bce": 0.22064470394939928,
+          "eer": 0.017578125,
+          "n": 2468
+        },
+        "j": 0.009122885440312478,
+        "tie_bce": 0.11160666811907226
+      },
+      "device": "cuda:0",
+      "epoch": 1,
+      "epochs": 10,
+      "gpu": "NVIDIA RTX A6000",
+      "head_parameters": 305540,
+      "history": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-43-lr0.0003-a0-la0-r0/history.json",
+      "j": 0.009122885440312478,
+      "la": 0.0,
+      "lr": 0.0003,
+      "lr_rel": 0.0,
+      "micro": 64,
+      "mode": "C",
+      "parameters": 305540,
+      "parent": "reports/acoustic-concept-full/run-20261125-094936/checkpoints/frozen-F-s43-lr0.001/best.pt",
+      "peak_bytes": 35736237568,
+      "phase": "core",
+      "process_seconds": 84.34428453445435,
+      "seconds": 83.18824911117554,
+      "seed": 43,
+      "tag": "C-43",
+      "threshold": {
+        "actual_dev_fpr": 0.009966777408637873,
+        "comparison": ">=",
+        "dev_n_real": 1505,
+        "k": 15,
+        "role": "dev19_no_known_overlap",
+        "score_dtype": "float64",
+        "space": "raw_logit",
+        "tau": -9.047289848327635,
+        "threshold_space": "raw_logit"
+      },
+      "tie_bce": 0.11160666811907226
+    }
+  ],
+  "locked_at": 1795656706.3403869,
+  "manifests": {
+    "check_vcc": "reports/acoustic-concept-full/run-20261125-094936/manifests/check_vcc.jsonl",
+    "history19": "reports/acoustic-concept-full/run-20261125-094936/manifests/history19.jsonl",
+    "history21la": "reports/acoustic-concept-full/run-20261125-094936/manifests/history21la.jsonl",
+    "history_itw": "reports/acoustic-concept-full/run-20261125-094936/manifests/history_itw.jsonl"
+  },
+  "native_scaling": {
+    "mean": 4.712921181739175,
+    "scale": 3.2751217773629846
+  },
+  "predictions_per_new_model": 253590,
+  "selection": {
+    "domain_weights": [
+      0.5,
+      0.5
+    ],
+    "domains": [
+      "dev19_no_known_overlap",
+      "dev_vcc"
+    ],
+    "expected_dev19_selected": 16483,
+    "expected_dev19_selected_real": 1505,
+    "mode": "A",
+    "threshold_role": "dev19_no_known_overlap"
+  }
+}

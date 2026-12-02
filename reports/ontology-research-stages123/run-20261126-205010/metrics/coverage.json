@@ -1,0 +1,26 @@
+{
+  "check_vcc": {
+    "common": 2398,
+    "new": 100716,
+    "planned": 2398,
+    "reused": 95920
+  },
+  "history19": {
+    "common": 71237,
+    "new": 2991954,
+    "planned": 71237,
+    "reused": 2849480
+  },
+  "history21la": {
+    "common": 148176,
+    "new": 6223392,
+    "planned": 148176,
+    "reused": 5927040
+  },
+  "history_itw": {
+    "common": 31779,
+    "new": 1334718,
+    "planned": 31779,
+    "reused": 1271160
+  }
+}

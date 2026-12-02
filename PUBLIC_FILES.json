@@ -27,7 +27,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 5005
+      "bytes": 5059
     },
     {
       "path": "STAGE_PROMPTS.md",
@@ -516,6 +516,50 @@
     {
       "path": "reference/registry.py",
       "bytes": 3563
+    },
+    {
+      "path": "reports/RESULTS.md",
+      "bytes": 3805
+    },
+    {
+      "path": "reports/acoustic-concept-full/run-20261125-094936/REPORT.md",
+      "bytes": 11241
+    },
+    {
+      "path": "reports/acoustic-concept-full/run-20261125-094936/metrics/coverage.json",
+      "bytes": 693
+    },
+    {
+      "path": "reports/acoustic-concept-full/run-20261125-094936/metrics/paired-pp.csv",
+      "bytes": 15834
+    },
+    {
+      "path": "reports/acoustic-concept-full/run-20261125-094936/metrics/per-instance.csv",
+      "bytes": 28960
+    },
+    {
+      "path": "reports/acoustic-concept-full/run-20261125-094936/metrics/seed-summary.csv",
+      "bytes": 2613
+    },
+    {
+      "path": "reports/acoustic-response-v2/df-vcc-score-acoustic-control-20261122-verified/REPORT.md",
+      "bytes": 6076
+    },
+    {
+      "path": "reports/acoustic-response-v2/df-vcc-score-acoustic-control-20261122-verified/parameters_fold0.json",
+      "bytes": 3330
+    },
+    {
+      "path": "reports/acoustic-response-v2/df-vcc-score-acoustic-control-20261122-verified/parameters_fold1.json",
+      "bytes": 3328
+    },
+    {
+      "path": "reports/acoustic-response-v2/df-vcc-score-acoustic-control-20261122-verified/summary.json",
+      "bytes": 9414
+    },
+    {
+      "path": "reports/acoustic-response-v2/df-vcc-score-acoustic-control-20261122-verified/verification.log",
+      "bytes": 281
     },
     {
       "path": "reports/batch-throughput-20261114/REPORT.md",
@@ -2038,6 +2082,50 @@
       "bytes": 285
     },
     {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/REPORT.md",
+      "bytes": 9786
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/metrics/coverage.json",
+      "bytes": 307
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/metrics/generator-summary.csv",
+      "bytes": 23601
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/metrics/groups-public.csv",
+      "bytes": 584733
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/metrics/macro-paired-summary.csv",
+      "bytes": 2098
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/metrics/macro-paired.csv",
+      "bytes": 2881
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/metrics/macro-per-seed.csv",
+      "bytes": 6445
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/metrics/paired-domain.csv",
+      "bytes": 52409
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/metrics/paired-summary-domain.csv",
+      "bytes": 37453
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/metrics/per-model.csv",
+      "bytes": 48410
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/metrics/replay.json",
+      "bytes": 895
+    },
+    {
       "path": "reports/github-docs-20261111/old-predictions-recomputed.json",
       "bytes": 29589
     },
@@ -3306,6 +3394,242 @@
       "bytes": 435
     },
     {
+      "path": "reports/ontology-dual-track/run-20261125-night/REPORT-development.md",
+      "bytes": 7214
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/REPORT.md",
+      "bytes": 13195
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/budget.json",
+      "bytes": 200
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/fit_runs.csv",
+      "bytes": 14291
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/metrics/auxiliary.csv",
+      "bytes": 22428
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/metrics/development-epochs.csv",
+      "bytes": 66323
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/metrics/final-coverage.csv",
+      "bytes": 582
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/metrics/gate.csv",
+      "bytes": 6159
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/metrics/paired-by-seed.csv",
+      "bytes": 52601
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/metrics/paired-summary.csv",
+      "bytes": 9170
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/metrics/per-instance.csv",
+      "bytes": 22636
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/metrics/seed-summary.csv",
+      "bytes": 22016
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/native/fit_stats.json",
+      "bytes": 1095
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/ontology.json",
+      "bytes": 793
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/selected_models.json",
+      "bytes": 40037
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/smoke.json",
+      "bytes": 791
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/REPORT.md",
+      "bytes": 16993
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/fit_runs.csv",
+      "bytes": 8972
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/metrics/coverage.json",
+      "bytes": 718
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/metrics/groups-public.csv",
+      "bytes": 431589
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/metrics/legacy-historical-reference.csv",
+      "bytes": 1377
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/metrics/paired-domain.csv",
+      "bytes": 116674
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/metrics/paired-summary-domain.csv",
+      "bytes": 84106
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/metrics/per-model.csv",
+      "bytes": 84110
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/metrics/relation-anchors.csv",
+      "bytes": 2811
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/REPORT.md",
+      "bytes": 15124
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/fit_runs.csv",
+      "bytes": 40432
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/metrics/coverage.json",
+      "bytes": 432
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/metrics/development.csv",
+      "bytes": 72548
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/metrics/groups-public.csv",
+      "bytes": 21019
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/metrics/paired-domain.csv",
+      "bytes": 185252
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/metrics/paired-summary-domain.csv",
+      "bytes": 135172
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/metrics/parameter-counts.csv",
+      "bytes": 655
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/metrics/per-model.csv",
+      "bytes": 100959
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/metrics/relationship-anchors.csv",
+      "bytes": 106926
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/metrics/replay.json",
+      "bytes": 1310
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/schemas/attribute-sources.csv",
+      "bytes": 5822
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/schemas/stopa-attribute-sources.csv",
+      "bytes": 3890
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/COMMANDS.md",
+      "bytes": 3616
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/REPORT.md",
+      "bytes": 9114
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/STATUS-20261202.md",
+      "bytes": 14132
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/budget.json",
+      "bytes": 188
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/fit_runs.csv",
+      "bytes": 5850
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/logs/check-pair-only-gradient-20261202.execution.json",
+      "bytes": 399
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/logs/check-pair-only-gradient-20261202.json",
+      "bytes": 1386
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/logs/check-pair-only-gradient-20261202.py",
+      "bytes": 3401
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/logs/final-verification.json",
+      "bytes": 637
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/logs/profile.json",
+      "bytes": 757
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/logs/sampler-check.json",
+      "bytes": 2043
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/metrics/audit-held-cluster-bootstrap.csv",
+      "bytes": 534
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/metrics/paired-summary.csv",
+      "bytes": 9575
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/metrics/paired.csv",
+      "bytes": 13862
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/metrics/per-instance.csv",
+      "bytes": 45439
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/metrics/replay.json",
+      "bytes": 6334
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/metrics/threshold-replay.csv",
+      "bytes": 1190
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/metrics/training-curves.csv",
+      "bytes": 59788
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/protocol.json",
+      "bytes": 7137
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/screen.json",
+      "bytes": 4219
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/selected_models.json",
+      "bytes": 10439
+    },
+    {
       "path": "reports/pilot-20261110/H1-gate.json",
       "bytes": 454
     },
@@ -3652,6 +3976,38 @@
     {
       "path": "reports/pilot-20261110/training-results.json",
       "bytes": 8476
+    },
+    {
+      "path": "reports/rawnet2-full-asv2019-20261120/REPORT.md",
+      "bytes": 1377
+    },
+    {
+      "path": "reports/rawnet2-full-asv2019-20261120/result.json",
+      "bytes": 1499
+    },
+    {
+      "path": "reports/rawnet2-full-asv2019-20261120/verification.log",
+      "bytes": 551
+    },
+    {
+      "path": "reports/rawnet2-three-domain-20261120/REPORT.md",
+      "bytes": 2210
+    },
+    {
+      "path": "reports/rawnet2-three-domain-20261120/asv2019_eval/result.json",
+      "bytes": 3374
+    },
+    {
+      "path": "reports/rawnet2-three-domain-20261120/asv2021_la/result.json",
+      "bytes": 3386
+    },
+    {
+      "path": "reports/rawnet2-three-domain-20261120/inthewild/result.json",
+      "bytes": 3360
+    },
+    {
+      "path": "reports/rawnet2-three-domain-20261120/verification.log",
+      "bytes": 2077
     },
     {
       "path": "reports/repository-update-20261112/REPORT.md",
@@ -4926,6 +5282,186 @@
       "path": "reports/next-stage-20261110/upstream-evidence/ssl_aasist/train_log.jsonl",
       "bytes": 31247504,
       "reason": "text file exceeds public member size limit; retained locally"
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/predictions/audit_held/scores.npz",
+      "bytes": 1180308,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/predictions/audit_seen/scores.npz",
+      "bytes": 1699068,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/predictions/check_vcc/scores.npz",
+      "bytes": 327436,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/predictions/cosg/scores.npz",
+      "bytes": 310392,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/predictions/history19/scores.npz",
+      "bytes": 9689540,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/predictions/history21la/scores.npz",
+      "bytes": 24302172,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/predictions/history_itw/scores.npz",
+      "bytes": 4450368,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/paired-generation-relations/run-20261127-141042/predictions/tiny/scores.npz",
+      "bytes": 5787388,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/predictions/check_vcc/scores.npz",
+      "bytes": 904556,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/predictions/cosg/scores.npz",
+      "bytes": 743272,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/predictions/history19/scores.npz",
+      "bytes": 26788020,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/predictions/history21la/scores.npz",
+      "bytes": 59866012,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/predictions/history_itw/scores.npz",
+      "bytes": 12078928,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/predictions/tiny/scores.npz",
+      "bytes": 8781788,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-followup/run-20261126-161813/predictions/wavefake/scores.npz",
+      "bytes": 80402020,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/predictions/check_vcc/scores.npz",
+      "bytes": 1712956,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/predictions/history19/scores.npz",
+      "bytes": 50726324,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/predictions/history21la/scores.npz",
+      "bytes": 109655820,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-research-stages123/run-20261126-205010/predictions/history_itw/scores.npz",
+      "bytes": 22759344,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/predictions/cosg/scores.npz",
+      "bytes": 960072,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/predictions/tiny/scores.npz",
+      "bytes": 10279348,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/frozen-b2-cross-source/run-20261127-095923/predictions/wavefake/scores.npz",
+      "bytes": 94933140,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/predictions/check_vcc/scores.npz",
+      "bytes": 577612,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/predictions/history19/scores.npz",
+      "bytes": 17098972,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/predictions/history21la/scores.npz",
+      "bytes": 39713260,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/ontology-dual-track/run-20261125-night/predictions/history_itw/scores.npz",
+      "bytes": 7756168,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/acoustic-concept-full/run-20261125-094936/predictions/check_vcc/scores.npz",
+      "bytes": 340077,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/acoustic-concept-full/run-20261125-094936/predictions/history19/scores.npz",
+      "bytes": 10154958,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/acoustic-concept-full/run-20261125-094936/predictions/history21la/scores.npz",
+      "bytes": 20881951,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/acoustic-concept-full/run-20261125-094936/predictions/history_itw/scores.npz",
+      "bytes": 4548142,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/rawnet2-full-asv2019-20261120/predictions.jsonl",
+      "bytes": 17239974,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/rawnet2-three-domain-20261120/asv2019_eval/predictions.jsonl",
+      "bytes": 31868476,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/rawnet2-three-domain-20261120/asv2021_la/predictions.jsonl",
+      "bytes": 66962028,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/rawnet2-three-domain-20261120/inthewild/predictions.jsonl",
+      "bytes": 14348049,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/acoustic-response-v2/df-vcc-score-acoustic-control-20261122-verified/predictions_fold0.jsonl",
+      "bytes": 419466,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/acoustic-response-v2/df-vcc-score-acoustic-control-20261122-verified/predictions_fold1.jsonl",
+      "bytes": 419759,
+      "reason": "Full per-utterance scores retained locally; aggregate results published."
     }
   ],
   "prediction_rows": 576,

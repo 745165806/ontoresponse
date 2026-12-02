@@ -1,0 +1,28 @@
+attack_id,attribute,value,status,source_url_or_path,locator
+STOPA:AA11,stopa_acoustic_model,STOPA:am-06,known,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,AA11.acoustic_model_id
+STOPA:AA11,stopa_vocoder,STOPA:vm-06,known,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,AA11.vocoder_model_id
+STOPA:AA11,task,TTS,known,https://arxiv.org/html/2505.19644v1,"Table 1, corresponding synthesis system"
+STOPA:AA11,conversion,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA11,waveform_generator,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA11,input_processor,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA11,duration,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA11,speaker_representation,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA11,conversion_output,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA12,stopa_acoustic_model,STOPA:am-07,known,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,AA12.acoustic_model_id
+STOPA:AA12,stopa_vocoder,STOPA:vm-06,known,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,AA12.vocoder_model_id
+STOPA:AA12,task,VC,known,https://arxiv.org/html/2505.19644v1,"Table 1, corresponding synthesis system"
+STOPA:AA12,conversion,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA12,waveform_generator,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA12,input_processor,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA12,duration,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA12,speaker_representation,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA12,conversion_output,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA13,stopa_acoustic_model,STOPA:am-08,known,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,AA13.acoustic_model_id
+STOPA:AA13,stopa_vocoder,STOPA:vm-03,known,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,AA13.vocoder_model_id
+STOPA:AA13,task,VC,known,https://arxiv.org/html/2505.19644v1,"Table 1, corresponding synthesis system"
+STOPA:AA13,conversion,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA13,waveform_generator,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA13,input_processor,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA13,duration,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA13,speaker_representation,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary
+STOPA:AA13,conversion_output,,unknown,${DATA_ROOT}/STOPA/extracted/STOPA/metadata/attacks.json,No verified equivalence to this ASV19 attribute vocabulary

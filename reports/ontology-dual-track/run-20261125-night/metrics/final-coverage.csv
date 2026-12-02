@@ -1,0 +1,5 @@
+domain,manifest,requested_trials,new_instances,expected_new_scores,available_new_scores,status
+check_vcc,reports/acoustic-concept-full/run-20261125-094936/manifests/check_vcc.jsonl,2398,22,52756,52756,complete
+history19,reports/acoustic-concept-full/run-20261125-094936/manifests/history19.jsonl,71237,22,1567214,1567214,complete
+history21la,reports/acoustic-concept-full/run-20261125-094936/manifests/history21la.jsonl,148176,22,3259872,3259872,complete
+history_itw,reports/acoustic-concept-full/run-20261125-094936/manifests/history_itw.jsonl,31779,22,699138,699138,complete

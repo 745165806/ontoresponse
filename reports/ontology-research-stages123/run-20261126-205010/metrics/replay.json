@@ -1,0 +1,67 @@
+{
+  "added_audio_download_bytes": 0,
+  "checked_on_disk": true,
+  "completed_fits": 44,
+  "core": {
+    "A4-Mean": 3,
+    "A4-Ont": 3,
+    "A4-Wrong": 3,
+    "B2-ID": 3,
+    "B2-Rel": 3,
+    "B2-Rich": 3,
+    "B2-Shuffle": 3,
+    "B2-Small": 3,
+    "B3-Attr": 3,
+    "B3-ID": 3,
+    "B3-Rel": 3,
+    "B3-Shuffle": 3,
+    "C3-continue": 3,
+    "C4": 3
+  },
+  "coverage": {
+    "check_vcc": {
+      "common": 2398,
+      "new": 100716,
+      "planned": 2398,
+      "reused": 95920
+    },
+    "history19": {
+      "common": 71237,
+      "new": 2991954,
+      "planned": 71237,
+      "reused": 2849480
+    },
+    "history21la": {
+      "common": 148176,
+      "new": 6223392,
+      "planned": 148176,
+      "reused": 5927040
+    },
+    "history_itw": {
+      "common": 31779,
+      "new": 1334718,
+      "planned": 31779,
+      "reused": 1271160
+    }
+  },
+  "exit_code": 0,
+  "failed_execution_attempts": 6,
+  "finished": 1795714855.5673356,
+  "formal_attempts_including_failures": 50,
+  "free_bytes": 3147289079808,
+  "identical_reused": {
+    "check_vcc": 95920,
+    "history19": 2849480,
+    "history21la": 5927040,
+    "history_itw": 1271160
+  },
+  "independent": [
+    "EER",
+    "FP",
+    "FN"
+  ],
+  "locked": 82,
+  "run_logical_bytes": 7372289257,
+  "seconds": 17445.56733560562,
+  "status": "COMPLETE"
+}

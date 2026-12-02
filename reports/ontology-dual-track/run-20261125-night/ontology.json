@@ -1,0 +1,50 @@
+{
+  "attacks": {
+    "A01": [
+      "TTS",
+      "AR_RNN",
+      "WaveNet"
+    ],
+    "A02": [
+      "TTS",
+      "AR_RNN",
+      "WORLD"
+    ],
+    "A03": [
+      "TTS",
+      "FF",
+      "WORLD"
+    ],
+    "A04": [
+      "TTS",
+      "CART",
+      "waveform_concat"
+    ],
+    "A05": [
+      "VC",
+      "VAE",
+      "WORLD"
+    ],
+    "A06": [
+      "VC",
+      "GMM_UBM",
+      "spectral_filter_OLA"
+    ]
+  },
+  "conditions": {
+    "D": "real \u00b14-supported frames / nominal frames",
+    "E": "real frames / nominal frames",
+    "P": "valid adjacent frame-bins / (255 \u00d7 nominal frames)"
+  },
+  "relation_wrong_attack_rows": [
+    2,
+    5,
+    1,
+    6,
+    3,
+    4
+  ],
+  "shuffle_seed": 137,
+  "source": "https://arxiv.org/pdf/1911.01601",
+  "table": "ASVspoof 2019 Table 1"
+}

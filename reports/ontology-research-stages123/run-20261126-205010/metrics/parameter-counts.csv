@@ -1,0 +1,17 @@
+mode,detector_parameters,auxiliary_parameters,total_trainable_parameters,frozen_ssl_parameters_in_count
+A4-Mean,319588,0,319588,False
+A4-Ont,319588,0,319588,False
+A4-Wrong,319588,0,319588,False
+B2-ID,305540,5382,310922,False
+B2-Rel,305540,37113,342653,False
+B2-Rel-Weak,305540,37113,342653,False
+B2-Rich,305540,37113,342653,False
+B2-Shuffle,305540,37113,342653,False
+B2-Shuffle-Weak,305540,37113,342653,False
+B2-Small,305540,15915,321455,False
+B3-Attr,305540,47646,353186,False
+B3-ID,305540,5481,311021,False
+B3-Rel,305540,47646,353186,False
+B3-Shuffle,305540,47646,353186,False
+C3-continue,305540,0,305540,False
+C4,319588,0,319588,False

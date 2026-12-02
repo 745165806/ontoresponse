@@ -1,0 +1,9 @@
+{
+  "start": 1795759842.0,
+  "deadline": 1795846242.0,
+  "midterm": 1795803042.0,
+  "limit_bytes": 42949672960,
+  "fit_limit": 11,
+  "eval_reserved_s": 10800,
+  "report_reserved_s": 1800
+}

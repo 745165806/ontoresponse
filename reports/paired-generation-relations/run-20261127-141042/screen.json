@@ -1,0 +1,122 @@
+{
+  "P_best": "P-17-1",
+  "Q": {
+    "0.1": 0.5996198704347115,
+    "1.0": 0.5200992555550231
+  },
+  "W_best": "W-17-1",
+  "closed": 1795774114.209198,
+  "common_lambda": 1.0,
+  "comparisons": [
+    {
+      "P_minus_C_J": -0.11968868262140053,
+      "P_minus_C_devheld": -0.2417302798982197,
+      "P_minus_W_J": -0.09754028837998308,
+      "lam": 0.1
+    },
+    {
+      "P_minus_C_J": -0.19072753329413278,
+      "P_minus_C_devheld": -0.49618320610686784,
+      "P_minus_W_J": -0.08057675996607078,
+      "lam": 1.0
+    }
+  ],
+  "no_signal": false,
+  "screen": [
+    {
+      "J": 0.6705384088661205,
+      "checkpoint": "reports/paired-generation-relations/run-20261127-141042/checkpoints/C-17-0/best.pt",
+      "dev_held_eer": 1.5267175572519083,
+      "epoch": 5,
+      "epochs": 5,
+      "finish": 1795764878.3820682,
+      "gpu_uuid": "${GPU_1_UUID}",
+      "history": "reports/paired-generation-relations/run-20261127-141042/checkpoints/C-17-0/history.json",
+      "lam": 0.0,
+      "mode": "C",
+      "parent": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-17-lr0.0003-a0-la0-r0/best.pt",
+      "peak_bytes": 31619487232,
+      "seed": 17,
+      "start": 1795760504.610553,
+      "steps": 11480,
+      "tag": "C-17-0",
+      "tie_bce": 0.07399965440052549
+    },
+    {
+      "J": 0.55084972624472,
+      "checkpoint": "reports/paired-generation-relations/run-20261127-141042/checkpoints/P-17-0.1/best.pt",
+      "dev_held_eer": 1.2849872773536886,
+      "epoch": 5,
+      "epochs": 5,
+      "finish": 1795764968.3291395,
+      "gpu_uuid": "${GPU_2_UUID}",
+      "history": "reports/paired-generation-relations/run-20261127-141042/checkpoints/P-17-0.1/history.json",
+      "lam": 0.1,
+      "mode": "P",
+      "parent": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-17-lr0.0003-a0-la0-r0/best.pt",
+      "peak_bytes": 31658625024,
+      "seed": 17,
+      "start": 1795760504.4445183,
+      "steps": 11480,
+      "tag": "P-17-0.1",
+      "tie_bce": 0.07700575678320716
+    },
+    {
+      "J": 0.648390014624703,
+      "checkpoint": "reports/paired-generation-relations/run-20261127-141042/checkpoints/W-17-0.1/best.pt",
+      "dev_held_eer": 1.5267175572519083,
+      "epoch": 5,
+      "epochs": 5,
+      "finish": 1795769254.5535982,
+      "gpu_uuid": "${GPU_1_UUID}",
+      "history": "reports/paired-generation-relations/run-20261127-141042/checkpoints/W-17-0.1/history.json",
+      "lam": 0.1,
+      "mode": "W",
+      "parent": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-17-lr0.0003-a0-la0-r0/best.pt",
+      "peak_bytes": 31620810752,
+      "seed": 17,
+      "start": 1795764942.2270324,
+      "steps": 11480,
+      "tag": "W-17-0.1",
+      "tie_bce": 0.08109518408960428
+    },
+    {
+      "J": 0.4798108755719877,
+      "checkpoint": "reports/paired-generation-relations/run-20261127-141042/checkpoints/P-17-1/best.pt",
+      "dev_held_eer": 1.0305343511450404,
+      "epoch": 5,
+      "epochs": 5,
+      "finish": 1795769333.3835547,
+      "gpu_uuid": "${GPU_2_UUID}",
+      "history": "reports/paired-generation-relations/run-20261127-141042/checkpoints/P-17-1/history.json",
+      "lam": 1.0,
+      "mode": "P",
+      "parent": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-17-lr0.0003-a0-la0-r0/best.pt",
+      "peak_bytes": 31658743296,
+      "seed": 17,
+      "start": 1795764991.0230181,
+      "steps": 11480,
+      "tag": "P-17-1",
+      "tie_bce": 0.026721435430482054
+    },
+    {
+      "J": 0.5603876355380585,
+      "checkpoint": "reports/paired-generation-relations/run-20261127-141042/checkpoints/W-17-1/best.pt",
+      "dev_held_eer": 1.2213740458015268,
+      "epoch": 5,
+      "epochs": 5,
+      "finish": 1795774112.2104073,
+      "gpu_uuid": "${GPU_1_UUID}",
+      "history": "reports/paired-generation-relations/run-20261127-141042/checkpoints/W-17-1/history.json",
+      "lam": 1.0,
+      "mode": "W",
+      "parent": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-17-lr0.0003-a0-la0-r0/best.pt",
+      "peak_bytes": 31883728384,
+      "seed": 17,
+      "start": 1795769309.4940665,
+      "steps": 11480,
+      "tag": "W-17-1",
+      "tie_bce": 0.037236308083943154
+    }
+  ]
+}

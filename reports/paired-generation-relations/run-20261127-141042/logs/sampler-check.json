@@ -1,0 +1,122 @@
+[
+  {
+    "asv_exposures": 36724,
+    "epoch": 1,
+    "pair_exposures": 18340,
+    "seed": 17,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 2,
+    "pair_exposures": 18340,
+    "seed": 17,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 3,
+    "pair_exposures": 18340,
+    "seed": 17,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 4,
+    "pair_exposures": 18340,
+    "seed": 17,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 5,
+    "pair_exposures": 18340,
+    "seed": 17,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 1,
+    "pair_exposures": 18340,
+    "seed": 29,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 2,
+    "pair_exposures": 18340,
+    "seed": 29,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 3,
+    "pair_exposures": 18340,
+    "seed": 29,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 4,
+    "pair_exposures": 18340,
+    "seed": 29,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 5,
+    "pair_exposures": 18340,
+    "seed": 29,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 1,
+    "pair_exposures": 18340,
+    "seed": 43,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 2,
+    "pair_exposures": 18340,
+    "seed": 43,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 3,
+    "pair_exposures": 18340,
+    "seed": 43,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 4,
+    "pair_exposures": 18340,
+    "seed": 43,
+    "steps": 2296,
+    "valid": 18339
+  },
+  {
+    "asv_exposures": 36724,
+    "epoch": 5,
+    "pair_exposures": 18340,
+    "seed": 43,
+    "steps": 2296,
+    "valid": 18339
+  }
+]

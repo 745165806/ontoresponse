@@ -1,0 +1,302 @@
+{
+  "cpu_fits": 4,
+  "elapsed_seconds": 0.253725238959305,
+  "feature_names": [
+    "ssl_original_margin",
+    "band_0_2000hz_share_mean",
+    "band_0_2000hz_share_std",
+    "band_2000_4000hz_share_mean",
+    "band_2000_4000hz_share_std",
+    "band_4000_6000hz_share_mean",
+    "band_4000_6000hz_share_std",
+    "band_6000_8000hz_share_mean",
+    "band_6000_8000hz_share_std",
+    "spectral_flatness_median",
+    "spectral_flatness_iqr",
+    "centroid_nyquist_mean",
+    "centroid_nyquist_std",
+    "spectral_shape_flux_mean",
+    "spectral_shape_flux_p90",
+    "spectral_shape_second_difference_mean",
+    "spectral_shape_second_difference_p90"
+  ],
+  "folds": [
+    {
+      "acoustic_bce_delta": -0.0038208859223431146,
+      "acoustic_eer_delta_pp": 0.390625,
+      "attempts": [
+        {
+          "converged": true,
+          "convergence_warnings": [],
+          "iterations": 11,
+          "max_iter": 1000,
+          "model": "L_S"
+        },
+        {
+          "converged": true,
+          "convergence_warnings": [],
+          "iterations": 31,
+          "max_iter": 1000,
+          "model": "L_SA"
+        }
+      ],
+      "monotonic_control": {
+        "equal_eer": true,
+        "identical_decisions": true,
+        "raw_margin_slope": 1.0519958720215412,
+        "strictly_increasing": true,
+        "w_s": 5.1823151123071245
+      },
+      "parameters": "parameters_fold0.json",
+      "predictions": "predictions_fold0.jsonl",
+      "results": {
+        "L_S": {
+          "auroc": 0.99871826171875,
+          "bce_uncalibrated": 0.19429044799461703,
+          "bonafide": 256,
+          "eer_method": "ROC_linear_interpolation_grouped_ties",
+          "eer_percent": 2.34375,
+          "fn": 29,
+          "fnr": 0.11328125,
+          "fp": 0,
+          "fpr": 0.0,
+          "n": 512,
+          "spoof": 256,
+          "spoof_auprc": 0.998768065177811,
+          "threshold": 1.292399813348619,
+          "threshold_rule": "affine_mapping_of_prior_saved_S",
+          "threshold_space": "raw_logit",
+          "total_errors": 29
+        },
+        "L_SA": {
+          "auroc": 0.9927825927734375,
+          "bce_uncalibrated": 0.19046956207227392,
+          "bonafide": 256,
+          "eer_method": "ROC_linear_interpolation_grouped_ties",
+          "eer_percent": 2.734375,
+          "fn": 33,
+          "fnr": 0.12890625,
+          "fp": 0,
+          "fpr": 0.0,
+          "n": 512,
+          "spoof": 256,
+          "spoof_auprc": 0.9946643026004532,
+          "threshold": 1.3086364119882425,
+          "threshold_rule": "min_abs_fpr_minus_fnr_then_mean_error_then_larger_threshold",
+          "threshold_space": "raw_logit",
+          "total_errors": 33
+        },
+        "S": {
+          "auroc": 0.99871826171875,
+          "bonafide": 256,
+          "eer_method": "ROC_linear_interpolation_grouped_ties",
+          "eer_percent": 2.34375,
+          "fn": 29,
+          "fnr": 0.11328125,
+          "fp": 0,
+          "fpr": 0.0,
+          "n": 512,
+          "spoof": 256,
+          "spoof_auprc": 0.998768065177811,
+          "threshold": 4.13706111907959,
+          "threshold_rule": "prior_saved_S",
+          "threshold_space": "raw_margin",
+          "total_errors": 29
+        }
+      },
+      "train_source": "vcc2018",
+      "training": {
+        "bonafide": 256,
+        "n": 512,
+        "spoof": 256
+      },
+      "val_source": "vcc2020",
+      "validation": {
+        "bonafide": 256,
+        "n": 512,
+        "spoof": 256
+      }
+    },
+    {
+      "acoustic_bce_delta": 0.04418643087464019,
+      "acoustic_eer_delta_pp": 2.734375,
+      "attempts": [
+        {
+          "converged": true,
+          "convergence_warnings": [],
+          "iterations": 11,
+          "max_iter": 1000,
+          "model": "L_S"
+        },
+        {
+          "converged": true,
+          "convergence_warnings": [],
+          "iterations": 34,
+          "max_iter": 1000,
+          "model": "L_SA"
+        }
+      ],
+      "monotonic_control": {
+        "equal_eer": true,
+        "identical_decisions": true,
+        "raw_margin_slope": 0.8733436626986558,
+        "strictly_increasing": true,
+        "w_s": 4.3501138191436866
+      },
+      "parameters": "parameters_fold1.json",
+      "predictions": "predictions_fold1.jsonl",
+      "results": {
+        "L_S": {
+          "auroc": 0.9976348876953125,
+          "bce_uncalibrated": 0.24660685962226586,
+          "bonafide": 256,
+          "eer_method": "ROC_linear_interpolation_grouped_ties",
+          "eer_percent": 1.953125,
+          "fn": 0,
+          "fnr": 0.0,
+          "fp": 45,
+          "fpr": 0.17578125,
+          "n": 512,
+          "spoof": 256,
+          "spoof_auprc": 0.9975401510634566,
+          "threshold": -1.880371303094773,
+          "threshold_rule": "affine_mapping_of_prior_saved_S",
+          "threshold_space": "raw_logit",
+          "total_errors": 45
+        },
+        "L_SA": {
+          "auroc": 0.985504150390625,
+          "bce_uncalibrated": 0.29079329049690605,
+          "bonafide": 256,
+          "eer_method": "ROC_linear_interpolation_grouped_ties",
+          "eer_percent": 4.6875,
+          "fn": 0,
+          "fnr": 0.0,
+          "fp": 43,
+          "fpr": 0.16796875,
+          "n": 512,
+          "spoof": 256,
+          "spoof_auprc": 0.9708933095216399,
+          "threshold": -1.207076681030339,
+          "threshold_rule": "min_abs_fpr_minus_fnr_then_mean_error_then_larger_threshold",
+          "threshold_space": "raw_logit",
+          "total_errors": 43
+        },
+        "S": {
+          "auroc": 0.9976348876953125,
+          "bonafide": 256,
+          "eer_method": "ROC_linear_interpolation_grouped_ties",
+          "eer_percent": 1.953125,
+          "fn": 0,
+          "fnr": 0.0,
+          "fp": 45,
+          "fpr": 0.17578125,
+          "n": 512,
+          "spoof": 256,
+          "spoof_auprc": 0.9975401510634566,
+          "threshold": -3.074100971221924,
+          "threshold_rule": "prior_saved_S",
+          "threshold_space": "raw_margin",
+          "total_errors": 45
+        }
+      },
+      "train_source": "vcc2020",
+      "training": {
+        "bonafide": 256,
+        "n": 512,
+        "spoof": 256
+      },
+      "val_source": "vcc2018",
+      "validation": {
+        "bonafide": 256,
+        "n": 512,
+        "spoof": 256
+      }
+    }
+  ],
+  "independent_confirmation": false,
+  "inputs": {
+    "acoustics": "${PROJECT_ROOT}/reports/acoustic-response-v2/df-vcc-original-pilot-20261122/acoustic.npz",
+    "evidence": "${PROJECT_ROOT}/reports/acoustic-response-v2/df-vcc-original-pilot-20261122/evidence_raw.npz",
+    "fold0": "${PROJECT_ROOT}/reports/acoustic-response-v2/df-vcc-original-pilot-20261122/fold0.jsonl",
+    "fold0_features": "${PROJECT_ROOT}/reports/acoustic-response-v2/df-vcc-original-pilot-20261122/screen_fold0/linear_models.npz",
+    "fold1": "${PROJECT_ROOT}/reports/acoustic-response-v2/df-vcc-original-pilot-20261122/fold1.jsonl",
+    "fold1_features": "${PROJECT_ROOT}/reports/acoustic-response-v2/df-vcc-original-pilot-20261122/screen_fold1/linear_models.npz",
+    "manifest": "${PROJECT_ROOT}/reports/acoustic-response-v2/df-vcc-original-pilot-20261122/manifest.jsonl",
+    "prior_summary": "${PROJECT_ROOT}/reports/acoustic-response-v2/df-vcc-original-pilot-20261122/summary.json"
+  },
+  "model_options": {
+    "C": 1.0,
+    "fit_intercept": true,
+    "max_iter": 1000,
+    "penalty": "l2",
+    "random_state": 17,
+    "solver": "lbfgs",
+    "tol": 1e-06
+  },
+  "new_expert_inferences": 0,
+  "new_features_extracted": 0,
+  "new_gpu_tasks": 0,
+  "official_subset": "eval",
+  "project_role": "development_exploration",
+  "seed": 17,
+  "ssl_identity": {
+    "bonafide_index": 1,
+    "checkpoint": {
+      "bytes": 3799687746,
+      "mtime_ns": 1789814295407505686,
+      "path": "${EXPERT_ROOT}/TTA/outputs/source/ssl-aasist-full-asvspoof2019train-random/checkpoints/best.pt"
+    },
+    "crop": {
+      "aggregation": "mean_hidden_mean_logits",
+      "padding": "repeat",
+      "samples": 64600,
+      "starts": [
+        0
+      ]
+    },
+    "frontend": {
+      "bytes": 3808868242,
+      "mtime_ns": 1736750588571976000,
+      "path": "${EXPERT_ROOT}/pretrained-model/xlsr2_300m.pt"
+    },
+    "id": "ssl_aasist",
+    "patch": {
+      "eval_device_fix": "move all parameters before eval; reject dtype/device mismatch at inference",
+      "fairseq_version": "0.12.2",
+      "frontend_path_only": true,
+      "removed_task_fields": [
+        "task.autoregressive",
+        "task.conv_feature_layers",
+        "task.encoder_embed_dim",
+        "task.eval_wer",
+        "task.eval_wer_config",
+        "task.eval_wer_post_process",
+        "task.eval_wer_tokenizer",
+        "task.mask_channel_length",
+        "task.mask_channel_min_space",
+        "task.mask_channel_other",
+        "task.mask_channel_prob",
+        "task.mask_channel_selection",
+        "task.mask_length",
+        "task.mask_min_space",
+        "task.mask_other",
+        "task.mask_prob",
+        "task.mask_selection",
+        "task.multiple_train_files",
+        "task.no_mask_channel_overlap",
+        "task.no_mask_overlap",
+        "task.shuffle_by_bucket",
+        "task.shuffle_by_bucket_size",
+        "task.train_subset"
+      ]
+    },
+    "score_direction": "higher_is_spoof",
+    "source": {
+      "bytes": 18796,
+      "mtime_ns": 1736750116859427202,
+      "path": "${EXPERT_ROOT}/SSL_Anti-spoofing/model.py"
+    },
+    "spoof_index": 0
+  }
+}

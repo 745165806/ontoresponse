@@ -1,0 +1,29 @@
+# OntoResponse 实验结果
+
+截至 2026 年 12 月 2 日。表中 EER 越低越好。不同轮次的训练数据、骨干适配和开发阈值各有约定，方法增量按同轮、同种子直接对照判断。
+
+## 正确来源配对有无额外收益？
+
+内部留出的 Parallel WaveGAN 含 1,965 条真实录音和 1,965 条伪造录音。普通训练 C、正确配对 P、同批错配 W 使用相同训练录音和优化预算，P/W 共用开发集锁定的 λ=1。三种子的平均 EER 分别为 **1.4249%、1.0687%、1.0178%**。
+
+| 同种子对照 | 平均 EER 差（百分点） | 按原语音重采样的 95% 区间 | EER 改善种子数 |
+|---|---:|---:|---:|
+| P − C | −0.356 | [−0.560, −0.136] | 3/3 |
+| P − W | +0.051 | [−0.119, +0.221] | 2/3 |
+
+加入排序项改善了相对普通训练的留出 EER，但正确来源身份的额外收益尚未得到证实。在同一留出面板上，P 相对 C 的固定开发阈值误报率上升 0.221 个百分点，漏报率下降 0.271 个百分点。六个历史来源共 267,857 条录音完成评分，P 的平均 EER 在 ASVspoof2019 LA 和 In-the-Wild 上同时低于 C、W。WaveFake 在本轮用于训练和开发。[实验报告](paired-generation-relations/run-20261127-141042/REPORT.md) · [55 轮开发曲线及梯度检查](paired-generation-relations/run-20261127-141042/STATUS-20261202.md) · [逐种子差值](paired-generation-relations/run-20261127-141042/metrics/paired.csv) · [阈值与实际 FP/FN](paired-generation-relations/run-20261127-141042/metrics/per-instance.csv)
+
+## 已归档的对照与基线
+
+| 实验 | 结果与适用范围 |
+|---|---|
+| [冻结 B2 跨来源验证](frozen-b2-cross-source/run-20261127-095923/REPORT.md) | 相对同预算普通融合 C3-continue，B2-Rel 的三来源等权平均 EER 高 0.635 个百分点；CoSG、WaveFake 英语、MLAAD-tiny 英语分别报告。 |
+| [11 月 26 日扩展验证](ontology-followup/run-20261126-161813/REPORT.md) | 18 个新增拟合、40 个锁定实例、七个域。在 In-the-Wild 与 WaveFake 英语上，A-Ont 相对 C、A-Mean 的 EER 和 FNR@1% 均值同时下降，跨种子一致性随域而异。 |
+| [11 月 26 日前三步研究](ontology-research-stages123/run-20261126-205010/REPORT.md) | 44 个新增成功拟合、82 个锁定实例、四历史域。B2-Rel 相对 ID、丰富属性和错关系对照在三个域改善两项均值，2021 LA 出现退化。 |
+| [双路线四域复测](ontology-dual-track/run-20261125-night/REPORT.md) | 条件融合、属性监督和错误对应对照的原始四域结果与开发选点。 |
+| [局部声学概念与类型关系](acoustic-concept-full/run-20261125-094936/REPORT.md) | 四域上，冻结阶段的置乱关系模型平均 EER 均低于正确类型关系模型。 |
+| [16A 直接入模](acoustic-response-v2/df-vcc-score-acoustic-control-20261122-verified/REPORT.md) | 已使用开发数据上的 1,024 条双向对照。加入 16A 后两个方向的 EER 均上升，该路线已结束。 |
+| [RawNet2 官方 2019 LA 全量评价](rawnet2-full-asv2019-20261120/REPORT.md) | 71,237 条，重训单专家官方 nearest-DET EER 为 6.360809%，项目 ROC 插值 EER 为 6.358599%。 |
+| [三专家与融合的三域全量评价](rawnet2-three-domain-20261120/REPORT.md) | AASIST、SSL+AASIST、重训 RawNet2、普通融合与本体融合。融合头使用 256 条开发录音训练，按三个种子报告。 |
+
+11 月 26 日两份任务书均以 COMPLETE 归档。配对实验的 12 月 2 日补查使用一个训练小批、一次共享前向、零次参数更新。各阶段的完整逐条分数、音频、权重与缓存由本地实验目录保管。公开表支持核对分母、同种子差值及固定工作点，独立从录音分数重算 EER 需使用本地逐条分数。

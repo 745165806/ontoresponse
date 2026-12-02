@@ -1,0 +1,20 @@
+{
+  "cosg": {
+    "common": 1797,
+    "new": 26955,
+    "planned": 1797,
+    "reused": 71880
+  },
+  "tiny": {
+    "common": 12470,
+    "new": 187050,
+    "planned": 12470,
+    "reused": 498800
+  },
+  "wavefake": {
+    "common": 121083,
+    "new": 1816245,
+    "planned": 121083,
+    "reused": 4843320
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "asv_fit": "reports/acoustic-concept-full/run-20261125-094936/manifests/fit.jsonl",
+  "audit": "single input, predeclared audit-held primary; 1000 paired source-level draws, seed17; both panel aggregates and per-generator summaries; no post-audit changes",
+  "baseline_implementation": "ordinary Detector(C), parent head plus original trained SSL backbone; all methods tune head + final two transformer blocks",
+  "batch": {
+    "asv": 16,
+    "max_wave_micro": 16,
+    "pairs": 8
+  },
+  "budget": {
+    "deadline": 1795846242.0,
+    "eval_reserved_s": 10800,
+    "fit_limit": 11,
+    "limit_bytes": 42949672960,
+    "midterm": 1795803042.0,
+    "report_reserved_s": 1800,
+    "start": 1795759842.0
+  },
+  "cached_inputs": "Only pre-last-two-block verified ASV prefixes and waveforms. WaveFake reads source audio, computes current SSL outputs online.",
+  "clean19": "reports/paired-generation-relations/run-20261127-141042/manifests/clean19.jsonl",
+  "confirm_seeds": [
+    29,
+    43
+  ],
+  "crop": {
+    "aggregation": "mean_hidden_mean_logits",
+    "padding": "repeat",
+    "samples": 64600,
+    "starts": [
+      0
+    ]
+  },
+  "deadline": 1795846242.0,
+  "devices": [
+    "${GPU_1_UUID}",
+    "${GPU_2_UUID}"
+  ],
+  "epoch_rule": "both streams cover each ID, max batch count, cycle shorter stream in deterministic order",
+  "epochs": 5,
+  "estimated_11_fit_wall_s": 30452.994887475284,
+  "estimated_5_fit_wall_s": 15226.497443737642,
+  "expert": {
+    "bonafide_index": 1,
+    "checkpoint": "${EXPERT_ROOT}/TTA/outputs/source/ssl-aasist-full-asvspoof2019train-random/checkpoints/best.pt",
+    "frontend": "${EXPERT_ROOT}/pretrained-model/xlsr2_300m.pt",
+    "id": "ssl_aasist",
+    "kind": "ssl_aasist",
+    "module": "model.py",
+    "repository": "${EXPERT_ROOT}/SSL_Anti-spoofing",
+    "spoof_index": 0,
+    "state_key": "model_state",
+    "supervision": {
+      "augmentation": "none_project_freq_aug_false",
+      "generic_ssl_pretraining": "unknown_open_data_overlap",
+      "independent_holdout": false,
+      "origin": "local_TTA_trained_in_project",
+      "selection": "ASVspoof2019_LA_official_dev",
+      "training": "ASVspoof2019_LA_official_train"
+    },
+    "task_trained": true
+  },
+  "external": {
+    "check_vcc": "reports/acoustic-concept-full/run-20261125-094936/manifests/check_vcc.jsonl",
+    "cosg": "reports/ontology-followup/run-20261126-161813/manifests/cosg.jsonl",
+    "history19": "reports/acoustic-concept-full/run-20261125-094936/manifests/history19.jsonl",
+    "history21la": "reports/acoustic-concept-full/run-20261125-094936/manifests/history21la.jsonl",
+    "history_itw": "reports/acoustic-concept-full/run-20261125-094936/manifests/history_itw.jsonl",
+    "tiny": "reports/ontology-followup/run-20261126-161813/manifests/tiny.jsonl"
+  },
+  "external_scope": "six full historical panels only after full 3-seed lock, plus common subset excluding known training LJ source/derivatives; S-native matched development threshold",
+  "family_split_rule": "same rule on lowercase ASCII family names without punctuation; first dev, second audit; all MelGAN variants in one family",
+  "final_reserve_s": 10800,
+  "generators": {
+    "Full-Band-MelGAN": "dev-held",
+    "HiFi-GAN": "seen",
+    "MelGAN": "dev-held",
+    "MelGAN-L": "dev-held",
+    "Multi-Band-MelGAN": "dev-held",
+    "Parallel-WaveGAN": "audit-held",
+    "WaveGlow": "seen"
+  },
+  "historical_exposure": "C and SSL detector trained on ASV19, documented fit-only statistics. Third-party TTA development used 4096 WaveFake clips. Full official English WaveFake previously scored, not blind. SSL pretraining and all historical exposure incompletely known.",
+  "hypothesis": "Correct source matching improves utterance detection on the held vocoder versus same data and wrong matching.",
+  "lambda_grid": [
+    0.1,
+    1.0
+  ],
+  "locked_at": 1795760470.9831364,
+  "loss": "0.5*mean(w_y*BCE_ASV)+0.5*(0.5*(mean BCE real+mean BCE fake)+lambda*mean valid softplus(real-fake)); w_y=N/(2*N_y), margin 0",
+  "metadata": "reports/paired-generation-relations/run-20261127-141042/manifests/inventory.json",
+  "midterm": 1795803042.0,
+  "optimizer": {
+    "clip": 5,
+    "formal_precision": "FP32",
+    "head_dropout": 0.1,
+    "head_lr": 0.0001,
+    "ssl_last_two_lr": 1e-06,
+    "type": "AdamW",
+    "wd": 0.0001
+  },
+  "overlap": "reports/paired-generation-relations/run-20261127-141042/manifests/known-overlap.json",
+  "pairs": "reports/paired-generation-relations/run-20261127-141042/manifests/pairs.jsonl",
+  "parents": {
+    "17": {
+      "path": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-17-lr0.0003-a0-la0-r0/best.pt",
+      "sha256": "a94b7f29ac1cfd8dd2f324a90d7e0689a0d8c8658b8bc24c35d4779529183049"
+    },
+    "29": {
+      "path": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-29-lr0.0003-a0-la0-r0/best.pt",
+      "sha256": "8e00afd8422a70325ec326d10775e161e37442ad979678d7a8aa0ccb54139025"
+    },
+    "43": {
+      "path": "reports/ontology-dual-track/run-20261125-night/checkpoints/core-C-43-lr0.0003-a0-la0-r0/best.pt",
+      "sha256": "9b4f0a4a401221cd996d194f618bd579d5c3385c6770a3377757c7e7c13c7143"
+    }
+  },
+  "profile": "reports/paired-generation-relations/run-20261127-141042/logs/profile.json",
+  "report_reserve_s": 1800,
+  "screen_admitted": true,
+  "seed17": [
+    [
+      "C",
+      17,
+      0.0
+    ],
+    [
+      "P",
+      17,
+      0.1
+    ],
+    [
+      "W",
+      17,
+      0.1
+    ],
+    [
+      "P",
+      17,
+      1.0
+    ],
+    [
+      "W",
+      17,
+      1.0
+    ]
+  ],
+  "select": "lowest mean of 3 panel EER in percentage points; ties lower equal-panel balanced BCE, then earlier epoch",
+  "shared_lambda": "minimum (J(P)+J(W))/2 using selected epochs on seed17; exact tie 0.1",
+  "shared_stats": [
+    "reports/acoustic-concept-full/run-20261125-094936/stats.json",
+    "reports/ontology-dual-track/run-20261125-night/native/fit_stats.json"
+  ],
+  "shuffling": "PCG64 SeedSequence([seed,epoch,11/12]) waves/ASV and [seed,epoch,step,91] W; each group shared inputs and dropout initialization",
+  "source_split_rule": "ascending BLAKE2b-64 of UTF8 17:canonical_id, then lexical ID; known parent-gradient LJ IDs forced train",
+  "source_splits": "reports/paired-generation-relations/run-20261127-141042/manifests/source-splits.jsonl",
+  "sources": {
+    "audit": 1965,
+    "dev": 1965,
+    "train": 9170
+  },
+  "start": 1795759842.0,
+  "stop": "for both lambdas J(P)>=J(C)-1e-6 and J(P)>=J(W)-1e-6 and dev-held EER(P)>=dev-held EER(C)-1e-6, all in percentage points",
+  "threshold": "lowest feasible finite float64 cutoff, >=, equal-mass genuine clean ASV dev and unique WaveFake dev, mixed empirical FPR<=0.01",
+  "unit_epoch_estimate_s": 877.4781126804432,
+  "wave_cropping": "WaveFake training uses common start 0, min(real length, fake length,64600) then original repeat-padding. Single utterance dev/test uses own length and same start.",
+  "wrong": "fixed-point-free seeded logit permutations inside same WaveFake configuration, speaker and integer-second common-support bin; groups of 2 or 3; singleton has no P/W ranking; same two raw input streams"
+}

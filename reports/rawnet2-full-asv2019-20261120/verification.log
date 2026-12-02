@@ -1,0 +1,6 @@
+rawnet2_margin: ROC EER=6.358598666%, nearest-DET EER=6.360808511%, AUROC=0.976893259
+typed_response_seed17: ROC EER=0.489462950%, nearest-DET EER=0.489714412%, AUROC=0.999767366
+typed_response_seed29: ROC EER=0.516655337%, nearest-DET EER=0.516616388%, AUROC=0.999728908
+typed_response_seed43: ROC EER=0.516655337%, nearest-DET EER=0.516616388%, AUROC=0.999743258
+RawNet2 margin absolute differences vs prior native eval, mean 8.73233550551815e-06 max 0.00010591745376586914
+All 71,237 IDs, labels, ranking metrics and both EER conventions verified.

@@ -1,0 +1,41 @@
+{
+  "independent": [
+    "EER",
+    "FP",
+    "FN",
+    "FNR@1% for all 15 new scores"
+  ],
+  "macro": "one third per source within each seed; then mean across paired seeds",
+  "sources": {
+    "cosg": {
+      "common": 1797,
+      "excluded": [],
+      "failures": {},
+      "new": 26955,
+      "new_column_count": 15,
+      "original_columns_bitwise_equal": true,
+      "planned": 1797,
+      "reused": 71880
+    },
+    "tiny": {
+      "common": 12470,
+      "excluded": [],
+      "failures": {},
+      "new": 187050,
+      "new_column_count": 15,
+      "original_columns_bitwise_equal": true,
+      "planned": 12470,
+      "reused": 498800
+    },
+    "wavefake": {
+      "common": 121083,
+      "excluded": [],
+      "failures": {},
+      "new": 1816245,
+      "new_column_count": 15,
+      "original_columns_bitwise_equal": true,
+      "planned": 121083,
+      "reused": 4843320
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "dataset": "asv2019_eval",
+  "failed": 0,
+  "fusion_roc_eer_percent_mean": 0.5075912077951507,
+  "fusion_roc_eer_percent_seed_sd": 0.015699531453150874,
+  "requested": 71237,
+  "scored": 71237,
+  "scores": {
+    "rawnet2_margin": {
+      "auroc": 0.976893259029953,
+      "bonafide": 7355,
+      "eer": 0.06358598666290971,
+      "eer_method": "ROC_linear_interpolation_grouped_ties",
+      "n": 71237,
+      "official_eer_percent": 6.360808510575806,
+      "spoof": 63882,
+      "spoof_auprc": 0.997386504392878
+    },
+    "typed_response_seed17": {
+      "auroc": 0.9997673661612374,
+      "bonafide": 7355,
+      "eer": 0.0048946295037389535,
+      "eer_method": "ROC_linear_interpolation_grouped_ties",
+      "n": 71237,
+      "official_eer_percent": 0.4897144124775772,
+      "spoof": 63882,
+      "spoof_auprc": 0.9999696084949791
+    },
+    "typed_response_seed29": {
+      "auroc": 0.9997289083154273,
+      "bonafide": 7355,
+      "eer": 0.005166553365057783,
+      "eer_method": "ROC_linear_interpolation_grouped_ties",
+      "n": 71237,
+      "official_eer_percent": 0.5166163880800706,
+      "spoof": 63882,
+      "spoof_auprc": 0.9999649824299922
+    },
+    "typed_response_seed43": {
+      "auroc": 0.9997432575113903,
+      "bonafide": 7355,
+      "eer": 0.005166553365057783,
+      "eer_method": "ROC_linear_interpolation_grouped_ties",
+      "n": 71237,
+      "official_eer_percent": 0.5166163880800706,
+      "spoof": 63882,
+      "spoof_auprc": 0.9999670305771837
+    }
+  }
+}

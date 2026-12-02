@@ -1,0 +1,29 @@
+{
+  "amp_check": "finite bfloat16; formal FT uses original FP32",
+  "asv_cached_dev_s": 0.0012654895313062298,
+  "decode_one_worker_step_s": 0.14325089449994266,
+  "first_updates": [
+    1.0132789611816406e-06,
+    1.0132789611816406e-06,
+    0.00010000169277191162
+  ],
+  "frozen_unchanged": 582,
+  "full_parameters": 318143374,
+  "full_steps": 2296,
+  "gradient_after_clip": [
+    2.736053705215454,
+    0.013065217062830925
+  ],
+  "head_parameters": 305540,
+  "input_wave_examples": 16,
+  "optimizer_updates_discarded": 1,
+  "peak_bytes": 30502585856,
+  "profile_resident": [
+    "prefix",
+    "wave"
+  ],
+  "real_wave_dev_s": 0.011419399984333722,
+  "time": 1795760417.7048478,
+  "train_step_s": 0.2714543562506151,
+  "two_block_parameters": 25192448
+}

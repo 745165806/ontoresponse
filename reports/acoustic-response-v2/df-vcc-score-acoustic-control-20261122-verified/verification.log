@@ -1,0 +1,3 @@
+fold0: scalers, model coefficients, 1536 validation scores, thresholds, EER and confusion counts match
+fold1 prior execution ordering would change 1 decisions at a threshold tie
+fold1: scalers, model coefficients, 1536 validation scores, thresholds, EER and confusion counts match
