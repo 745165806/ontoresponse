@@ -1,0 +1,85 @@
+{
+  "by_source": {
+    "vcc2018": {
+      "bonafide": {
+        "correct_r_positive": 0,
+        "errors": 45,
+        "errors_r0": 19,
+        "errors_r_positive": 26,
+        "n": 256,
+        "n_r_positive": 26,
+        "r_mean": 0.0023651123046875,
+        "r_quantiles": {
+          "max": 0.26953125,
+          "median": 0.0,
+          "min": 0.0,
+          "p95": 0.01171875,
+          "p99": 0.0390625,
+          "q25": 0.0,
+          "q75": 0.0
+        }
+      },
+      "spoof": {
+        "correct_r_positive": 69,
+        "errors": 0,
+        "errors_r0": 0,
+        "errors_r_positive": 0,
+        "n": 256,
+        "n_r_positive": 69,
+        "r_mean": 0.0023651123046875,
+        "r_quantiles": {
+          "max": 0.1015625,
+          "median": 0.0,
+          "min": 0.0,
+          "p95": 0.00390625,
+          "p99": 0.044921874999999556,
+          "q25": 0.0,
+          "q75": 0.00390625
+        }
+      }
+    },
+    "vcc2020": {
+      "bonafide": {
+        "correct_r_positive": 19,
+        "errors": 0,
+        "errors_r0": 0,
+        "errors_r_positive": 0,
+        "n": 256,
+        "n_r_positive": 19,
+        "r_mean": 0.00128173828125,
+        "r_quantiles": {
+          "max": 0.04296875,
+          "median": 0.0,
+          "min": 0.0,
+          "p95": 0.01171875,
+          "p99": 0.02695312499999991,
+          "q25": 0.0,
+          "q75": 0.0
+        }
+      },
+      "spoof": {
+        "correct_r_positive": 0,
+        "errors": 29,
+        "errors_r0": 18,
+        "errors_r_positive": 11,
+        "n": 256,
+        "n_r_positive": 11,
+        "r_mean": 0.00128173828125,
+        "r_quantiles": {
+          "max": 0.07421875,
+          "median": 0.0,
+          "min": 0.0,
+          "p95": 0.0,
+          "p99": 0.04394531249999978,
+          "q25": 0.0,
+          "q75": 0.0
+        }
+      }
+    }
+  },
+  "input": "reports/acoustic-response-v2/df-vcc-score-acoustic-control-20261122-verified",
+  "new_expert_inferences": 0,
+  "new_gpu_tasks": 0,
+  "new_training": 0,
+  "project_role": "development_exploration"
+}

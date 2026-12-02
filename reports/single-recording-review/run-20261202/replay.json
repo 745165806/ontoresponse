@@ -1,0 +1,20 @@
+{
+  "history_itw": {
+    "rows": 31779,
+    "speaker_groups": 54,
+    "queue_masks": 3,
+    "bootstrap_draws": 2000,
+    "conditional_shuffles": 199,
+    "detector_columns": 2,
+    "passed": true
+  },
+  "history19": {
+    "rows": 71237,
+    "speaker_groups": 67,
+    "queue_masks": 3,
+    "bootstrap_draws": 2000,
+    "conditional_shuffles": 199,
+    "detector_columns": 2,
+    "passed": true
+  }
+}

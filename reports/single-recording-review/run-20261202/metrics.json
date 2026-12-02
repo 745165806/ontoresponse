@@ -1,0 +1,182 @@
+{
+  "history_itw": {
+    "planned": 31779,
+    "speakers": 54,
+    "shared_manifest_keys": {
+      "id": 0,
+      "audio": 0,
+      "speaker_id": 0
+    },
+    "known_source_mapping_available": false,
+    "known_acoustic_source_rows": 0,
+    "disputed": 3875,
+    "policies": {
+      "distance": {
+        "total": 31779,
+        "review": 3177,
+        "accepted": 28602,
+        "errors_found": 2707,
+        "errors_accepted": 12634,
+        "fp_found": 2705,
+        "fn_found": 2,
+        "real_accepted": 16796,
+        "real": 19963,
+        "spoof_accepted": 11806,
+        "spoof": 11816
+      },
+      "disagreement": {
+        "total": 31779,
+        "review": 3177,
+        "accepted": 28602,
+        "errors_found": 2707,
+        "errors_accepted": 12634,
+        "fp_found": 2705,
+        "fn_found": 2,
+        "real_accepted": 16796,
+        "real": 19963,
+        "spoof_accepted": 11806,
+        "spoof": 11816
+      },
+      "continuous_C": {
+        "total": 31779,
+        "review": 3177,
+        "accepted": 28602,
+        "errors_found": 2705,
+        "errors_accepted": 12636,
+        "fp_found": 2700,
+        "fn_found": 5,
+        "real_accepted": 16804,
+        "real": 19963,
+        "spoof_accepted": 11798,
+        "spoof": 11816
+      }
+    },
+    "detectors": {
+      "S-native": {
+        "tau": -4.65385341644287,
+        "eer": 0.09507589039723488,
+        "fnr_at_fpr01": 0.39531144211239,
+        "fp": 15329,
+        "real": 19963,
+        "fn": 12,
+        "spoof": 11816
+      },
+      "C-17": {
+        "tau": -11.79226493835449,
+        "eer": 0.08920108327691267,
+        "fnr_at_fpr01": 0.33733920108327686,
+        "fp": 18681,
+        "real": 19963,
+        "fn": 1,
+        "spoof": 11816
+      }
+    },
+    "increment_per100": 0.0,
+    "ci_per100": [
+      0.0,
+      0.010464651301039516
+    ],
+    "vs_continuous_per100": 0.006293464237389471,
+    "vs_continuous_ci": [
+      -0.062097000307947486,
+      0.061408896036736466
+    ],
+    "shuffle_p95": 0.0,
+    "shuffle_mean": -0.0024509722532546933,
+    "side_counts": [
+      4646,
+      27133
+    ],
+    "seconds": 1.0161095330258831
+  },
+  "history19": {
+    "planned": 71237,
+    "speakers": 67,
+    "shared_manifest_keys": {
+      "id": 0,
+      "audio": 0,
+      "speaker_id": 0
+    },
+    "known_source_mapping_available": true,
+    "known_acoustic_source_rows": 22097,
+    "disputed": 195,
+    "policies": {
+      "distance": {
+        "total": 71237,
+        "review": 7123,
+        "accepted": 64114,
+        "errors_found": 191,
+        "errors_accepted": 11,
+        "fp_found": 104,
+        "fn_found": 87,
+        "real_accepted": 6604,
+        "real": 7355,
+        "spoof_accepted": 57510,
+        "spoof": 63882
+      },
+      "disagreement": {
+        "total": 71237,
+        "review": 7123,
+        "accepted": 64114,
+        "errors_found": 193,
+        "errors_accepted": 9,
+        "fp_found": 104,
+        "fn_found": 89,
+        "real_accepted": 6606,
+        "real": 7355,
+        "spoof_accepted": 57508,
+        "spoof": 63882
+      },
+      "continuous_C": {
+        "total": 71237,
+        "review": 7123,
+        "accepted": 64114,
+        "errors_found": 199,
+        "errors_accepted": 3,
+        "fp_found": 104,
+        "fn_found": 95,
+        "real_accepted": 6612,
+        "real": 7355,
+        "spoof_accepted": 57502,
+        "spoof": 63882
+      }
+    },
+    "detectors": {
+      "S-native": {
+        "tau": -4.65385341644287,
+        "eer": 0.006118286879673691,
+        "fnr_at_fpr01": 0.002426348580194748,
+        "fp": 105,
+        "real": 7355,
+        "fn": 97,
+        "spoof": 63882
+      },
+      "C-17": {
+        "tau": -11.79226493835449,
+        "eer": 0.006390210740992522,
+        "fnr_at_fpr01": 0.002739425816348895,
+        "fp": 109,
+        "real": 7355,
+        "fn": 112,
+        "spoof": 63882
+      }
+    },
+    "increment_per100": 0.0028075297949099486,
+    "ci_per100": [
+      -0.0015303560941339143,
+      0.007348506928975339
+    ],
+    "vs_continuous_per100": -0.008422589384729845,
+    "vs_continuous_ci": [
+      -0.01646088464696383,
+      -0.0013718964599034708
+    ],
+    "shuffle_p95": 0.0014037648974549743,
+    "shuffle_mean": 0.00019046056397630304,
+    "side_counts": [
+      7347,
+      63890
+    ],
+    "seconds": 2.0797943039797246
+  }
+}

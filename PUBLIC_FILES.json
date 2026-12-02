@@ -519,7 +519,7 @@
     },
     {
       "path": "reports/RESULTS.md",
-      "bytes": 3805
+      "bytes": 4754
     },
     {
       "path": "reports/acoustic-concept-full/run-20261125-094936/REPORT.md",
@@ -560,6 +560,18 @@
     {
       "path": "reports/acoustic-response-v2/df-vcc-score-acoustic-control-20261122-verified/verification.log",
       "bytes": 281
+    },
+    {
+      "path": "reports/acoustic-response-v2/ssl-error-review-20261122/REPORT.md",
+      "bytes": 1737
+    },
+    {
+      "path": "reports/acoustic-response-v2/ssl-error-review-20261122/group_stats.csv",
+      "bytes": 6591
+    },
+    {
+      "path": "reports/acoustic-response-v2/ssl-error-review-20261122/summary.json",
+      "bytes": 2043
     },
     {
       "path": "reports/batch-throughput-20261114/REPORT.md",
@@ -4258,6 +4270,26 @@
       "bytes": 4212
     },
     {
+      "path": "reports/single-recording-review/run-20261202/DESIGN.md",
+      "bytes": 5493
+    },
+    {
+      "path": "reports/single-recording-review/run-20261202/REPORT.md",
+      "bytes": 6248
+    },
+    {
+      "path": "reports/single-recording-review/run-20261202/metrics.json",
+      "bytes": 4323
+    },
+    {
+      "path": "reports/single-recording-review/run-20261202/replay.json",
+      "bytes": 399
+    },
+    {
+      "path": "reports/single-recording-review/run-20261202/speaker-counts.csv",
+      "bytes": 22392
+    },
+    {
       "path": "reports/storage-cleanup-20261112/REPORT.md",
       "bytes": 2212
     },
@@ -4650,6 +4682,10 @@
       "bytes": 10236
     },
     {
+      "path": "scripts/replay_single_recording_review.py",
+      "bytes": 6310
+    },
+    {
       "path": "scripts/report_expert_benchmark.py",
       "bytes": 8717
     },
@@ -4672,6 +4708,10 @@
     {
       "path": "scripts/run_pilot.py",
       "bytes": 3295
+    },
+    {
+      "path": "scripts/single_recording_review.py",
+      "bytes": 10098
     },
     {
       "path": "scripts/stage_run.py",
@@ -5462,6 +5502,26 @@
       "path": "reports/acoustic-response-v2/df-vcc-score-acoustic-control-20261122-verified/predictions_fold1.jsonl",
       "bytes": 419759,
       "reason": "Full per-utterance scores retained locally; aggregate results published."
+    },
+    {
+      "path": "reports/single-recording-review/run-20261202/history_itw.csv",
+      "bytes": 2613225,
+      "reason": "Recording-level data retained locally; grouped counts and summary published."
+    },
+    {
+      "path": "reports/single-recording-review/run-20261202/history19.csv",
+      "bytes": 5777102,
+      "reason": "Recording-level data retained locally; grouped counts and summary published."
+    },
+    {
+      "path": "reports/acoustic-response-v2/ssl-error-review-20261122/diagnostics.csv",
+      "bytes": 191602,
+      "reason": "Recording-level data retained locally; grouped counts and summary published."
+    },
+    {
+      "path": "reports/acoustic-response-v2/ssl-error-review-20261122/cases.json",
+      "bytes": 12266,
+      "reason": "Recording-level data retained locally; grouped counts and summary published."
     }
   ],
   "prediction_rows": 576,
