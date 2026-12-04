@@ -1,0 +1,10 @@
+{
+  "records": 128,
+  "select": 512,
+  "epochs": 120,
+  "elapsed": 0.9852347209816799,
+  "device": "cpu",
+  "peak_gpu_bytes": 0,
+  "feature_bytes": 10240,
+  "num_parameters": 49
+}

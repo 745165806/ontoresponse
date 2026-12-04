@@ -1,0 +1,25 @@
+{
+  "records": 1906,
+  "new": {
+    "rawnet2_retrained": 5718,
+    "aasist": 2688,
+    "ssl_aasist": 1792
+  },
+  "elapsed": 85.88914924499113,
+  "profile_type": "only missing cells",
+  "device": "cuda:1",
+  "seconds": {
+    "preprocessing": 23.877879403182305,
+    "rawnet2_retrained": 16.970149945118465,
+    "aasist": 12.110307263908908,
+    "ssl_aasist": 21.18360945302993
+  },
+  "peak_allocated_bytes": {
+    "rawnet2_retrained": 2610586112,
+    "aasist": 3722835968,
+    "ssl_aasist": 2375275520
+  },
+  "single_batch_max_abs": {},
+  "file_bytes": 642918,
+  "estimated_seconds_for_2816_if_same_missingness": 126.89603582051156
+}

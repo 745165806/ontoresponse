@@ -1,0 +1,51 @@
+{
+  "train": {
+    "total": 130,
+    "real": 64,
+    "spoof": 66,
+    "included_real": 29,
+    "included_spoof": 34,
+    "equal3": 0,
+    "equal4": 0,
+    "mos_min": 1.7114776372909546,
+    "mos_max": 4.677890777587891
+  },
+  "dev": {
+    "total": 512,
+    "real": 256,
+    "spoof": 256,
+    "included_real": 111,
+    "included_spoof": 115,
+    "equal3": 0,
+    "equal4": 0,
+    "mos_min": 1.2694205045700073,
+    "mos_max": 4.862029552459717
+  },
+  "vcc2018": {
+    "n": 512,
+    "low_real": 6,
+    "low_spoof": 66,
+    "high_real": 164,
+    "high_spoof": 13,
+    "at2p5": 0,
+    "at4": 0
+  },
+  "vcc2020": {
+    "n": 512,
+    "low_real": 15,
+    "low_spoof": 37,
+    "high_real": 115,
+    "high_spoof": 39,
+    "at2p5": 0,
+    "at4": 0
+  },
+  "combined": {
+    "n": 1024,
+    "low_real": 21,
+    "low_spoof": 103,
+    "high_real": 279,
+    "high_spoof": 52,
+    "at2p5": 0,
+    "at4": 0
+  }
+}

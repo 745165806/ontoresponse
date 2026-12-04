@@ -1,0 +1,57 @@
+{
+  "primary": "inthewild 256 historical fixed sample, ROC interpolated EER D-C in percentage points",
+  "contrasts": [
+    "D-C",
+    "D-E",
+    "D-A"
+  ],
+  "secondary": [
+    "asv2019_eval",
+    "asv2021_la"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "conditional": "NISQA_TTS_v1 original audio, unrounded; no truncation or clipping",
+  "fit": "whole clean19 p229 (256 per class deterministic using seed 1703), and all 512 VCC2018 benchmark",
+  "selection": "VCC2020 whole original 512-record benchmark, minimum EER then balanced BCE then earlier epoch then smaller lambda",
+  "calibration": "clean19 p241 256 real, 256 spoof. Negate bona logit; spoof if >= nextafter at genuine boundary, <=1% empirical FPR",
+  "exposure": "2019 dev seen by original checkpoint selection; known train/dev cross-source removed. VCC is DF historical development. All 3 test panels previously exposed, 2019/2021 LA can share underlying sources",
+  "curves": "whole components, ceil(f*N) in fixed order clean19-p229 then VCC2018. 25 and 50% coincide at one component. No resplitting VCC.",
+  "groups": [
+    0,
+    1,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4
+  ],
+  "wrong_groups": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
+  "standardization": "per fit size only, population sd; constant z gets unit scale; MOS sd <1e-6 aborts",
+  "training": "CPU float64 full batch Adam lr 0.03; natural-frequency mean BCE; max 120 epochs, patience 20 lexicographic selection; each grid includes epoch 1",
+  "grid": [
+    0,
+    0.01,
+    0.1,
+    1
+  ],
+  "initialization": "mos_group_gate initial_parameters(seed); B readout copied, additive MOS coefficient zero; C/D/E no additive MOS",
+  "uncertainty": "paired speaker-cluster percentile bootstrap 1000 draws seed 1717; paired mean of 3 fixed seeds per draw. Report each domain separately, no iid seed pooling",
+  "R": "No alternative MOS may filter for the exact R reproduction; endpoints included at 3 and 4; true probability override only for raw MOS strictly below 2.5 or above 4.",
+  "test_policy": "fixed pre-existing pilot panels, all rows; only open test outcomes after fitting and thresholds locked"
+}

@@ -1,0 +1,7 @@
+id,exception,message
+DF_E_2101080,ValueError,"Strict FLAC decoding failed: [flac @ 0x29f1f740] invalid residual
+[flac @ 0x29f1f740] decode_frame() failed
+[aist#0:0/flac @ 0x29f062c0] [dec:flac @ 0x29efa340] Decoding error: Invalid data found when processing input
+[aist#0:0/flac @ 0x29f062c0] [dec:flac @ 0x29efa340] Error processing packet in decoder: Invalid data found when processing input
+[aist#0:0/flac @ 0x29f062c0] [dec:flac @ 0x29efa340] Task finished with error code: -1094995529 (Invalid data found when processing input)
+[aist#0:0/flac @ 0x29f062c0] [dec:flac @ 0x29efa340] Terminating thread with return code -1094995529 (Invalid dat"

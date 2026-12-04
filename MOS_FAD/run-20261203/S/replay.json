@@ -1,0 +1,12 @@
+{
+  "trials": 48,
+  "locked": 25,
+  "ids": 2816,
+  "scores_checked": 70400,
+  "per_instance_panels": 175,
+  "independent_paired_intervals": 45,
+  "bootstrap_draws": 1000,
+  "refitted_models": 0,
+  "source": "saved per-recording predictions, feature inputs, weights, development history and manifests",
+  "passed": true
+}

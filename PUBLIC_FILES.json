@@ -18,8 +18,492 @@
       "bytes": 491
     },
     {
+      "path": "MOS_FAD/PUBLICATION.md",
+      "bytes": 2178
+    },
+    {
+      "path": "MOS_FAD/README.md",
+      "bytes": 1734
+    },
+    {
+      "path": "MOS_FAD/full-20261203/COMMANDS.md",
+      "bytes": 2813
+    },
+    {
+      "path": "MOS_FAD/full-20261203/PROTOCOL.md",
+      "bytes": 2194
+    },
+    {
+      "path": "MOS_FAD/full-20261203/REPORT.md",
+      "bytes": 4662
+    },
+    {
+      "path": "MOS_FAD/full-20261203/TOOLS.md",
+      "bytes": 2534
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2019_eval-arms.csv",
+      "bytes": 8997
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2019_eval-failures.csv",
+      "bytes": 21
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2019_eval-metrics.csv",
+      "bytes": 6601
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2019_eval-paired.csv",
+      "bytes": 5882
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2019_eval-replay.json",
+      "bytes": 187
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2021_la-arms.csv",
+      "bytes": 8874
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2021_la-failures.csv",
+      "bytes": 21
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2021_la-metrics.csv",
+      "bytes": 6715
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2021_la-paired.csv",
+      "bytes": 5837
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2021_la-replay.json",
+      "bytes": 190
+    },
+    {
+      "path": "MOS_FAD/full-20261203/author_mos.py",
+      "bytes": 1851
+    },
+    {
+      "path": "MOS_FAD/full-20261203/baselines.py",
+      "bytes": 2410
+    },
+    {
+      "path": "MOS_FAD/full-20261203/common_full.py",
+      "bytes": 774
+    },
+    {
+      "path": "MOS_FAD/full-20261203/complete_df.py",
+      "bytes": 4553
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-cache-disagreements.json",
+      "bytes": 4844
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-cache-overlap.json",
+      "bytes": 229
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-direct-check.json",
+      "bytes": 1436
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-duration-coverage.json",
+      "bytes": 142
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-failures.csv",
+      "bytes": 648
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-final/df-metrics.csv",
+      "bytes": 2015
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-final/df-official-cli.json",
+      "bytes": 2619
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-final/df-replay.json",
+      "bytes": 242
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-final/recovery.json",
+      "bytes": 694
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-final/verification.json",
+      "bytes": 412
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-first-pass-REPORT.md",
+      "bytes": 2912
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-metrics.csv",
+      "bytes": 2015
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-official-cli.json",
+      "bytes": 3
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-replay.json",
+      "bytes": 188
+    },
+    {
+      "path": "MOS_FAD/full-20261203/evaluate_full.py",
+      "bytes": 9190
+    },
+    {
+      "path": "MOS_FAD/full-20261203/finish_full.py",
+      "bytes": 8121
+    },
+    {
+      "path": "MOS_FAD/full-20261203/intervals.py",
+      "bytes": 4994
+    },
+    {
+      "path": "MOS_FAD/full-20261203/inthewild-arms.csv",
+      "bytes": 8671
+    },
+    {
+      "path": "MOS_FAD/full-20261203/inthewild-failures.csv",
+      "bytes": 21
+    },
+    {
+      "path": "MOS_FAD/full-20261203/inthewild-metrics.csv",
+      "bytes": 6560
+    },
+    {
+      "path": "MOS_FAD/full-20261203/inthewild-paired.csv",
+      "bytes": 5675
+    },
+    {
+      "path": "MOS_FAD/full-20261203/inthewild-replay.json",
+      "bytes": 188
+    },
+    {
+      "path": "MOS_FAD/full-20261203/ldnet-verification.csv",
+      "bytes": 323
+    },
+    {
+      "path": "MOS_FAD/full-20261203/logs/asv2019_eval-evaluate.log",
+      "bytes": 160
+    },
+    {
+      "path": "MOS_FAD/full-20261203/logs/asv2021_la-evaluate.log",
+      "bytes": 156
+    },
+    {
+      "path": "MOS_FAD/full-20261203/logs/df-evaluate.log",
+      "bytes": 72
+    },
+    {
+      "path": "MOS_FAD/full-20261203/logs/df-final.log",
+      "bytes": 557
+    },
+    {
+      "path": "MOS_FAD/full-20261203/logs/finalize.log",
+      "bytes": 73
+    },
+    {
+      "path": "MOS_FAD/full-20261203/logs/inthewild-evaluate.log",
+      "bytes": 154
+    },
+    {
+      "path": "MOS_FAD/full-20261203/logs/prepare.log",
+      "bytes": 127
+    },
+    {
+      "path": "MOS_FAD/full-20261203/mosnet-verification.csv",
+      "bytes": 299
+    },
+    {
+      "path": "MOS_FAD/full-20261203/mosnet_infer.py",
+      "bytes": 1360
+    },
+    {
+      "path": "MOS_FAD/full-20261203/prepare_full.py",
+      "bytes": 4398
+    },
+    {
+      "path": "MOS_FAD/full-20261203/s-duration-coverage.json",
+      "bytes": 551
+    },
+    {
+      "path": "MOS_FAD/full-20261203/score_full.py",
+      "bytes": 8860
+    },
+    {
+      "path": "MOS_FAD/full-20261203/single-experts.csv",
+      "bytes": 1075
+    },
+    {
+      "path": "MOS_FAD/mos_group_gate.py",
+      "bytes": 7366
+    },
+    {
+      "path": "MOS_FAD/run-20261203/COMMANDS.md",
+      "bytes": 3350
+    },
+    {
+      "path": "MOS_FAD/run-20261203/INVENTORY.md",
+      "bytes": 7684
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/author-search.json",
+      "bytes": 6388
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/coverage.json",
+      "bytes": 494
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/kyotomos2-contents.json",
+      "bytes": 2572
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/kyotomos2-readme.md",
+      "bytes": 163
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/numerics.json",
+      "bytes": 338
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/other-df-caches.json",
+      "bytes": 473
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/protocol.json",
+      "bytes": 1800
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/resource-profile.json",
+      "bytes": 467
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/transfer-coverage.json",
+      "bytes": 895
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/transfer-development.csv",
+      "bytes": 66984
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/transfer-locked.json",
+      "bytes": 2483
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/transfer-metrics.csv",
+      "bytes": 606
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/transfer-predictions.csv",
+      "bytes": 176985
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/transfer-protocol.md",
+      "bytes": 1536
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/transfer-replay.json",
+      "bytes": 111
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/transfer-train-mos.csv",
+      "bytes": 4096
+    },
+    {
+      "path": "MOS_FAD/run-20261203/REPORT.md",
+      "bytes": 8621
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/arm-intervals.csv",
+      "bytes": 22876
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/cached.csv",
+      "bytes": 315744
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/candidates.csv",
+      "bytes": 2330
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/epoch-selection.csv",
+      "bytes": 332155
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/features.json",
+      "bytes": 3720
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/locked.json",
+      "bytes": 39223
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/mos.csv",
+      "bytes": 90353
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/new-scores.csv",
+      "bytes": 631695
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/paired-intervals.csv",
+      "bytes": 14494
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/panel-inventory.csv",
+      "bytes": 986
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/per-instance.csv",
+      "bytes": 26306
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/protocol.json",
+      "bytes": 2173
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/replay.json",
+      "bytes": 321
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/slope-dispersion.csv",
+      "bytes": 703
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/test-predictions.csv",
+      "bytes": 431668
+    },
+    {
+      "path": "MOS_FAD/run-20261203/diagnostics.py",
+      "bytes": 3832
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/cache.json",
+      "bytes": 494
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/cache.log",
+      "bytes": 283
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/experts-profile.json",
+      "bytes": 736
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/experts-profile.log",
+      "bytes": 625
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/experts-rest.json",
+      "bytes": 633
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/experts-rest.log",
+      "bytes": 625
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/fusion-profile.json",
+      "bytes": 180
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/mos-extra-r.json",
+      "bytes": 447
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/mos-extra-r.log",
+      "bytes": 419
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/mos-profile.json",
+      "bytes": 447
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/mos-rest.json",
+      "bytes": 450
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/r-gate.log",
+      "bytes": 0
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/r-profile.log",
+      "bytes": 0
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/r-transfer.log",
+      "bytes": 760
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/register.log",
+      "bytes": 910
+    },
+    {
+      "path": "MOS_FAD/run-20261203/logs/replay.log",
+      "bytes": 0
+    },
+    {
+      "path": "MOS_FAD/run-20261203/metrics_s.py",
+      "bytes": 5038
+    },
+    {
+      "path": "MOS_FAD/run-20261203/mos.py",
+      "bytes": 3571
+    },
+    {
+      "path": "MOS_FAD/run-20261203/observe.py",
+      "bytes": 7876
+    },
+    {
+      "path": "MOS_FAD/run-20261203/r_gate.py",
+      "bytes": 3763
+    },
+    {
+      "path": "MOS_FAD/run-20261203/r_profile.py",
+      "bytes": 2063
+    },
+    {
+      "path": "MOS_FAD/run-20261203/r_transfer.py",
+      "bytes": 6141
+    },
+    {
+      "path": "MOS_FAD/run-20261203/register.py",
+      "bytes": 5856
+    },
+    {
+      "path": "MOS_FAD/run-20261203/replay.py",
+      "bytes": 7090
+    },
+    {
+      "path": "MOS_FAD/run-20261203/settings.py",
+      "bytes": 970
+    },
+    {
+      "path": "MOS_FAD/run-20261203/train_s.py",
+      "bytes": 7844
+    },
+    {
+      "path": "MOS_FAD/run-20261203/upstream/LICENSE",
+      "bytes": 1098
+    },
+    {
+      "path": "MOS_FAD/run-20261203/upstream/LICENSE_model_weights",
+      "bytes": 20843
+    },
+    {
+      "path": "MOS_FAD/run-20261203/upstream/NISQA_lib.py",
+      "bytes": 77206
+    },
+    {
       "path": "PLANS.md",
-      "bytes": 8280
+      "bytes": 21200
     },
     {
       "path": "PUBLICATION.md",
@@ -27,7 +511,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 5059
+      "bytes": 5556
     },
     {
       "path": "STAGE_PROMPTS.md",
@@ -35,7 +519,7 @@
     },
     {
       "path": "STATUS.md",
-      "bytes": 4774
+      "bytes": 50443
     },
     {
       "path": "STATUS_NEXT.md",
@@ -519,7 +1003,7 @@
     },
     {
       "path": "reports/RESULTS.md",
-      "bytes": 4754
+      "bytes": 6420
     },
     {
       "path": "reports/acoustic-concept-full/run-20261125-094936/REPORT.md",
@@ -5522,6 +6006,81 @@
       "path": "reports/acoustic-response-v2/ssl-error-review-20261122/cases.json",
       "bytes": 12266,
       "reason": "Recording-level data retained locally; grouped counts and summary published."
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2019_eval-predictions.npz",
+      "bytes": 24294323,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/full-20261203/asv2021_la-predictions.npz",
+      "bytes": 53494042,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-final/df-concat.score",
+      "bytes": 20123027,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-final/df-gate.score",
+      "bytes": 20122605,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-final/df-hard.score",
+      "bytes": 17162361,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-final/df-predictions.npz",
+      "bytes": 91164323,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-final/df-pure.score",
+      "bytes": 20122426,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-final/recovered-observations.npz",
+      "bytes": 1444,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/full-20261203/df-predictions.npz",
+      "bytes": 91164174,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/full-20261203/inthewild-predictions.npz",
+      "bytes": 12364537,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/full-20261203/models/wav2vec_small.pt",
+      "bytes": 950500491,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/run-20261203/R/manifest.tsv.gz",
+      "bytes": 4777294,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/dev-predictions.csv",
+      "bytes": 1135973,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/run-20261203/S/manifest.jsonl",
+      "bytes": 1401247,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
+    },
+    {
+      "path": "MOS_FAD/run-20261203/upstream/nisqa_tts.tar",
+      "bytes": 1237159,
+      "reason": "Local-only full predictions, manifests, audio/model assets or large logs; bounded code and aggregate results published."
     }
   ],
   "prediction_rows": 576,

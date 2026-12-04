@@ -1,0 +1,10 @@
+{
+  "planned": 31779,
+  "actual": 31779,
+  "models": 25,
+  "overlap": {
+    "common_ids": 256,
+    "max_abs_mos": 4.2438507080078125e-05,
+    "max_abs_score": 6.0216919362643395e-05
+  }
+}

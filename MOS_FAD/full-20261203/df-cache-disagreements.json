@@ -1,0 +1,194 @@
+[
+  {
+    "id": "DF_E_3009546",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part01/ASVspoof2021_DF_eval/flac/DF_E_3009546.flac",
+    "cache": [
+      15.061635971069336,
+      -4.573204040527344
+    ],
+    "prior_probability": [
+      0.9999909047744011,
+      0.9867788891227881
+    ],
+    "diff": [
+      0.9999906171574459,
+      0.0030017979945813345
+    ]
+  },
+  {
+    "id": "DF_E_4421921",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part03/ASVspoof2021_DF_eval/flac/DF_E_4421921.flac",
+    "cache": [
+      21.931320190429688,
+      -4.77614688873291
+    ],
+    "prior_probability": [
+      0.9999876462490609,
+      0.9909186493988325
+    ],
+    "diff": [
+      0.9999876459502829,
+      0.0007233829058532759
+    ]
+  },
+  {
+    "id": "DF_E_2847343",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part01/ASVspoof2021_DF_eval/flac/DF_E_2847343.flac",
+    "cache": [
+      16.967876434326172,
+      -4.580134391784668
+    ],
+    "prior_probability": [
+      0.999901391888778,
+      0.9841953733100811
+    ],
+    "diff": [
+      0.999901349137916,
+      0.0056551760517192795
+    ]
+  },
+  {
+    "id": "DF_E_4475862",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part03/ASVspoof2021_DF_eval/flac/DF_E_4475862.flac",
+    "cache": [
+      9.590065002441406,
+      -4.690410137176514
+    ],
+    "prior_probability": [
+      0.9999553280437384,
+      0.9911269675745857
+    ],
+    "diff": [
+      0.9998869277476848,
+      0.00022632801086464038
+    ]
+  },
+  {
+    "id": "DF_E_4302858",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part03/ASVspoof2021_DF_eval/flac/DF_E_4302858.flac",
+    "cache": [
+      14.003219604492188,
+      -4.8888750076293945
+    ],
+    "prior_probability": [
+      0.9998543431261204,
+      0.9921635024743226
+    ],
+    "diff": [
+      0.9998535142709768,
+      0.0003628842233582841
+    ]
+  },
+  {
+    "id": "DF_E_2638434",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part00/ASVspoof2021_DF_eval/flac/DF_E_2638434.flac",
+    "cache": [
+      8.972674369812012,
+      -4.812040328979492
+    ],
+    "prior_probability": [
+      0.9999354145081464,
+      0.9922104433480203
+    ],
+    "diff": [
+      0.9998086020398423,
+      0.00027611169489483167
+    ]
+  },
+  {
+    "id": "DF_E_3907286",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part02/ASVspoof2021_DF_eval/flac/DF_E_3907286.flac",
+    "cache": [
+      8.732583999633789,
+      -4.828405857086182
+    ],
+    "prior_probability": [
+      0.9996678855891341,
+      0.9921740468336608
+    ],
+    "diff": [
+      0.9995066663252284,
+      0.00010982949610482962
+    ]
+  },
+  {
+    "id": "DF_E_3426409",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part01/ASVspoof2021_DF_eval/flac/DF_E_3426409.flac",
+    "cache": [
+      17.628093719482422,
+      -4.734179496765137
+    ],
+    "prior_probability": [
+      0.9982957384449238,
+      0.9914790098587436
+    ],
+    "diff": [
+      0.9982957163538838,
+      0.0001920827460640817
+    ]
+  },
+  {
+    "id": "DF_E_2059759",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part00/ASVspoof2021_DF_eval/flac/DF_E_2059759.flac",
+    "cache": [
+      10.236221313476562,
+      5.641399383544922
+    ],
+    "prior_probability": [
+      0.9982980011993204,
+      0.0036310305461239646
+    ],
+    "diff": [
+      0.998262154431768,
+      9.567358154305731e-05
+    ]
+  },
+  {
+    "id": "DF_E_4079705",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part02/ASVspoof2021_DF_eval/flac/DF_E_4079705.flac",
+    "cache": [
+      7.256884574890137,
+      -4.854526519775391
+    ],
+    "prior_probability": [
+      0.99883492794293,
+      0.9912701157470619
+    ],
+    "diff": [
+      0.9981301231114186,
+      0.0009971235081567276
+    ]
+  },
+  {
+    "id": "DF_E_3187970",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part01/ASVspoof2021_DF_eval/flac/DF_E_3187970.flac",
+    "cache": [
+      6.075255393981934,
+      -4.677232265472412
+    ],
+    "prior_probability": [
+      0.9987634984946849,
+      0.9907475606556091
+    ],
+    "diff": [
+      0.9964697130972011,
+      3.348790322488249e-05
+    ]
+  },
+  {
+    "id": "DF_E_4478534",
+    "path": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part03/ASVspoof2021_DF_eval/flac/DF_E_4478534.flac",
+    "cache": [
+      12.0709228515625,
+      -4.804666519165039
+    ],
+    "prior_probability": [
+      0.995380598182762,
+      0.9914076565571399
+    ],
+    "diff": [
+      0.9953748746743113,
+      0.00046746558472388067
+    ]
+  }
+]

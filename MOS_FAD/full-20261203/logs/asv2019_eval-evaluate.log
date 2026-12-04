@@ -1,0 +1,4 @@
+python ${PROJECT_ROOT}/MOS_FAD/full-20261203/evaluate_full.py asv2019_eval
+exit 0
+python ${PROJECT_ROOT}/MOS_FAD/full-20261203/intervals.py asv2019_eval
+exit 0

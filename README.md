@@ -78,3 +78,7 @@ python -m pytest -q
 | `scripts/paired_relation_run.py` | 同数据 C、正确配对 P、同批错配 W 的训练、选点、审计与复算 |
 
 配对实验沿用此前实际运行生成的配置、清单、冻结前缀和按种子保存的父 checkpoint。恢复已有实验时，在项目根目录运行 `python -u scripts/paired_relation_run.py all --resume`。从已保存分数复算使用 `python -u scripts/paired_relation_run.py report`。公开源码中的权重与音频路径需对应到本地资产。TTA、CoSG 和 STOPA 的位置可分别用 `ONTORESPONSE_TTA_ROOT`、`ONTORESPONSE_COSG_ROOT`、`ONTORESPONSE_STOPA_ROOT` 指定，TTA 的独立 Python 可用 `ONTORESPONSE_TTA_PYTHON` 指定。
+
+## MOS-FAD 最新复测
+
+[MOS-FAD 代码与结果](MOS_FAD/README.md)包含子集研究、三个历史域的完整清单复测，以及 2021 DF 三专家迁移系统的完整结果。重要指标与结论见[结果索引](reports/RESULTS.md)。公开源码使用 `ONTORESPONSE_ASV_LA_ROOT` 指定 ASV 数据目录，`ONTORESPONSE_DF_EVALUATOR` / `ONTORESPONSE_DF_METRICS` 指定官方 DF 评测脚本；其余上游工具与本地工件要求见 [MOS-FAD 发布范围](MOS_FAD/PUBLICATION.md)。

@@ -1,0 +1,5 @@
+[2026-12-03 10:25:04,310] [INFO] [real_accelerator.py:260:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-12-03 10:25:06,425] [INFO] [logging.py:107:log_dist] [Rank -1] [TorchCheckpointEngine] Initialized with serialization = False
+${USER_HOME}/anaconda3/envs/py310/lib/python3.10/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+profile 128 defaultdict(<class 'int'>, {'aasist': 384, 'ssl_aasist': 256, 'rawnet2_retrained': 384}) 19.162588233011775

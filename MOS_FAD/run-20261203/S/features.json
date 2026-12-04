@@ -1,0 +1,134 @@
+[
+  {
+    "index": 0,
+    "detector": "aasist",
+    "view": "original",
+    "operation": {
+      "operation": "identity"
+    },
+    "representation": "bonafide - spoof logit",
+    "input_version": "round1 FP32 complete waveform probe, then 16 kHz start 0, repeat to 64600",
+    "correct_group": 0,
+    "wrong_group": 0
+  },
+  {
+    "index": 1,
+    "detector": "ssl_aasist",
+    "view": "original",
+    "operation": {
+      "operation": "identity"
+    },
+    "representation": "bonafide - spoof logit",
+    "input_version": "round1 FP32 complete waveform probe, then 16 kHz start 0, repeat to 64600",
+    "correct_group": 1,
+    "wrong_group": 1
+  },
+  {
+    "index": 2,
+    "detector": "rawnet2_retrained",
+    "view": "original",
+    "operation": {
+      "operation": "identity"
+    },
+    "representation": "bonafide - spoof logit",
+    "input_version": "round1 FP32 complete waveform probe, then 16 kHz start 0, repeat to 64600",
+    "correct_group": 2,
+    "wrong_group": 2
+  },
+  {
+    "index": 3,
+    "detector": "aasist",
+    "view": "mp3_64k",
+    "operation": {
+      "id": "mp3_64k",
+      "family": "lossy_coding",
+      "operation": "ffmpeg_roundtrip",
+      "encoder": "libmp3lame",
+      "bitrate_kbps": 64
+    },
+    "representation": "view minus original in bonafide margin",
+    "input_version": "round1 FP32 complete waveform probe, then 16 kHz start 0, repeat to 64600",
+    "correct_group": 3,
+    "wrong_group": 3
+  },
+  {
+    "index": 4,
+    "detector": "ssl_aasist",
+    "view": "mp3_64k",
+    "operation": {
+      "id": "mp3_64k",
+      "family": "lossy_coding",
+      "operation": "ffmpeg_roundtrip",
+      "encoder": "libmp3lame",
+      "bitrate_kbps": 64
+    },
+    "representation": "view minus original in bonafide margin",
+    "input_version": "round1 FP32 complete waveform probe, then 16 kHz start 0, repeat to 64600",
+    "correct_group": 3,
+    "wrong_group": 4
+  },
+  {
+    "index": 5,
+    "detector": "rawnet2_retrained",
+    "view": "mp3_64k",
+    "operation": {
+      "id": "mp3_64k",
+      "family": "lossy_coding",
+      "operation": "ffmpeg_roundtrip",
+      "encoder": "libmp3lame",
+      "bitrate_kbps": 64
+    },
+    "representation": "view minus original in bonafide margin",
+    "input_version": "round1 FP32 complete waveform probe, then 16 kHz start 0, repeat to 64600",
+    "correct_group": 3,
+    "wrong_group": 3
+  },
+  {
+    "index": 6,
+    "detector": "aasist",
+    "view": "bandwidth_3p4k",
+    "operation": {
+      "id": "bandwidth_3p4k",
+      "family": "bandwidth",
+      "operation": "lowpass",
+      "cutoff_hz": 3400,
+      "order": 6
+    },
+    "representation": "view minus original in bonafide margin",
+    "input_version": "round1 FP32 complete waveform probe, then 16 kHz start 0, repeat to 64600",
+    "correct_group": 4,
+    "wrong_group": 4
+  },
+  {
+    "index": 7,
+    "detector": "ssl_aasist",
+    "view": "bandwidth_3p4k",
+    "operation": {
+      "id": "bandwidth_3p4k",
+      "family": "bandwidth",
+      "operation": "lowpass",
+      "cutoff_hz": 3400,
+      "order": 6
+    },
+    "representation": "view minus original in bonafide margin",
+    "input_version": "round1 FP32 complete waveform probe, then 16 kHz start 0, repeat to 64600",
+    "correct_group": 4,
+    "wrong_group": 3
+  },
+  {
+    "index": 8,
+    "detector": "rawnet2_retrained",
+    "view": "bandwidth_3p4k",
+    "operation": {
+      "id": "bandwidth_3p4k",
+      "family": "bandwidth",
+      "operation": "lowpass",
+      "cutoff_hz": 3400,
+      "order": 6
+    },
+    "representation": "view minus original in bonafide margin",
+    "input_version": "round1 FP32 complete waveform probe, then 16 kHz start 0, repeat to 64600",
+    "correct_group": 4,
+    "wrong_group": 4
+  }
+]

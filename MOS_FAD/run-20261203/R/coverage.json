@@ -1,0 +1,32 @@
+{
+  "2019_train": {
+    "bonafide": 2580,
+    "spoof": 22800
+  },
+  "2019_dev": {
+    "bonafide": 2548,
+    "spoof": 22296
+  },
+  "2019_eval": {
+    "spoof": 63882,
+    "bonafide": 7355
+  },
+  "DF_progress": {
+    "spoof": 53557,
+    "bonafide": 5768
+  },
+  "DF_eval": {
+    "spoof": 519059,
+    "bonafide": 14869
+  },
+  "DF_hidden": {
+    "bonafide": 1980,
+    "spoof": 16596
+  },
+  "DF_inventory": {
+    "keys": 611829,
+    "audio": 611829,
+    "missing_audio": 0,
+    "extra_audio": 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "planned": 611829,
+  "actual": 611829,
+  "models": 4,
+  "restored_trials": 1,
+  "unchanged_trials": 611828,
+  "overlap": {
+    "common_ids": 1024,
+    "max_abs_mos": 3.9577484130859375e-05,
+    "max_abs_score": 0.004340485888088108
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "DF_E_2101080",
+  "registered_audio": "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part00/ASVspoof2021_DF_eval/flac/DF_E_2101080.flac",
+  "decoder": [
+    "/usr/bin/sox",
+    "-D",
+    "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_eval/ASVspoof2021_DF_eval_part00/ASVspoof2021_DF_eval/flac/DF_E_2101080.flac",
+    "-t",
+    "s16",
+    "-L",
+    "-"
+  ],
+  "exit": 0,
+  "sample_rate": 16000,
+  "channels": 1,
+  "samples": 28672,
+  "unequal_pcm_samples": 0,
+  "reference_dataset": "SpeechAntiSpoofingBenchmarks/ASVspoof2021_DF",
+  "reference_row": 20504,
+  "reference_file": "reference/DF_E_2101080.flac",
+  "first_pass": "ValueError",
+  "device": "cuda:1"
+}

@@ -1,0 +1,21 @@
+{
+  "status_exact_system": "BLOCKED_MISSING_AUTHOR_ARTIFACTS",
+  "label_project": {"bonafide": 0, "spoof": 1},
+  "classification_target_real": {"bonafide": 1, "spoof": 0},
+  "mos_training": {"dataset":"VoiceMOS 2022 main English","splits":[4974,1066,1066],"loss":"L1","batch":1,"lr":0.0001,"max_epochs":1000,"validation_patience":20,"head":"mean valid frames then FC","fuser":"bias-free linear combination and linear residual correction"},
+  "backbones":["wav2vec2 Base","wav2vec2 Large","wav2vec2 LV-60","HuBERT Base","WavLM Base","WavLM Base+","WavLM Large"],
+  "mos_training_scale":[1,5],
+  "mos_ratings_step":0.125,
+  "mos_output":"raw regression scalar, no rounding, no clipping",
+  "fit":"ASVspoof2019 LA official train filtered by predicted raw MOS in [3.0,4.0]",
+  "early_stop":"ASVspoof2019 LA official dev filtered by identical rule",
+  "weights":"seven filtered independent FAD checkpoints; author revisions not confirmed",
+  "fusion_training":{"inputs":"seven independent [0,1] scores increasing toward real and optionally raw MOS","optimizer":"SGD","lr":0.001,"loss":"binary cross entropy","validation_patience":20,"unresolved":["FAD batch","exact crop/pad","seeds","in-sample vs out-of-fold scores"]},
+  "threshold_calibration":"No estimated deployment threshold for the paper R EER. Hard probabilities are preassigned in original MOS units; EER is retrospective.",
+  "hard":{"strict_lt_2.5":0.0,"strict_gt_4.0":1.0,"inclusive_middle":"preserve sigmoid(network_logit)"},
+  "test_official":"2021 DF subset=eval: 533928",
+  "test_all_labeled":"2021 DF progress+hidden+eval: 611829; reported separately",
+  "exact_scored_official":0,
+  "exact_scored_all":0,
+  "separate_completed_experiment":"three-expert NISQA-TTS probability fusion on historical VCC panels; see transfer-protocol.md"
+}

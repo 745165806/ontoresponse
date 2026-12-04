@@ -1,0 +1,7 @@
+{
+  "utterances": 1024,
+  "scores": 4096,
+  "scope_tables": 12,
+  "filtered_partitions": 2,
+  "passed": true
+}

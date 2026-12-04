@@ -1,0 +1,18 @@
+{
+  "aasist": {
+    "indexed_ids": 533928,
+    "indexed_chunks": 2086,
+    "present_chunks": 2086,
+    "rows_in_present_chunks": 533928,
+    "views": 3,
+    "representation": "hidden, three TTA views; no MOS or seven FAD outputs"
+  },
+  "ssl_aasist": {
+    "indexed_ids": 533928,
+    "indexed_chunks": 2086,
+    "present_chunks": 2086,
+    "rows_in_present_chunks": 533928,
+    "views": 3,
+    "representation": "hidden, three TTA views; no MOS or seven FAD outputs"
+  }
+}

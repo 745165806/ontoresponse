@@ -1,0 +1,50 @@
+[
+  {
+    "name": ".gitignore",
+    "path": ".gitignore",
+    "sha": "7b004e51045ae62398e7e48ebb556ab5c9a7d319",
+    "size": 4319,
+    "url": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/contents/.gitignore?ref=main",
+    "html_url": "https://github.com/SuperPhysics/KyotoMOS2/blob/main/.gitignore",
+    "git_url": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/git/blobs/7b004e51045ae62398e7e48ebb556ab5c9a7d319",
+    "download_url": "https://raw.githubusercontent.com/SuperPhysics/KyotoMOS2/main/.gitignore",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/contents/.gitignore?ref=main",
+      "git": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/git/blobs/7b004e51045ae62398e7e48ebb556ab5c9a7d319",
+      "html": "https://github.com/SuperPhysics/KyotoMOS2/blob/main/.gitignore"
+    }
+  },
+  {
+    "name": "LICENSE",
+    "path": "LICENSE",
+    "sha": "2b342a1a67ad553cc00fa8542d521d97e617b68a",
+    "size": 1069,
+    "url": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/contents/LICENSE?ref=main",
+    "html_url": "https://github.com/SuperPhysics/KyotoMOS2/blob/main/LICENSE",
+    "git_url": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/git/blobs/2b342a1a67ad553cc00fa8542d521d97e617b68a",
+    "download_url": "https://raw.githubusercontent.com/SuperPhysics/KyotoMOS2/main/LICENSE",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/contents/LICENSE?ref=main",
+      "git": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/git/blobs/2b342a1a67ad553cc00fa8542d521d97e617b68a",
+      "html": "https://github.com/SuperPhysics/KyotoMOS2/blob/main/LICENSE"
+    }
+  },
+  {
+    "name": "README.md",
+    "path": "README.md",
+    "sha": "2a67c50062ee6711c1a34a40e607f95b577d6ab8",
+    "size": 163,
+    "url": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/contents/README.md?ref=main",
+    "html_url": "https://github.com/SuperPhysics/KyotoMOS2/blob/main/README.md",
+    "git_url": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/git/blobs/2a67c50062ee6711c1a34a40e607f95b577d6ab8",
+    "download_url": "https://raw.githubusercontent.com/SuperPhysics/KyotoMOS2/main/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/contents/README.md?ref=main",
+      "git": "https://api.github.com/repos/SuperPhysics/KyotoMOS2/git/blobs/2a67c50062ee6711c1a34a40e607f95b577d6ab8",
+      "html": "https://github.com/SuperPhysics/KyotoMOS2/blob/main/README.md"
+    }
+  }
+]

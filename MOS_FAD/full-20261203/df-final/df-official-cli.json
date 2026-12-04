@@ -1,0 +1,98 @@
+[
+  {
+    "command": [
+      "python",
+      "${EXPERT_ROOT}/SSL_Anti-spoofing/evaluate_2021_DF.py",
+      "${PROJECT_ROOT}/MOS_FAD/full-20261203/df-final/df-pure.score",
+      "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_keys_full/DF",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 61.42\n\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "${EXPERT_ROOT}/SSL_Anti-spoofing/evaluate_2021_DF.py",
+      "${PROJECT_ROOT}/MOS_FAD/full-20261203/df-final/df-pure.score",
+      "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_keys_full/DF",
+      "progress"
+    ],
+    "exit": 0,
+    "stdout": "eer: 87.09\n\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "${EXPERT_ROOT}/SSL_Anti-spoofing/evaluate_2021_DF.py",
+      "${PROJECT_ROOT}/MOS_FAD/full-20261203/df-final/df-concat.score",
+      "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_keys_full/DF",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 62.55\n\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "${EXPERT_ROOT}/SSL_Anti-spoofing/evaluate_2021_DF.py",
+      "${PROJECT_ROOT}/MOS_FAD/full-20261203/df-final/df-concat.score",
+      "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_keys_full/DF",
+      "progress"
+    ],
+    "exit": 0,
+    "stdout": "eer: 81.38\n\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "${EXPERT_ROOT}/SSL_Anti-spoofing/evaluate_2021_DF.py",
+      "${PROJECT_ROOT}/MOS_FAD/full-20261203/df-final/df-gate.score",
+      "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_keys_full/DF",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 3.39\n\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "${EXPERT_ROOT}/SSL_Anti-spoofing/evaluate_2021_DF.py",
+      "${PROJECT_ROOT}/MOS_FAD/full-20261203/df-final/df-gate.score",
+      "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_keys_full/DF",
+      "progress"
+    ],
+    "exit": 0,
+    "stdout": "eer: 3.66\n\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "${EXPERT_ROOT}/SSL_Anti-spoofing/evaluate_2021_DF.py",
+      "${PROJECT_ROOT}/MOS_FAD/full-20261203/df-final/df-hard.score",
+      "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_keys_full/DF",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 7.74\n\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python",
+      "${EXPERT_ROOT}/SSL_Anti-spoofing/evaluate_2021_DF.py",
+      "${PROJECT_ROOT}/MOS_FAD/full-20261203/df-final/df-hard.score",
+      "${DATA_ROOT}/asvspoof2019/LA/ASVspoof2021_DF_keys_full/DF",
+      "progress"
+    ],
+    "exit": 0,
+    "stdout": "eer: 9.66\n\n",
+    "stderr": ""
+  }
+]

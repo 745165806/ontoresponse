@@ -1,0 +1,12 @@
+{
+  "common_ids": 1024,
+  "maximum_probability_difference": [
+    0.9999906171574459,
+    0.9802208610801366
+  ],
+  "median_probability_difference": [
+    1.885867071760092e-06,
+    1.7707245934684562e-05
+  ],
+  "finite": true
+}

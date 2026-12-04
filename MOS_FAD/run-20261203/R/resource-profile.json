@@ -1,0 +1,21 @@
+{
+  "model": "local WavLM Base+ generic, no MOS/FAD head available",
+  "device": "cuda:3",
+  "records": 128,
+  "unique_ids": 128,
+  "batch_size": 1,
+  "real_samples": 6245086,
+  "new_scores_saved": 0,
+  "updates": 0,
+  "output_bytes_per_float64_scalar": 8,
+  "measurements": {
+    "eval": {
+      "seconds": 1.5425289609702304,
+      "peak_bytes": 494800384
+    },
+    "gradient_cost": {
+      "seconds": 3.6536122439429164,
+      "peak_bytes": 966196224
+    }
+  }
+}

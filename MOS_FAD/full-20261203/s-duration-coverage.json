@@ -1,0 +1,29 @@
+{
+  "inthewild": {
+    "count": 31779,
+    "min_samples": 7009,
+    "max_samples": 399856,
+    "min_windows": 30,
+    "max_windows": 2486,
+    "over_6000": 0,
+    "too_short": 0
+  },
+  "asv2019_eval": {
+    "count": 71237,
+    "min_samples": 7519,
+    "max_samples": 208409,
+    "min_windows": 33,
+    "max_windows": 1289,
+    "over_6000": 0,
+    "too_short": 0
+  },
+  "asv2021_la": {
+    "count": 148176,
+    "min_samples": 8320,
+    "max_samples": 214436,
+    "min_windows": 39,
+    "max_windows": 1327,
+    "over_6000": 0,
+    "too_short": 0
+  }
+}

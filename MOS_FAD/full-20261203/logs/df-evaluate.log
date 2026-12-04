@@ -1,0 +1,2 @@
+python ${PROJECT_ROOT}/MOS_FAD/full-20261203/evaluate_full.py df
+exit 0

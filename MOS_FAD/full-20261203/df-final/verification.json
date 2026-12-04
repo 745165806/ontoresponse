@@ -1,0 +1,26 @@
+{
+  "S_trials_by_domain": {
+    "inthewild": 31779,
+    "asv2019_eval": 71237,
+    "asv2021_la": 148176
+  },
+  "S_models_per_domain": 25,
+  "DF_unique_trials_checked_against_official_keys": 611829,
+  "DF_keys_checked": [
+    "id",
+    "label",
+    "phase"
+  ],
+  "DF_eval_bonafide": 14869,
+  "DF_eval_spoof": 519059,
+  "DF_official_cli_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,4 @@
+audio,mosnet_predicted_mos
+${DATA_ROOT}/asvspoof2019/LA/ASVspoof2019_LA_dev/flac/LA_D_6302480.flac,3.0472636222839355
+${DATA_ROOT}/asvspoof2019/LA/ASVspoof2019_LA_dev/flac/LA_D_5135534.flac,2.7968218326568604
+${DATA_ROOT}/asvspoof2019/LA/ASVspoof2019_LA_dev/flac/LA_D_9134844.flac,3.155320882797241

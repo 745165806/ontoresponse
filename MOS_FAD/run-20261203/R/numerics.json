@@ -1,0 +1,12 @@
+{
+  "synthetic_rows": 128,
+  "tested_paper_score_columns": 7,
+  "hard_rule_boundaries": "passed",
+  "filter": "[3,4]",
+  "group_invariants": "passed",
+  "max_torch_reference_gradient_abs": 8.326672684688674e-17,
+  "official_perfect_eer": 0.0,
+  "official_tied_eer": 1.0,
+  "interpolated_tied_eer": 0.5,
+  "verified_software_only": true
+}

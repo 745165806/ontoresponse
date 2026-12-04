@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "aasist/original": 1792,
+    "aasist/mp3_64k": 1792,
+    "aasist/bandwidth_3p4k": 1792,
+    "ssl_aasist/original": 2816,
+    "ssl_aasist/mp3_64k": 1792,
+    "ssl_aasist/bandwidth_3p4k": 1792,
+    "rawnet2_retrained/original": 782,
+    "rawnet2_retrained/mp3_64k": 782,
+    "rawnet2_retrained/bandwidth_3p4k": 782
+  },
+  "profile": {
+    "records": 128,
+    "seconds": 0.2820596129167825,
+    "device": "cpu",
+    "bytes_numeric": 6144
+  },
+  "seconds": 20.280138599919155
+}
