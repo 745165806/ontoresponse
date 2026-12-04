@@ -13,3 +13,5 @@
 已有模型与阈值保存在 [S 锁定文件](run-20261203/S/locked.json) 和 [R 迁移锁定文件](run-20261203/R/transfer-locked.json)。全量复测复用这两份文件和项目既有专家接口。每域 256 条的上一轮结果及完整清单复测分开保存。[子集报告](run-20261203/REPORT.md) · [全量协议](full-20261203/PROTOCOL.md)
 
 完整清单结果包括 S 的三个历史域和 R 三专家迁移的 ASVspoof2021 DF。[全量结论](full-20261203/REPORT.md) · [DF 官方评分回执](full-20261203/df-final/df-official-cli.json)
+
+[2026-12-04 · MOS-FAD 专家响应正确对应与错接的全量验证](expert-relation-20261204/REPORT.md)

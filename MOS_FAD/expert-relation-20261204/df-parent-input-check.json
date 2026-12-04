@@ -1,0 +1,9 @@
+{
+  "trials": 533928,
+  "bonafide": 14869,
+  "spoof": 519059,
+  "official_eer_pct": 3.3895026374371833,
+  "original_cli_exit": 0,
+  "original_cli_stdout": "eer: 3.39",
+  "max_abs_delta_vs_previous_predictions": 1.1102230246251565e-16
+}

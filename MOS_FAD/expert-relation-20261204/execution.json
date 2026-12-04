@@ -1,0 +1,71 @@
+{
+  "start": "2026-12-04T20:10:00+08:00",
+  "deadline": "2026-12-05T20:10:00+08:00",
+  "finished_local": "2026-12-05T01:04:05.905358+08:00",
+  "elapsed_seconds": 17646,
+  "processes": {
+    "prepare": 0,
+    "train": 0,
+    "workers": 0,
+    "evaluate": 0,
+    "report": 0
+  },
+  "gpu": {
+    "gpu0": {
+      "dev": {
+        "records": 6843,
+        "block_seconds": 515.15,
+        "recordings_per_second": 13.28,
+        "failed": 0
+      },
+      "df": {
+        "records": 266965,
+        "block_seconds": 13699.87,
+        "recordings_per_second": 19.49,
+        "failed": 0
+      },
+      "fit": {
+        "records": 13824,
+        "block_seconds": 1212.33,
+        "recordings_per_second": 11.4,
+        "failed": 0
+      },
+      "fmfcc": {
+        "records": 24912,
+        "block_seconds": 1559.92,
+        "recordings_per_second": 15.97,
+        "failed": 0
+      }
+    },
+    "gpu1": {
+      "dev": {
+        "records": 6912,
+        "block_seconds": 519.78,
+        "recordings_per_second": 13.3,
+        "failed": 0
+      },
+      "df": {
+        "records": 266963,
+        "block_seconds": 13700.19,
+        "recordings_per_second": 19.49,
+        "failed": 0
+      },
+      "fit": {
+        "records": 13686,
+        "block_seconds": 1205.7,
+        "recordings_per_second": 11.35,
+        "failed": 0
+      },
+      "fmfcc": {
+        "records": 25088,
+        "block_seconds": 1570.97,
+        "recordings_per_second": 15.97,
+        "failed": 0
+      }
+    }
+  },
+  "heads": 36,
+  "new_expert_training": 0,
+  "full_precision_official_parser_checks": 37,
+  "max_abs_official_eer_difference_pp": 0.0
+}

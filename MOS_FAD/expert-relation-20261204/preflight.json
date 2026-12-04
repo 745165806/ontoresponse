@@ -1,0 +1,58 @@
+{
+  "n": 1024,
+  "saved_parent_scores": 512,
+  "wrong_logit_differences": {
+    "wrong_plus": 0.05584061876990126,
+    "wrong_minus": 0.05946685864796458
+  },
+  "gradients": {
+    "mos": {
+      "offset": 0.0012965532644927454
+    },
+    "free": {
+      "offset": 0.0012965532644927454,
+      "weight": 0.0034657550654916486
+    },
+    "correct": {
+      "offset": 0.0012965532644927454,
+      "weight": 0.00012663604168788062
+    },
+    "wrong_plus": {
+      "offset": 0.0012965532644927454,
+      "weight": 0.0003871113886330851
+    },
+    "wrong_minus": {
+      "offset": 0.0012965532644927454,
+      "weight": 0.0008695282428706078
+    },
+    "abs_freecoef_correct": {
+      "offset": 0.0012965532644927454,
+      "weight": 0.00012663604168788062
+    },
+    "abs_freecoef_wrong_plus": {
+      "offset": 0.0012965532644927454,
+      "weight": 0.0003871113886330851
+    },
+    "abs_freecoef_wrong_minus": {
+      "offset": 0.0012965532644927454,
+      "weight": 0.0008695282428706078
+    },
+    "signed_correct": {
+      "offset": 0.0012965532644927454,
+      "weight": 0.0005053652126227126
+    },
+    "signed_wrong_plus": {
+      "offset": 0.0012965532644927454,
+      "weight": 0.0008403393041445719
+    },
+    "signed_wrong_minus": {
+      "offset": 0.0012965532644927454,
+      "weight": 0.0006333650115282154
+    },
+    "signed_free": {
+      "offset": 0.0012965532644927454,
+      "weight": 0.0027851106791275688
+    }
+  },
+  "zero_correction_reproduces_parent": true
+}

@@ -1,0 +1,483 @@
+[
+  {
+    "tag": "parent",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/parent.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 3.39",
+    "stderr": ""
+  },
+  {
+    "tag": "mos-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/mos-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 6.35",
+    "stderr": ""
+  },
+  {
+    "tag": "free-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/free-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 11.14",
+    "stderr": ""
+  },
+  {
+    "tag": "correct-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/correct-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 5.61",
+    "stderr": ""
+  },
+  {
+    "tag": "wrong_plus-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/wrong_plus-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 6.89",
+    "stderr": ""
+  },
+  {
+    "tag": "wrong_minus-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/wrong_minus-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 9.02",
+    "stderr": ""
+  },
+  {
+    "tag": "mos-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/mos-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 6.25",
+    "stderr": ""
+  },
+  {
+    "tag": "free-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/free-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 11.14",
+    "stderr": ""
+  },
+  {
+    "tag": "correct-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/correct-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 5.83",
+    "stderr": ""
+  },
+  {
+    "tag": "wrong_plus-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/wrong_plus-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 6.80",
+    "stderr": ""
+  },
+  {
+    "tag": "wrong_minus-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/wrong_minus-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 8.68",
+    "stderr": ""
+  },
+  {
+    "tag": "mos-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/mos-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 6.07",
+    "stderr": ""
+  },
+  {
+    "tag": "free-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/free-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 10.97",
+    "stderr": ""
+  },
+  {
+    "tag": "correct-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/correct-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 5.63",
+    "stderr": ""
+  },
+  {
+    "tag": "wrong_plus-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/wrong_plus-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 6.82",
+    "stderr": ""
+  },
+  {
+    "tag": "wrong_minus-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/wrong_minus-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 8.90",
+    "stderr": ""
+  },
+  {
+    "tag": "abs_freecoef_correct-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/abs_freecoef_correct-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 5.61",
+    "stderr": ""
+  },
+  {
+    "tag": "abs_freecoef_wrong_plus-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/abs_freecoef_wrong_plus-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 6.89",
+    "stderr": ""
+  },
+  {
+    "tag": "abs_freecoef_wrong_minus-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/abs_freecoef_wrong_minus-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 9.02",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_correct-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_correct-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 11.34",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_wrong_plus-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_wrong_plus-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 9.26",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_wrong_minus-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_wrong_minus-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 8.16",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_free-17",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_free-17.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 10.02",
+    "stderr": ""
+  },
+  {
+    "tag": "abs_freecoef_correct-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/abs_freecoef_correct-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 5.83",
+    "stderr": ""
+  },
+  {
+    "tag": "abs_freecoef_wrong_plus-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/abs_freecoef_wrong_plus-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 6.80",
+    "stderr": ""
+  },
+  {
+    "tag": "abs_freecoef_wrong_minus-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/abs_freecoef_wrong_minus-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 8.68",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_correct-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_correct-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 7.86",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_wrong_plus-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_wrong_plus-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 9.11",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_wrong_minus-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_wrong_minus-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 7.97",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_free-29",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_free-29.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 10.69",
+    "stderr": ""
+  },
+  {
+    "tag": "abs_freecoef_correct-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/abs_freecoef_correct-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 5.63",
+    "stderr": ""
+  },
+  {
+    "tag": "abs_freecoef_wrong_plus-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/abs_freecoef_wrong_plus-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 6.82",
+    "stderr": ""
+  },
+  {
+    "tag": "abs_freecoef_wrong_minus-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/abs_freecoef_wrong_minus-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 8.90",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_correct-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_correct-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 7.93",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_wrong_plus-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_wrong_plus-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 9.12",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_wrong_minus-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_wrong_minus-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 7.58",
+    "stderr": ""
+  },
+  {
+    "tag": "signed_free-43",
+    "command": [
+      "python",
+      "evaluate_2021_DF.py",
+      "scores/signed_free-43.score",
+      "official",
+      "eval"
+    ],
+    "exit": 0,
+    "stdout": "eer: 10.26",
+    "stderr": ""
+  }
+]

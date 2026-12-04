@@ -23,7 +23,299 @@
     },
     {
       "path": "MOS_FAD/README.md",
-      "bytes": 1734
+      "bytes": 1844
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/COMMANDS.md",
+      "bytes": 2185
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/PROTOCOL.md",
+      "bytes": 3408
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/REPORT.md",
+      "bytes": 5629
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/asv2019_eval-independent.json",
+      "bytes": 195
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/asv2019_eval-metrics.csv",
+      "bytes": 4449
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/asv2019_eval-paired.csv",
+      "bytes": 2527
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/asv2019_eval-replay.json",
+      "bytes": 109
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/asv2021_la-independent.json",
+      "bytes": 196
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/asv2021_la-metrics.csv",
+      "bytes": 4556
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/asv2021_la-paired.csv",
+      "bytes": 2429
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/asv2021_la-replay.json",
+      "bytes": 111
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/coverage.json",
+      "bytes": 69
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/data.py",
+      "bytes": 6022
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/development-decision.json",
+      "bytes": 395
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/df-independent.json",
+      "bytes": 196
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/df-metrics.csv",
+      "bytes": 4955
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/df-official-cli.json",
+      "bytes": 8832
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/df-paired.csv",
+      "bytes": 3432
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/df-parent-input-check.json",
+      "bytes": 236
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/df-parent-parity.json",
+      "bytes": 36
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/df-replay.json",
+      "bytes": 112
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/evaluate.py",
+      "bytes": 12324
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/execution.json",
+      "bytes": 1620
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/extract.py",
+      "bytes": 5075
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/abs_freecoef_correct-17.csv",
+      "bytes": 2506
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/abs_freecoef_correct-29.csv",
+      "bytes": 2501
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/abs_freecoef_correct-43.csv",
+      "bytes": 2505
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/abs_freecoef_wrong_minus-17.csv",
+      "bytes": 2508
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/abs_freecoef_wrong_minus-29.csv",
+      "bytes": 2491
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/abs_freecoef_wrong_minus-43.csv",
+      "bytes": 2504
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/abs_freecoef_wrong_plus-17.csv",
+      "bytes": 2499
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/abs_freecoef_wrong_plus-29.csv",
+      "bytes": 2501
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/abs_freecoef_wrong_plus-43.csv",
+      "bytes": 2503
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/correct-17.csv",
+      "bytes": 2506
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/correct-29.csv",
+      "bytes": 2501
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/correct-43.csv",
+      "bytes": 2505
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/free-17.csv",
+      "bytes": 2506
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/free-29.csv",
+      "bytes": 2508
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/free-43.csv",
+      "bytes": 2500
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/mos-17.csv",
+      "bytes": 2496
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/mos-29.csv",
+      "bytes": 2496
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/mos-43.csv",
+      "bytes": 2498
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_correct-17.csv",
+      "bytes": 2488
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_correct-29.csv",
+      "bytes": 2485
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_correct-43.csv",
+      "bytes": 2493
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_free-17.csv",
+      "bytes": 2504
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_free-29.csv",
+      "bytes": 2501
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_free-43.csv",
+      "bytes": 2489
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_wrong_minus-17.csv",
+      "bytes": 2489
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_wrong_minus-29.csv",
+      "bytes": 2505
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_wrong_minus-43.csv",
+      "bytes": 2493
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_wrong_plus-17.csv",
+      "bytes": 2501
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_wrong_plus-29.csv",
+      "bytes": 2492
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/signed_wrong_plus-43.csv",
+      "bytes": 2499
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/wrong_minus-17.csv",
+      "bytes": 2497
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/wrong_minus-29.csv",
+      "bytes": 2501
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/wrong_minus-43.csv",
+      "bytes": 2499
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/wrong_plus-17.csv",
+      "bytes": 2499
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/wrong_plus-29.csv",
+      "bytes": 2501
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fits/curves/wrong_plus-43.csv",
+      "bytes": 2503
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fmfcc-independent.json",
+      "bytes": 195
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fmfcc-metrics.csv",
+      "bytes": 3559
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fmfcc-paired.csv",
+      "bytes": 2390
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/fmfcc-replay.json",
+      "bytes": 109
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/inthewild-independent.json",
+      "bytes": 195
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/inthewild-metrics.csv",
+      "bytes": 4403
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/inthewild-paired.csv",
+      "bytes": 2469
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/inthewild-replay.json",
+      "bytes": 109
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/locked.json",
+      "bytes": 27233
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/preflight.json",
+      "bytes": 1479
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/report.py",
+      "bytes": 13505
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/train.py",
+      "bytes": 10416
+    },
+    {
+      "path": "MOS_FAD/expert-relation-20261204/workers.py",
+      "bytes": 3976
     },
     {
       "path": "MOS_FAD/full-20261203/COMMANDS.md",
@@ -1003,7 +1295,7 @@
     },
     {
       "path": "reports/RESULTS.md",
-      "bytes": 6420
+      "bytes": 6541
     },
     {
       "path": "reports/acoustic-concept-full/run-20261125-094936/REPORT.md",

@@ -1,0 +1,14 @@
+{
+  "trials": 50000,
+  "columns": 37,
+  "max_abs_score_error": 1.1102230246251565e-16,
+  "verified": [
+    "ids",
+    "labels",
+    "groups",
+    "scores",
+    "FNR@1%",
+    "FP",
+    "FN"
+  ]
+}

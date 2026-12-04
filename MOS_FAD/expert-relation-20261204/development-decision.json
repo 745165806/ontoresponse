@@ -1,0 +1,17 @@
+{
+  "dev_J": {
+    "mos": 26.60941475826972,
+    "free": 11.244698897370654,
+    "correct": 11.505513146734524,
+    "wrong_plus": 28.379983036471586,
+    "wrong_minus": 29.877014418999153
+  },
+  "additional": true,
+  "reason": "correct must strictly beat free and both wrong routings on average development J",
+  "data_opened": [
+    "fit",
+    "dev_seen",
+    "dev_held",
+    "calibrate"
+  ]
+}
